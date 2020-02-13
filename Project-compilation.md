@@ -1,0 +1,56 @@
+Project Plan runs on the model of a compiler: every change that is made to a project triggers a "recompilation", which automatically performs a critical path analysis, activity prioritisation, and activity-resource allocation. The outputs of the recompilation are displayed in the output window at the bottom of the `Activities` tab. This either displays resource schedules (on a successful compilation), or any relevant error messages.
+
+## Automatic Recompilation
+
+Project recompilation is automatic by default. However, for larger projects automatic recompilation may be inconvenient due to the time taken to process everything. You can toggle this setting via the menu bar (`Compile -> Auto Compile`).
+
+When automatic recompilation is disabled, the project will wait for the user to actively request a compilation via the menu bar (`Compile -> Compile`). During this time, any displayed outputs that are considered "stale" will be highlighted with a red outline until a compilation is performed and the calculations are up-to-date.
+
+## Compilation Errors
+
+If a project has been configured incorrectly, or the input data is logically inconsistent, then this will produce an invalid compilation and errors will be flagged up. These errors are displayed in the output window at the bottom of the `Activities` tab.
+
+Compilation errors will typically occur for the following reasons:
+
+* Circular dependencies between activities
+* Missing dependencies (i.e. an activity lists a non-existant activity as a dependency)
+* Having all resources marked as explicit targets, but there are activities remaining with no target resources listed
+
+For more details see:
+
+* [[Activities|Activities]]
+* [[Resources|Resources]]
+
+## Activity Prioritisation
+
+When Project Plan has multiple possible activities to allocate to a resource during compilation, it uses a simple **Critical Path Priority List** algorithm to decide which to choose.
+
+There is an excellent tutorial explaining how this works in this [Youtube playlist](https://www.youtube.com/watch?v=qdqqgj0T850&list=PLROOIV7hGpZgt17x1SnRYnxcdz-ztvJ2h).
+
+## Transitive Reduction
+
+In a typical project it is quite normal for downstream activities to have upstream dependencies. That is to say: activities that cannot be started until prior activities have been completed. However, quite often when using project planning tools users will include redundant dependencies.
+
+For example: if activity A is dependency for activity B, and activities A and B are both dependencies for activity C, then the dependency between activities A and C is redundant (since there is already an implicit dependency via activity B).
+
+Curating such details by hand can be laborious, error-prone, and difficult to track. If activity C from the above example were suddenly discovered to be no longer dependent on activity B, then immediately activity C's original dependency on activity A becomes relevant again.
+
+Project Plan automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
+
+It is possible to prune redundant dependencies from the activities listed in a project (i.e. actively removing them from each activity's **Dependencies** field) via the menu bar (`Compile -> Transitive Reduction`). This action should be performed with caution as it may remove dependencies that could become relevant later on during planning.
+
+## Resource Dependencies
+
+The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for a dependency to exist between two (or more) activities that are _not_ marked as dependencies in the upstream activity's **Dependencies** field: specifically, when all the activities have all been allocated to the same resource (or resources). Even if a dependency between such activities is not explicitly stated, in a real-world scenario a dependency still exists since a resource should not be allocated more than one activity at the same time.
+
+When an activity is allocated to a given resource, Project Plan takes this into account and adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource. These values will dynamically change during project compilation and cannot be edited manually.
+
+## Resourced Cyclomatic Complexity
+
+Project Plan automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
+
+A resourced cyclomatic complexity can be calculated via the menu bar (`Compile -> Resourced Cyclomatic Complexity...`). However, for larger projects this can be slow due to the additional levels of complexity.
+
+For more details see:
+
+* [[Cyclomatic complexity|Cyclomatic-complexity]]
