@@ -60,4 +60,5 @@ The final category of resource is one that needs to be paid for throughout the l
 
 For more details see:
 
+* [[Outputs|Outputs]]
 * [[Costs|Costs]]

@@ -2,7 +2,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 
 * **Activity** - a scheduled task within a project that requires time and a resource allocation in order to be completed (see [[Activities|Activities]])
 * **Activity Risk** - see [[Activity risk|Activity-risk]]
-* **Arrow Graph** - a network diagram in which activities and dependencies are represented by arrows, and events/milestones are represented by nodes (see [ADM](https://en.wikipedia.org/wiki/Arrow_diagramming_method))
+* **Arrow Graph** - a network diagram in which activities and dependencies are represented by arrows, and events/milestones are represented by nodes (see [[Arrow graph|Arrow-graph]])
 * **Critical Activity** - an activity on the critical path (or an activity with zero TS)
 * **Critical Path** - the sequence of activities in a project that add up to the longest overall duration for that project (or the quickest time in which a project can be completed)
 * **Critical Path Analysis** - an algorithm for scheduling a set of project activities (see [[Introduction|Introduction]])
@@ -28,7 +28,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources
 * **Minimum EST (Minimum Earliest Start Time)** - a user-defined value for the minimum EST that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum FS (Minimum Free Slack)** - a user-defined value for the minimum FS that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
-* **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [DPM](https://en.wikipedia.org/wiki/Precedence_diagram_method))
+* **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [[Arrow graph|Arrow-graph]])
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other subsequent activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that they are both allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])

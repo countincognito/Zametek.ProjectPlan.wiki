@@ -1,9 +1,24 @@
+Project Plan uses a [directed graph](https://en.wikipedia.org/wiki/Directed_graph) network structure under the covers to perform project compilation. There are various ways to render such networks visually. Project Plan deliberately takes an opinionated approach and leverages the techniques advocated in [Righting Software](https://rightingsoftware.org/).
 
-### Arrow Graph Settings
+## Node and Arrow Graphs
 
-Project Plan is capable of constructing arrow graphs (also called arrow-on-activity network diagrams) to represent graphically the activities and dependencies within a valid, compiled project. These network diagrams are generated in the `Arrow Graph` tab.
+The most common way to render a project network is known as Activity-on-node (AON) or [Precedence Diagram Method](https://en.wikipedia.org/wiki/Precedence_diagram_method) (PDM). This method displays activities as nodes in the resultant graph, and the dependencies as arrows between the nodes.
+
+The other way to render a project network is known as Activity-on-arrow (AOA) or [Arrow Diagramming Method](https://en.wikipedia.org/wiki/Arrow_diagramming_method) (ADM). This method displays events/milestones as nodes in the resultant graph, and the activites and dependencies as the arrows between the nodes.
+
+While node graphs are much faster to process, arrow graphs are arguably better at conveying information to the user. Project Plan takes the best of both by using node graphs for fast project compilation, but using arrow graphs for display purposes. Since arrow graphs are much slower to generate, Project Plan will only do it as an explicit request from the `Arrow Graph` tab via the `Generate Arrow Graph` button.
+
+For more details see:
+
+* [[Outputs|Outputs]]
+* [[Project compilation|Project-compilation]]
+
+## Arrow Graph Settings
 
 When rendering an arrow graph, the different levels of slack associated with each activity are weighted and coloured according to the arrow graph settings.
 
 Arrow graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Arrow Graph Settings` window. This can be opened either via the menu bar (`Settings -> Arrow Graph...`) or via the keyboard shortcut (`Ctrl+G`).
 
+For more details see:
+
+* [[Activities|Activities]]
