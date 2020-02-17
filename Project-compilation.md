@@ -41,7 +41,9 @@ It is possible to prune redundant dependencies from the activities listed in a p
 
 ## Resource Dependencies
 
-The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for a dependency to exist between two (or more) activities that are _not_ marked as dependencies in the upstream activity's **Dependencies** field: specifically, when all the activities have all been allocated to the same resource (or resources). Even if a dependency between such activities is not explicitly stated, in a real-world scenario a dependency still exists since a resource should not be allocated more than one activity at the same time.
+The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for an _implicit_ dependency to exist between two (or more) activities (i.e. even when no such dependencies are listed in the upstream activity's **Dependencies** field).
+
+Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources). Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time. So, even though the activities could theoretically be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency.
 
 When an activity is allocated to a given resource, Project Plan takes this into account and adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource. These values will dynamically change during project compilation and cannot be edited manually.
 
@@ -49,7 +51,7 @@ When an activity is allocated to a given resource, Project Plan takes this into 
 
 Project Plan automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
 
-A resourced cyclomatic complexity can be calculated via the menu bar (`Compile -> Resourced Cyclomatic Complexity...`). However, for larger projects this can be slow due to the additional levels of complexity.
+A resourced cyclomatic complexity can be calculated via the menu bar (`Compile -> Resourced Cyclomatic Complexity...`). However, for larger projects this can be slow due to the additional calculations required.
 
 For more details see:
 

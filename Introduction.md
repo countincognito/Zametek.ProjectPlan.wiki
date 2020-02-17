@@ -19,7 +19,7 @@ Here are some of the core principles of how Project Plan works:
 * Resources are people, tools, etc., that need to be allocated to an activity in order to be completed
 * Each resource includes (among other things) a unique ID, a name, a unit cost, and whether or not it is an **explicit target**
 * If a resource is marked as an **explicit target**, then only activities that include it in their list of **target resources** may use it
-* If a resource is **not** marked as an **explicit target**, then any activity may use it
+* If a resource is _not_ marked as an **explicit target**, then any activity may use it
 * An activity with no listed **target resources** can make use of any resource that is available at a given point in time
 * Once a resource is allocated to an activity, it **cannot** be used again until the activity is completed
 * An activity **cannot** be scheduled in a project plan unless all its dependencies are completed and the necessary resources are available at a given point in time
