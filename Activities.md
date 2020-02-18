@@ -23,7 +23,7 @@ These include:
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) subsequent non-critical activities
 * **Minimum FS (Minimum Free Slack)** - (editable) a user-defined value for the minimum FS that a given activity must have after a project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - (editable) a user-defined value for the minimum EST that a given activity must have after a project is compiled (displayed as either a day or a date)
-* **Target Resource** - (editable) defines the list of resources to which a given activity can be allocated
+* **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Activity Name** - (editable) the user-defined name for the activity

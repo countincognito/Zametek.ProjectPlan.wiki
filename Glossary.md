@@ -33,7 +33,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that they are both allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
 * **Resource Operator** - defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity (see [[Activities|Activities]])
-* **Target Resource** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
+* **Target Resources** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])
 * **Unit Cost** - the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
