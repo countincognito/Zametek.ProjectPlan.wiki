@@ -16,12 +16,12 @@ Here are some of the core principles of how Project Plan works:
 
 * Activities are any tasks that have to be completed as part of a project
 * Each activity includes (among other things) a unique ID, a name, an estimated duration, a list of **target resources**, and a list of other activities on which it depends
-* Resources are people, tools, etc., that need to be allocated to an activity in order to be completed
+* Resources are people, tools, etc., that need to be allocated activities that they are required to complete
 * Each resource includes (among other things) a unique ID, a name, a unit cost, and whether or not it is an **explicit target**
-* If a resource is marked as an **explicit target**, then only activities that include it in their list of **target resources** may use it
-* If a resource is _not_ marked as an **explicit target**, then any activity may use it
+* If a resource is marked as an **explicit target**, then it may only work on activities that include it in their list of **target resources**
+* If a resource is _not_ marked as an **explicit target**, then any activity may be allocated to it
 * An activity with no listed **target resources** can make use of any resource that is available at a given point in time
-* Once a resource is allocated to an activity, it **cannot** be used again until the activity is completed
+* Once an activity is allocated to a resource, it **cannot** be used again until the activity is completed
 * An activity **cannot** be scheduled in a project plan unless all its dependencies are completed and the necessary resources are available at a given point in time
 * An activity **must** be allocated to one or more available resources (depending on the constraints) in order for it to be scheduled
   * It is possible to allocate an activity to multiple resources using the **AND** **resource operator**
