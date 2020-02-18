@@ -25,7 +25,7 @@ These include:
 * **Minimum EST (Minimum Earliest Start Time)** - (editable) a user-defined value for the minimum EST that a given activity must have after a project is compiled (displayed as either a day or a date)
 * **Target Resource** - (editable) defines the list of resources to which a given activity can be allocated
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity
-* **Allocated Resources** - displays resources to which the activity was allocated after project compilation
+* **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Activity Name** - (editable) the user-defined name for the activity
 
 ## Minimum FS and EST
