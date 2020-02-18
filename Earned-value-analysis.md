@@ -2,7 +2,7 @@ When a project is successfully compiled, Project Plan will display the calculate
 
 Earned-Value Analysis (or Earned-Value Management) is a project management technique for measuring project performance and progress. It combines measurements for scope, time, and costs in a single chart.
 
-The Project Plan Earned-Value chart only displays the Planned Value (PV) line, since planning tools can only calculate progress projections.
+The Project Plan Earned-Value chart only displays the Planned Value (PV) line, since planning tools can only calculate projected progress.
 
 For more details see:
 

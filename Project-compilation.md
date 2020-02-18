@@ -14,7 +14,7 @@ Compilation errors will typically occur for the following reasons:
 
 * Circular dependencies between activities
 * Missing dependencies (i.e. an activity lists a non-existant activity as a dependency)
-* Having all resources marked as explicit targets, but there are activities remaining with no target resources listed
+* Having all resources marked as explicit targets, while also having activities with no target resources listed
 
 For more details see:
 
@@ -23,7 +23,7 @@ For more details see:
 
 ## Activity Prioritisation
 
-When Project Plan has multiple possible activities to allocate to a resource during compilation, it uses a simple **Critical Path Priority List** algorithm to decide which to choose.
+When Project Plan has the choice of multiple activities that it could allocate to a given resource, it uses a simple **Critical Path Priority List** algorithm to decide which option to select.
 
 There is an excellent tutorial explaining how this works in this [Youtube playlist](https://www.youtube.com/watch?v=qdqqgj0T850&list=PLROOIV7hGpZgt17x1SnRYnxcdz-ztvJ2h).
 
@@ -31,19 +31,23 @@ There is an excellent tutorial explaining how this works in this [Youtube playli
 
 In a typical project it is quite normal for downstream activities to have upstream dependencies. That is to say: activities that cannot be started until prior activities have been completed. However, quite often when using project planning tools users will include redundant dependencies.
 
-For example: if activity A is dependency for activity B, and activities A and B are both dependencies for activity C, then the dependency between activities A and C is redundant (since there is already an implicit dependency via activity B).
+For example: if activity A is a dependency for activity B, and activities A and B are both dependencies for activity C, then the dependency between activities A and C is redundant (since there is already an implicit dependency via activity B). Such redundant dependencies artificially increase the cyclomatic complexity of the project and make any generated network diagrams excessively noisy.
 
-Curating such details by hand can be laborious, error-prone, and difficult to track. If activity C from the above example were suddenly discovered to be no longer dependent on activity B, then immediately activity C's original dependency on activity A becomes relevant again.
+Curating and cleaning up such details by hand can be laborious, error-prone, and difficult to track. If activity C from the above example were suddenly discovered to be no longer dependent on activity B, then immediately activity C's original dependency on activity A becomes relevant again. However, this potentially valuable information would be lost if a user were to go through the project and manually prune away any seemingly redundant dependencies.
 
-Project Plan automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
+Project Plan automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and ensures that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
 
 It is possible to prune redundant dependencies from the activities listed in a project (i.e. actively removing them from each activity's **Dependencies** field) via the menu bar (`Compile -> Transitive Reduction`). This action should be performed with caution as it may remove dependencies that could become relevant later on during planning.
+
+For more details see:
+
+* [[Cyclomatic complexity|Cyclomatic-complexity]]
 
 ## Resource Dependencies
 
 The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for an _implicit_ dependency to exist between two (or more) activities (i.e. even when no such dependencies are listed in the upstream activity's **Dependencies** field).
 
-Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources). Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time. So, even though the activities could theoretically be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency.
+Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources). Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency.
 
 When an activity is allocated to a given resource, Project Plan takes this into account and adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource. These values will dynamically change during project compilation and cannot be edited manually.
 
