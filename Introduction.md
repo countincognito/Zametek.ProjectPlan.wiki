@@ -2,33 +2,64 @@
 
 As the name suggests, Project Plan is a tool to help with the creation, analysis and management of project plans.
 
-It was originally designed to be used to help manage **software** projects in particular. However, the principles by which it operates are generic enough to be usable with most simple business projects.
+It was originally designed to be used to help manage _software_ projects in particular. However, the principles by which it operates are generic enough to be usable with most simple business projects.
 
-You can think of Project Plan rather like a (very) trimmed down version of [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software). It recreates some of the core functionalities of Microsoft Project (such as resource allocation and critical path analysis). As such, a familiarity with the way Microsoft Project works is recommended. However, it also adds a few useful features that Microsoft Project does not provide out-of-the-box (such as arrow graph generation and resource dependency resolution) - all of which are covered later on in this wiki.
+You can think of Project Plan rather like a (very) trimmed down version of [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software). It recreates some of its core functionalities, such as resource allocation and critical path analysis. As such, a familiarity with the way Microsoft Project works is recommended. However, it also adds a few useful features that Microsoft Project does not provide out-of-the-box, such as arrow graph generation and resource dependency resolution - all of which are covered later on in this wiki.
 
 ## How Project Plan works
 
-At its core, Project Plan is essentially an **activity** and **resource** scheduler. It calculates what it considers to be the optimal solution for a project plan based on the listed activities and resources, as well as various configuration settings, that are used as inputs to a project.
+At its core, Project Plan is essentially an **activity** and **resource** scheduler. It calculates what it considers to be the optimal solution for a project plan based on the listed activities and resources, as well as various configuration settings, which are used as inputs to a project.
 
 The calculations are performed in a manner similar to a software compiler: every time a change is made to an activity, a resource, or a configuration setting, a "recompilation" of the project is triggered and a new plan is created.
 
-Here are some of the core principles of how Project Plan works:
+Here are some of the core principles of how Project Plan operates:
 
 * Activities are any tasks that have to be completed as part of a project
 * Each activity includes (among other things) a unique ID, a name, an estimated duration, a list of **target resources**, and a list of other activities on which it depends
-* Resources are people, tools, etc., that need to be allocated activities that they are required to complete
+* If an activity has listed **target resources**, then it can _only_ be allocated to resources on that list
+* If an activity has _no_ listed **target resources**, then it may be allocated to any resource that is able to receive it
+* Resources are people, tools, etc., that are given work to do (i.e. allocated activities)
 * Each resource includes (among other things) a unique ID, a name, a unit cost, and whether or not it is an **explicit target**
-* If a resource is marked as an **explicit target**, then it may only work on activities that include it in their list of **target resources**
-* If a resource is _not_ marked as an **explicit target**, then any activity may be allocated to it
-* An activity with no listed **target resources** can make use of any resource that is available at a given point in time
-* Once an activity is allocated to a resource, it **cannot** be used again until the activity is completed
-* An activity **cannot** be scheduled in a project plan unless all its dependencies are completed and the necessary resources are available at a given point in time
+* If a resource is marked as an **explicit target**, then it may _only_ work on activities that include it in their list of **target resources**
+* If a resource is _not_ marked as an **explicit target**, then it may work on any activities that it is free to receive
+
+The above details are important and warrant some elucidation. Here are a few examples of the various combinations that can occur:
+
+* Scenario 1
+  * **Activity-A** lists _no_ target resources
+  * **Resource-1** is _not_ marked as an explicit target
+  * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+* Scenario 2
+  * **Activity-A** lists _no_ target resources
+  * **Resource-1** _is_ marked as an explicit target
+  * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+* Scenario 3
+  * **Activity-A** lists **Resource-1** in its target resources
+  * **Resource-1** is _not_ marked as an explicit target
+  * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+* Scenario 4
+  * **Activity-A** lists **Resource-1** in its target resources
+  * **Resource-1** _is_ marked as an explicit target
+  * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+* Scenario 5
+  * **Activity-A** lists **Resource-2** in its target resources
+  * **Resource-1** is _not_ marked as an explicit target
+  * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+* Scenario 6
+  * **Activity-A** lists **Resource-2** in its target resources
+  * **Resource-1** _is_ marked as an explicit target
+  * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+
+Here are some of the other core principles of how Project Plan operates:
+
+* Once an activity is allocated to a resource, that resources **cannot** be used again until the activity is completed
+* An activity **cannot** be scheduled in a project plan unless all its dependencies are completed and the necessary resources are available at the necessary point in time
 * An activity **must** be allocated to one or more available resources (depending on the constraints) in order for it to be scheduled
-  * It is possible to allocate an activity to multiple resources using the **AND** **resource operator**
-  * If an activity needs to be allocated to only a single resource from a list of possible resources, then this can be specified using the **OR** **resource operator**
-* If **no** resources are included as inputs to a project, then Project Plan assumes two things:
+  * It is possible to allocate an activity to multiple resources using **target resources** and the **AND** **resource operator**
+  * If an activity needs to be allocated to only a single resource from a list of possible resources, then this can be specified using **target resources** and the **OR** **resource operator**
+* If _no_ resources are included as inputs to a project, then Project Plan assumes two things:
   * It will ignore any **target resources** that an activity may have listed
-  * It will assume an infinite availability of resources and automatically generate a new resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
+  * It will assume an infinite availability of resources and automatically generate a new (ghost) resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
 
 ## Critical Path Analysis
 
