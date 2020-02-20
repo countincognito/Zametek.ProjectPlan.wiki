@@ -1,6 +1,6 @@
 Some of the key terms you will need to understand in order to use Project Plan include:
 
-* **Activity** - a scheduled task within a project that requires time and a resource allocation in order to be completed (see [[Activities|Activities]])
+* **Activity** - a scheduled task within a project that requires time and allocation to a resource in order to be completed (see [[Activities|Activities]])
 * **Activity Risk** - see [[Activity risk|Activity-risk]]
 * **Arrow Graph** - a network diagram in which activities and dependencies are represented by arrows, and events/milestones are represented by nodes (see [[Arrow graph|Arrow-graph]])
 * **Critical Activity** - an activity on the critical path (or an activity with zero TS)
@@ -11,7 +11,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Dependency** - a specific relationship between two activities in which an upstream activity must be completed before the downstream activity can begin
 * **Direct Cost** - a price or cost that _can_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Display Order** - the order in which resources are displayed in charts and other visual representations
-* **Dummy/Dummy Activity** - an activity of zero duration that is created solely for the purpose of showing a specific relationship between other activities
+* **Dummy (Dummy Activity)** - an activity of zero duration that is created solely for the purpose of showing a specific relationship between other activities
 * **Duration** - the (estimated) time that will be required in order to complete an activity
 * **Earned-Value Analysis** - a project management technique for monitoring, evaluating and predicting project performance, based on measuring how much time and cost should have been spent when compared to how much work has actually been done (see [[Earned-value analysis|Earned-value-analysis]])
 * **EFT (Earliest Finish Time)** - the earliest an activity can finish according to the critical path analysis and the availability of resources
@@ -19,20 +19,20 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Explicit Target** - defines whether or not a resource will be allocated an activity if (and only if) the activity explicitly includes the resource in its list of target resources (see [[Resources|Resources]])
 * **Fibonacci Risk** - see [[Fibonacci risk|Fibonacci-risk]]
 * **Float** - another term for **Slack**
-* **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other subsequent activities
+* **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Geometric Risk** - see [[Geomatric risk|Geometric-risk]]
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: **None**, **Direct** and **Indirect** - see [[Costs|Costs]])
-* **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) subsequent non-critical activities
+* **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities
 * **LFT (Latest Finish Time)** - the latest an activity can finish according to the critical path analysis and the availability of resources
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources
 * **Minimum EST (Minimum Earliest Start Time)** - a user-defined value for the minimum EST that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum FS (Minimum Free Slack)** - a user-defined value for the minimum FS that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [[Arrow graph|Arrow-graph]])
-* **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other subsequent activities, or the project's final delivery deadline
+* **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
-* **Resource Dependency** - a dependency between two activities created by virtue of the fact that they are both allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
-* **Resource Operator** - defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity (see [[Activities|Activities]])
+* **Resource Dependency** - a dependency between two activities created by virtue of the fact that both activities are allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
+* **Resource Operator** - defines how activities are allocated to target resources during project compilation: when **AND** then the activity is allocated to all the target resources; when **OR** then the activity is allocated to only one of the target resources (see [[Activities|Activities]])
 * **Target Resources** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])

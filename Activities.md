@@ -19,8 +19,8 @@ These include:
 * **EFT (Earliest Finish Time)** - the earliest an activity can finish according to the critical path analysis and the availability of resources (displayed as either a day or a date)
 * **LFT (Latest Finish Time)** - the latest an activity can finish according to the critical path analysis and the availability of resources (displayed as either a day or a date)
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
-* **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other subsequent activities
-* **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) subsequent non-critical activities
+* **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
+* **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream non-critical activities
 * **Minimum FS (Minimum Free Slack)** - (editable) a user-defined value for the minimum FS that a given activity must have after a project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - (editable) a user-defined value for the minimum EST that a given activity must have after a project is compiled (displayed as either a day or a date)
 * **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
