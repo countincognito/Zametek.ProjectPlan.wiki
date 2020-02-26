@@ -1,3 +1,5 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
 The Activity Risk metric is defined as:
 
 $$Risk = 1 - \frac{F_1 + ... + F_i + ... + F_N}{M \times N} = 1 - \frac{\displaystyle\sum_{i=1}^{N}F_i}{M \times N}$$
