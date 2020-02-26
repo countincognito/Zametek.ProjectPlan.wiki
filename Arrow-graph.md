@@ -15,10 +15,36 @@ For more details see:
 
 ## Arrow Graph Settings
 
-When rendering an arrow graph, the different levels of slack associated with each activity are weighted and coloured according to the arrow graph settings.
+When rendering an arrow graph, the different levels of slack associated with each activity are coloured according to the arrow graph settings. They are also given weightings that are used when calculating the different risk factors for the project.
+
+There are four criticality categories:
+
+* **Critical**
+  * $0 <= TS <= 1$
+  * Default colour black
+  * Default **Criticality Weight** $=4.00$
+  * Default **Fibonacci Weight** $=4.24$
+* **High Risk**
+  * $2 <= TS <= 9$
+  * Default colour red
+  * Default **Criticality Weight** $=3.00$
+  * Default **Fibonacci Weight** $=2.62$
+* **Medium Risk**
+  * $10 <= TS <= 25$
+  * Default colour yellow
+  * Default **Criticality Weight** $=2.00$
+  * Default **Fibonacci Weight** $=1.62$
+* **Low Risk**
+  * $25 < TS$
+  * Default colour green
+  * Default **Criticality Weight** $=1.00$
+  * Default **Fibonacci Weight** $=1.00$
 
 Arrow graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Arrow Graph Settings` window. This can be opened either via the menu bar (`Settings -> Arrow Graph...`) or via the keyboard shortcut (`Ctrl+G`).
 
 For more details see:
 
 * [[Activities|Activities]]
+* [[Activity risk|Activity-risk]]
+* [[Criticality risk|Criticality-risk]]
+* [[Fibonacci risk|Fibonacci-risk]]
