@@ -1,4 +1,4 @@
-The Criticality Risk metric is defined as:
+The `Criticality Risk` metric is defined as:
 
 ![criticality_risk]
 

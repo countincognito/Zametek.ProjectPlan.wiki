@@ -10,7 +10,7 @@ where:
 
 As the series progresses, the ratio between two consecutive Fibonacci numbers tends towards the irrational number ![varphi], also known as the [Golden Ratio](https://en.wikipedia.org/wiki/Golden_ratio) (approximately 1.618).
 
-The Fibonacci Risk metric is defined as:
+The `Fibonacci Risk` metric is defined as:
 
 ![fib_risk]
 

@@ -1,4 +1,4 @@
-The Activity Risk metric is defined as:
+The `Activity Risk` metric is defined as:
 
 ![activity_risk]
 
@@ -22,7 +22,7 @@ The minimum possible Activity Risk is 0 when all activities in a project have th
 
 ## Standard Deviation (Std Dev) Adjustment
 
-Since individual activities with large total slack values can easily skew the Activity Risk metric, Project Plan includes an additional metric which compensates for this by adjusting for **outliers**. An outlier is classified as any activity with a total slack value more than the **correction threshold**. The correction threshold is defined as the mean average of all the total slack values (across all activities) plus one standard deviation:
+Since individual activities with large total slack values can easily skew the Activity Risk metric, Project Plan includes an another metric called `Activity (Std Dev) Risk` to help correct for this problem. It does this by adjusting for **outliers** before running the risk calculation. An outlier is classified as any activity with a total slack value more than the **correction threshold**. The correction threshold is defined as the mean average of all the total slack values (across all activities) plus one standard deviation:
 
 ![correction_threshold]
 
@@ -30,7 +30,7 @@ where:
 
 ![mean]
 
-When an outlier activity is found, its total slack value is substituted with the correction threshold when calculating the Activity Risk metric.
+When an outlier activity is found, its total slack value is substituted with the correction threshold when running the Activity Risk calculation.
 
 For more details see:
 
