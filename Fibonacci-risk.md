@@ -14,6 +14,14 @@ The Fibonacci Risk metric is defined as:
 
 ![fib_risk]
 
+where:
+
+* ![NC] is the number of (black) critical activities
+* ![NR] is the number of (red) high-risk activities
+* ![NY] is the number of (yellow) medium-risk activities
+* ![NG] is the number of (green) low-risk activities
+* ![N] is the total number activities in the project, i.e. ![NTotal]
+
 Using the default settings from the `Arrow Graph Settings` window, the formula would be:
 
 ![default_fib_risk]
@@ -27,4 +35,10 @@ For more details see:
 [fib1]: https://chart.apis.google.com/chart?cht=tx&chl=P_{1}=1
 [varphi]: https://chart.apis.google.com/chart?cht=tx&chl=\varphi
 [fib_risk]: https://chart.apis.google.com/chart?cht=tx&chl=Risk=\frac{\varphi^{3}N_{C}%2B\varphi^{2}N_{R}%2B\varphi{N_{Y}}%2BN_{G}}{\varphi^{3}N}
+[NC]: https://chart.apis.google.com/chart?cht=tx&chl=N_{C}
+[NR]: https://chart.apis.google.com/chart?cht=tx&chl=N_{R}
+[NY]: https://chart.apis.google.com/chart?cht=tx&chl=N_{Y}
+[NG]: https://chart.apis.google.com/chart?cht=tx&chl=N_{G}
+[N]: https://chart.apis.google.com/chart?cht=tx&chl=N
+[NTotal]: https://chart.apis.google.com/chart?cht=tx&chl={N}_{C}%2B{N}_{R}%2B{N}_{Y}%2B{N}_{G}
 [default_fib_risk]: https://chart.apis.google.com/chart?cht=tx&chl=Risk=\frac{{4.24}\times{N_{C}}%2B{2.62}\times{N_{R}}%2B{1.62}\times{N_{Y}}%2BN_{G}}{{4.24}\times{N}}
