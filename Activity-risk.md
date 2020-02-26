@@ -16,7 +16,7 @@ However, when the project has no slack at all, then the value is undefined:
 
 ![undef]
 
-The minimum possible Activity Risk is 0 when all activities in a project have the same level of float ($M$):
+The minimum possible Activity Risk is 0 when all activities in a project have the same level of float (![M]):
 
 ![min_risk]
 
