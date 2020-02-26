@@ -22,6 +22,8 @@
 
 [[Project compilation|Project-compilation]]
 
+[[Gantt chart|Gantt-chart]]
+
 [[Arrow graph|Arrow-graph]]
 
 [[Earned-value analysis|Earned-value-analysis]]
