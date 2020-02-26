@@ -1,14 +1,14 @@
 The Activity Risk metric is defined as:
 
-![f1]
+![activity_risk]
 
 <!-- $$Risk=1-\frac{F_{1}+{...}+F_{i}+{...}+F_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}$$ -->
 
 Where:
 
-* $F_i$ is the float (i.e. slack) of activity $i$
-* $N$ is the number of activities in the project
-* $M$ is the maximum float of any activity in the project, i.e. $\max{(F_1, F_2, ..., F_N)}$
+* ![Fi] is the float (i.e. slack) of activity $i$
+* ![N] is the number of activities in the project
+* ![M] is the maximum float of any activity in the project, i.e. ![max]
 
 The maximum (realistic) Activity Risk tends towards 1 as the number of activities with 0 slack increases:
 
@@ -26,6 +26,11 @@ For more details see:
 
 * [[Arrow graph|Arrow-graph]]
 
+[activity_risk]: http://chart.apis.google.com/chart?cht=tx&chl=Risk=1-\frac{F_{1}+{...}+F_{i}+{...}+F_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}
+[Fi]: http://chart.apis.google.com/chart?cht=tx&chl=F_{i}
+[N]: http://chart.apis.google.com/chart?cht=tx&chl=N
+[M]: http://chart.apis.google.com/chart?cht=tx&chl=M
+[max]: http://chart.apis.google.com/chart?cht=tx&chl=\max{(F_{1},F_{2},{...},F_{N})}
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Risk=1-\frac{F_{1}+{...}+F_{i}+{...}+F_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}
+<!-- []: http://chart.apis.google.com/chart?cht=tx&chl= -->
