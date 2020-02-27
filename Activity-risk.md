@@ -36,7 +36,7 @@ For more details see:
 
 * [[Arrow graph|Arrow-graph]]
 
-[activity_risk]: https://chart.apis.google.com/chart?cht=tx&chl=Risk=1-\frac{F_{1}%2B{...}%2BF_{i}%2B{...}%2BF_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}
+[activity_risk]: https://chart.apis.google.com/chart?cht=tx&chl=Risk=1-\frac{F_{1}%2B{...}%2B{F}_{i}%2B{...}%2B{F}_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}
 [i]: https://chart.apis.google.com/chart?cht=tx&chl=i
 [Fi]: https://chart.apis.google.com/chart?cht=tx&chl=F_{i}
 [N]: https://chart.apis.google.com/chart?cht=tx&chl=N

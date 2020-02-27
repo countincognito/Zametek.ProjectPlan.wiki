@@ -4,10 +4,10 @@ The `Criticality Risk` metric is defined as:
 
 where:
 
-* ![WC] is the weight of (black) critical activities
-* ![WR] is the weight of (red) high-risk activities
-* ![WY] is the weight of (yellow) medium-risk activities
-* ![WG] is the weight of (green) low-risk activities
+* ![WC] is the criticality weight of (black) critical activities
+* ![WR] is the criticality weight of (red) high-risk activities
+* ![WY] is the criticality weight of (yellow) medium-risk activities
+* ![WG] is the criticality weight of (green) low-risk activities
 * ![NC] is the number of (black) critical activities
 * ![NR] is the number of (red) high-risk activities
 * ![NY] is the number of (yellow) medium-risk activities
