@@ -2,6 +2,8 @@ Each of the core risk metrics has an corresponding geometric version (i.e. using
 
 ## Geometric Activity Risk
 
+The `Geometric Activity Risk` metric is defined as:
+
 ![activity_risk]
 
 Where:
@@ -12,6 +14,8 @@ Where:
 
 ## Geometric Criticality Risk
 
+The `Geometric Criticality Risk` metric is defined as:
+
 ![criticality_risk]
 
 where:
@@ -21,6 +25,8 @@ where:
 * ![N] is the total number activities in the project
 
 ## Geometric Fibonacci Risk
+
+The `Geometric Fibonacci Risk` metric is defined as:
 
 ![fib_risk]
 
