@@ -22,7 +22,7 @@ For more details see:
 
 * [[Project compilation|Project-compilation]]
 
-[cyclomatic_complexity]: https://chart.apis.google.com/chart?cht=tx&chl=M=E-N%2B2P
+[cyclomatic_complexity]: https://chart.apis.google.com/chart?cht=tx&chl=E-N%2B2P
 [E]: https://chart.apis.google.com/chart?cht=tx&chl=E
 [N]: https://chart.apis.google.com/chart?cht=tx&chl=N
 [P]: https://chart.apis.google.com/chart?cht=tx&chl=P
