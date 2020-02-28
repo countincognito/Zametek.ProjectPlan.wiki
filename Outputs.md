@@ -29,7 +29,7 @@ The data behind a resource chart can be exported to a **.csv** file using the `E
 * A column for the time schedule (either in number of days or specific dates)
 * Columns for each of the resources
 
-The values for the resource columns will appear as either 0 or 1, or (if the `Export as costs` box is checked) as 0 or the unit value specified in `Resource Settings` for the given resource.
+The values for the resource columns will appear as either 0 or 1 for each day, or (if the `Export as costs` box is checked) as 0 or the unit value specified in `Resource Settings` for the given resource.
 
 For more details see:
 
