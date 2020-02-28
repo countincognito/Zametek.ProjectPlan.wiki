@@ -40,7 +40,7 @@
 
 [[Cyclomatic complexity|Cyclomatic-complexity]]
 
-Duration
+[[Duration|Duration]]
 
 [[Costs|Costs]]
 
