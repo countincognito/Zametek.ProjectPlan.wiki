@@ -1,4 +1,4 @@
-The `Duration` metric is defined as:
+The `Duration` metric is expressed in months, and is defined as:
 
 ![duration]
 
