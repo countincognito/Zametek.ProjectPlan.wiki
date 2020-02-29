@@ -47,5 +47,3 @@
 ## Tips, tricks and gotchas
 
 [[Conditional resource targetting|Conditional-resource-targetting]]
-
-[[Resource dependency resolution|Resource-dependency-resolution]]
