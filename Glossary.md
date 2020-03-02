@@ -21,7 +21,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Float** - another term for **Slack**
 * **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Gantt Chart** - a type of bar chart that illustrates a project schedule as well as dependency relationships between activities (see [[Gantt Chart|Gantt-chart]])
-* **Geometric Risk** - see [[Geomatric risk|Geometric-risk]]
+* **Geometric Risk** - see [[Geometric risk|Geometric-risk]]
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: **None**, **Direct** and **Indirect** - see [[Costs|Costs]])
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities

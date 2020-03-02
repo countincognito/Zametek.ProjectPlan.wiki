@@ -36,7 +36,7 @@
 
 [[Fibonacci risk|Fibonacci-risk]]
 
-[[Geomatric risk|Geometric-risk]]
+[[Geometric risk|Geometric-risk]]
 
 [[Cyclomatic complexity|Cyclomatic-complexity]]
 
