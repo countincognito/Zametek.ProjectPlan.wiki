@@ -40,12 +40,10 @@
 
 [[Cyclomatic complexity|Cyclomatic-complexity]]
 
-Duration
+[[Duration|Duration]]
 
 [[Costs|Costs]]
 
 ## Tips, tricks and gotchas
 
-Conditional resource targetting
-
-Resource dependency resolution
+[[Conditional resource targetting|Conditional-resource-targetting]]
