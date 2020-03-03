@@ -41,3 +41,9 @@ The following example describes the steps to find the optimal number of Develope
 ## Please note
 
 Naturally, the algorithm Project Plan uses to allocate activities to resources is not perfect. Tricks like this do _not_ replace the skills required to produce a high-quality project design. However, it may help save time by producing quick and reasonable representations of what restricted-resource project plans can look like.
+
+For more details see:
+
+* [[Activities|Activities]]
+* [[Resources|Resources]]
+* [[Explicit Targets & Target Resources|Explicit-targets-target-resources]]
