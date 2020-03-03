@@ -4,14 +4,14 @@ As a reminder, here are some of the core principles of how Project Plan operates
 
 * **Activities**:
   * Activities are any tasks that have to be completed as part of a project
-  * Each activity includes (among other things) a unique ID, a name, an estimated duration, a list of **target resources**, and a list of other activities on which it depends
-  * If an activity has listed **target resources**, then it can _only_ be allocated to resources on that list
-  * If an activity has _no_ listed **target resources**, then it may be allocated to any resource that is able to receive it
+  * Each activity includes (among other things) a unique ID, a name, an estimated duration, a list of **Target Resources**, and a list of other activities on which it depends
+  * If an activity has listed **Target Resources**, then it can _only_ be allocated to resources on that list
+  * If an activity has _no_ listed **Target Resources**, then it may be allocated to any resource that is able to receive it
 * **Resources**:
   * Resources are people, tools, etc., that are given work to do (i.e. allocated activities)
-  * Each resource includes (among other things) a unique ID, a name, a unit cost, and whether or not it is an **explicit target**
-  * If a resource is marked as an **explicit target**, then it may _only_ work on activities that include it in their list of **target resources**
-  * If a resource is _not_ marked as an **explicit target**, then it may work on any activities that it is free to receive
+  * Each resource includes (among other things) a unique ID, a name, a unit cost, and whether or not it is an **Explicit Target**
+  * If a resource is marked as an **Explicit Target**, then it may _only_ work on activities that include it in their list of **Target Resources**
+  * If a resource is _not_ marked as an **Explicit Target**, then it may work on any activities that it is free to receive
 
 The above details are important and warrant some elucidation. Here are a few examples of the various combinations that can occur:
 
@@ -50,3 +50,4 @@ For more details see:
 
 * [[Activities|Activities]]
 * [[Resources|Resources]]
+* [[Conditional resource targetting|Conditional-resource-targetting]]

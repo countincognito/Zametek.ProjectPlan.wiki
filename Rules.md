@@ -7,11 +7,11 @@ Project Plan follows strict rules whenever it compiles a project:
   * All its dependencies are satisfied; and
   * Sufficient resources are available at the necessary point in time
 * An activity _must_ be allocated to _one or more_ available resources (depending on the constraints) in order for it to be scheduled
-  * It is possible to allocate an activity to multiple resources using **target resources** and the **AND** **resource operator**
-  * If an activity needs to be allocated to only a single resource (from a list of possible resources) then this can be specified using **target resources** and the **OR** **resource operator**
-  * If _no_ **target resources** are specified, then the activity will be allocated to the first, single available resource by default
+  * It is possible to allocate an activity to multiple resources using **Target Resources** and the **AND** **Resource Operator**
+  * If an activity needs to be allocated to only a single resource (from a list of possible resources) then this can be specified using **Target Resources** and the **OR** **Resource Operator**
+  * If _no_ **Target Resources** are specified, then the activity will be allocated to the first, single available resource by default
 * If _no_ resources are included as inputs to a project, then Project Plan will do two things:
-  * It will ignore any **target resources** that an activity may have listed
+  * It will ignore any **Target Resources** that an activity may have listed
   * It will assume an infinite availability of resources and automatically generate a new (ghost) resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
 
 For more details see:
