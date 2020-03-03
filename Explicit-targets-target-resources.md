@@ -50,4 +50,4 @@ For more details see:
 
 * [[Activities|Activities]]
 * [[Resources|Resources]]
-* [[Conditional resource targetting|Conditional-resource-targetting]]
+* [[Conditional resource targeting|Conditional-resource-targeting]]

@@ -50,4 +50,4 @@
 
 ## Tips, tricks and gotchas
 
-[[Conditional resource targetting|Conditional-resource-targetting]]
+[[Conditional resource targeting|Conditional-resource-targeting]]
