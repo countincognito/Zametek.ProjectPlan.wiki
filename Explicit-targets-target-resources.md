@@ -19,26 +19,32 @@ The above details are important and warrant some elucidation. Here are a few exa
   * **Activity-A** lists _no_ target resources
   * **Resource-1** is _not_ marked as an explicit target
   * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+    * Because neither **Activity-A** nor **Resource-1** have any constraints on activity allocation
 * Scenario 2:
   * **Activity-A** lists _no_ target resources
   * **Resource-1** _is_ marked as an explicit target
   * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+    * Because **Activity-A** can be allocated to any available resource, but **Resource-1** must be explicitly listed in an activity's target resources in order to receive that activity
 * Scenario 3:
-  * **Activity-A** lists **Resource-1** in its target resources
+  * **Activity-A** _does_ list **Resource-1** in its target resources
   * **Resource-1** is _not_ marked as an explicit target
   * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+    * Because **Activity-A** can only be allocated to one of its target resources, and **Resource-1** is free to receive any activity
 * Scenario 4:
-  * **Activity-A** lists **Resource-1** in its target resources
+  * **Activity-A** _does_ list **Resource-1** in its target resources
   * **Resource-1** _is_ marked as an explicit target
   * Therefore, **Activity-A** _can_ be allocated to **Resource-1**
+    * Because **Activity-A** can only be allocated to one of its target resources, and **Resource-1** must be explicitly listed in an activity's target resources in order to receive that activity
 * Scenario 5:
-  * **Activity-A** lists **Resource-2** in its target resources
+  * **Activity-A** does _not_ list **Resource-1** in its target resources (but lists other resources)
   * **Resource-1** is _not_ marked as an explicit target
   * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+    * Because **Activity-A** can only be allocated to one of its target resources, even though **Resource-1** is free to receive any activity
 * Scenario 6:
-  * **Activity-A** lists **Resource-2** in its target resources
+  * **Activity-A** does _not_ list **Resource-1** in its target resources (but lists other resources)
   * **Resource-1** _is_ marked as an explicit target
   * Therefore, **Activity-A** _cannot_ be allocated to **Resource-1**
+    * Because **Activity-A** can only be allocated to one of its target resources, and **Resource-1** must be explicitly listed in an activity's target resources in order to receive that activity
 
 For more details see:
 
