@@ -49,7 +49,7 @@ Inline with the **Target Resources** field, each activity also has a **Resource 
 
 ## Explicit Targets
 
-If the **Target Resources** field is left empty, then Project Plan will allocate the corresponding activity to the first available resource it can find. However, this depends on whether an available resource is marked as an **Explicit Target**. If a resource is _not_ marked as an explicit target, then any activity can be allocated to it if:
+If the **Target Resources** field is left empty, then Project Plan will allocate the corresponding activity to the first available resource it can find. However, this depends on whether or not an available resource is marked as an **Explicit Target**. If a resource is marked as an explicit target then Project Plan will only allocate it an activity if (**and only if**) that same resource is listed in the activity's **Target Resources** field. If a resource is _not_ marked as an explicit target, then any activity can be allocated to it if:
 
 * The activity has an empty **Target Resources** field; or
 * The activity has included the resource in its **Target Resources** field
@@ -57,3 +57,4 @@ If the **Target Resources** field is left empty, then Project Plan will allocate
 For more details see:
 
 * [[Resources|Resources]]
+* [[Explicit Targets & Target Resources|Explicit-targets-target-resources]]

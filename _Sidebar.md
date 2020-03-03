@@ -6,6 +6,8 @@
 
 [[Introduction|Introduction]]
 
+[[Rules|Rules]]
+
 [[Glossary|Glossary]]
 
 ## Usage and Settings
@@ -19,6 +21,8 @@
 [[Activities|Activities]]
 
 [[Resources|Resources]]
+
+[[Explicit Targets & Target Resources|Explicit-targets-target-resources]]
 
 [[Project compilation|Project-compilation]]
 

@@ -39,6 +39,7 @@ In effect, this means that any resources marked as explicit targets will be igno
 For more details see:
 
 * [[Activities|Activities]]
+* [[Explicit Targets & Target Resources|Explicit-targets-target-resources]]
 
 ## Resource Costing and Inter-activity Allocation
 
