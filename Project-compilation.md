@@ -47,9 +47,11 @@ For more details see:
 
 The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for an _implicit_ dependency to exist between two (or more) activities (i.e. even when no such dependencies are listed in the upstream activity's **Dependencies** field).
 
-Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources). Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency.
+Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources), and they could theoretically be scheduled at the same time. Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time.
 
-When an activity is allocated to a given resource, Project Plan takes this into account and adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource. These values will dynamically change during project compilation and cannot be edited manually.
+In this situation, Project Plan picks an order for the activities so that they do not overlap when allocated to specific resources. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency. The similar behaviour in Microsoft Project would be **Resource Leveling**, but Project Plan does this by default.
+
+When an activity is allocated to a given resource, Project Plan adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource in order to enforce this chosen order. These values will dynamically change during project compilation and cannot be edited manually.
 
 ## Resourced Cyclomatic Complexity
 
