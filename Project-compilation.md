@@ -6,6 +6,8 @@ Project recompilation is automatic by default. However, for larger projects auto
 
 When automatic recompilation is disabled, the project will wait for the user to actively request a compilation via the menu bar (`Compile -> Compile`). During this time, any displayed outputs that are considered "stale" will be highlighted with a red outline until a compilation is performed and the calculations are up-to-date.
 
+Any outputs that have to regenerated manually (e.g. the `Gantt Chart` and `Arrow Graph` tabs) will be similarly highlighted with red outlines whenever their data is considered "stale", even with automatic recompilation activated.
+
 ## Compilation Errors
 
 If a project has been configured incorrectly, or the input data is logically inconsistent, then this will produce an invalid compilation and errors will be flagged up. These errors are displayed in the output window at the bottom of the `Activities` tab.
