@@ -20,10 +20,10 @@ Project Plan uses simple JSON format files to store its data. These use the exte
 
 You can open an existing project plan file via the menu bar (`File -> Open...`) or via the keyboard shortcut (`Ctrl+O`).
 
-## Import Microsoft Project Files (MPP)
+## Import Microsoft Project Files (XML)
 
-Project Plan can also import activity and resource data from an existing Microsoft Project file. These use the extension **.mpp**.
+Project Plan can also import activity and resource data from an exported Microsoft Project file. These use the extension **.xml**.
 
-You can import an existing Microsoft Project file via the menu bar (`File -> Import...`).
+You will first need to export the Microsoft Project data to an **.xml** file, and then import it via the menu bar (`File -> Import...`).
 
 **Note**: any configuration settings that cannot be garnered from an Microsoft Project file (e.g. arrow graph settings) will reset to default values.
