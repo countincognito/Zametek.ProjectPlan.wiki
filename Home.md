@@ -7,6 +7,4 @@ While Project Plan can help to simplify the process of project design, it is _no
 
 ## Installation
 
-To install, download the latest zip file from [Releases](https://github.com/countincognito/Zametek.ProjectPlan/releases), extract the contents to a separate folder, from the new folder run the `setup.exe` file and follow the instructions.
-
-**Note**: you will likely see warnings come up during installation due to the installer being unverified - if this causes an issue then it may be best to simply build from [Source](https://github.com/countincognito/Zametek.ProjectPlan).
+To install, download the latest zip file from [Releases](https://github.com/countincognito/Zametek.ProjectPlan/releases) and extract the contents to a separate folder. The most recent `ProjectPlan.exe` can run as a stand-alone executable, but does require [DotNet Core 3.1](https://dotnet.microsoft.com/download/dotnet-core) (or above) in order to run.

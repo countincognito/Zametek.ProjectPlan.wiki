@@ -23,19 +23,28 @@ These include:
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream non-critical activities
 * **Minimum FS (Minimum Free Slack)** - (editable) a user-defined value for the minimum FS that a given activity must have after a project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - (editable) a user-defined value for the minimum EST that a given activity must have after a project is compiled (displayed as either a day or a date)
+* **Maximum LFT (Maximum Latest Finish Time)** - (editable) a user-defined value for the maximum LFT that a given activity must have after a project is compiled (displayed as either a day or a date)
 * **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
+* **No Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Activity Name** - (editable) the user-defined name for the activity
+* **Notes** - (editable) the user-defined field for any additional information
 
-## Minimum FS and EST
+## Minimum FS, Minimum EST and Maximum LFT
 
 By default, Project Plan will try to minimise the scheduled time required to complete a project using some simple network heuristics. However, there are occasions when it is necessary to inject additional slack into a project (e.g. in order to reduce risk of schedule slippage).
 
 Project Plan allows the user to increase a project's available slack in two ways (depending on preference):
 
 * **Minimum FS (Minimum Free Slack)** - by editing this field, the user forces Project Plan to ensure that an activity has a minimum amount of free slack once the project is compiled
-* **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user forces Project Plan to ensure that an activity may only be started after a given time (this has the effect of increasing slack for any upstream dependencies)
+* **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user prvents Project Plan from scheduling an activity _before_ a given point in time (this has the effect of increasing slack for any upstream dependencies)
+
+Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents Project Plan from scheduling an activity _after_ a given point in time. Much like MS Project, this can sometimes result in the project compilation producing negative values. These should be fixed as soon as possible when they appear.
+
+In order to fix an activity to a given period, simply set the **Minimum EST** and the **Maximum LFT** to the start the end times of that period.
+
+**Note**: the fields **Minimum FS** and **Maximum LFT** cannot be set at the same time.
 
 For more details see:
 
@@ -46,6 +55,16 @@ For more details see:
 Each activity has a **Target Resources** field: this is displayed as a drop-down list where the user can specify that the corresponding activity can only be assigned to the subset of selected resources. This means that when an activity is due to start, even if the selected target resources are unavailable and another resource is available, Project Plan will delay the start time for that activity until one (or more) of the target resources is available.
 
 Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list where the user can specify whether the activity must be allocated to all the selected target resources (**AND**), or allocated to only one of the selected target resources (**OR**). Many project planning tools will only offer the equivalent of the **AND** operator when handling allocation to resources; the **OR** operator allows Project Plan greater degrees of freedom during compilation.
+
+## No Cost Activities
+
+If an activity is marked with the **No Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ingnored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
+
+When combined with the **Minimum EST** and the **Maximum LFT** fields, the **No Cost** field can be used to include vacation times or periods when specific resources as unavailable.
+
+For more details see:
+
+* [[Resources|Resources]]
 
 ## Explicit Targets
 

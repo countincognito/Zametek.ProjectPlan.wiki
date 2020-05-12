@@ -27,8 +27,10 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities
 * **LFT (Latest Finish Time)** - the latest an activity can finish according to the critical path analysis and the availability of resources
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources
+* **Maximum LFT (Maximum Latest Finish Time)** - a user-defined value for the maximum LFT that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum EST (Minimum Earliest Start Time)** - a user-defined value for the minimum EST that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum FS (Minimum Free Slack)** - a user-defined value for the minimum FS that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
+* **No Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [[Arrow graph|Arrow-graph]])
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
