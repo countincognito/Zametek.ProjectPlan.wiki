@@ -40,7 +40,7 @@ Project Plan allows the user to increase a project's available slack in two ways
 * **Minimum FS (Minimum Free Slack)** - by editing this field, the user forces Project Plan to ensure that an activity has a minimum amount of free slack once the project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user prvents Project Plan from scheduling an activity _before_ a given point in time (this has the effect of increasing slack for any upstream dependencies)
 
-Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents Project Plan from scheduling an activity _after_ a given point in time. Much like MS Project, this can sometimes result in the project compilation producing negative values. These should be fixed as soon as possible when they appear.
+Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents Project Plan from scheduling an activity _after_ a given point in time. Much like [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software), this can sometimes result in the project compilation producing negative values. These should be fixed as soon as possible when they appear.
 
 In order to fix an activity to a given period, simply set the **Minimum EST** and the **Maximum LFT** to the start the end times of that period.
 
