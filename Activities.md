@@ -58,7 +58,7 @@ Inline with the **Target Resources** field, each activity also has a **Resource 
 
 ## No Cost Activities
 
-If an activity is marked with the **No Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ingnored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
+If an activity is marked with the **No Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ignored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
 
 When combined with the **Minimum EST** and the **Maximum LFT** fields, the **No Cost** field can be used to include vacation times or periods when specific resources as unavailable.
 
