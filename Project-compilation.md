@@ -16,6 +16,7 @@ Compilation errors will typically occur for the following reasons:
 
 * Circular dependencies between activities
 * Missing dependencies (i.e. an activity lists a non-existant activity as a dependency)
+* Invalid constraints (i.e. an activity has constraints that are mutually exclusive, such as having **Minimum FS** and **Maximum LFT** set at the same time)
 * Having all resources marked as explicit targets, while also having activities with no target resources listed
 
 For more details see:
