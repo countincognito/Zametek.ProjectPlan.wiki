@@ -20,25 +20,25 @@ When rendering an arrow graph, the different levels of slack associated with eac
 There are four criticality categories:
 
 * **Critical**
-  * ![critical_TS]
+  * $0\leq{TS}\leq{1}$
   * Default colour black
-  * Default **Criticality Weight** ![critical_crit_weight]
-  * Default **Fibonacci Weight** ![critical_fib_weight]
+  * Default **Criticality Weight** $=4.00$
+  * Default **Fibonacci Weight** $=4.24$
 * **High Risk**
-  * ![highrisk_TS]
+  * $2\leq{TS}\leq{9}$
   * Default colour red
-  * Default **Criticality Weight** ![highrisk_crit_weight]
-  * Default **Fibonacci Weight** ![highrisk_fib_weight]
+  * Default **Criticality Weight** $=3.00$
+  * Default **Fibonacci Weight** $=2.62$
 * **Medium Risk**
-  * ![mediumrisk_TS]
+  * $10\leq{TS}\leq{25}$
   * Default colour yellow
-  * Default **Criticality Weight** ![mediumrisk_crit_weight]
-  * Default **Fibonacci Weight** ![mediumrisk_fib_weight]
+  * Default **Criticality Weight** $=2.00$
+  * Default **Fibonacci Weight** $=1.62$
 * **Low Risk**
-  * ![lowrisk_TS]
+  * $25<TS$
   * Default colour green
-  * Default **Criticality Weight** ![lowrisk_crit_weight]
-  * Default **Fibonacci Weight** ![lowrisk_fib_weight]
+  * Default **Criticality Weight** $=1.00$
+  * Default **Fibonacci Weight** $=1.00$
 
 Arrow graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Arrow Graph Settings` window. This can be opened either via the menu bar (`Settings -> Arrow Graph...`) or via the keyboard shortcut (`Ctrl+G`).
 
@@ -48,18 +48,3 @@ For more details see:
 * [[Activity risk|Activity-risk]]
 * [[Criticality risk|Criticality-risk]]
 * [[Fibonacci risk|Fibonacci-risk]]
-
-[critical_TS]: https://chart.apis.google.com/chart?cht=tx&chl=0\leq{TS}\leq{1}
-[highrisk_TS]: https://chart.apis.google.com/chart?cht=tx&chl=2\leq{TS}\leq{9}
-[mediumrisk_TS]: https://chart.apis.google.com/chart?cht=tx&chl=10\leq{TS}\leq{25}
-[lowrisk_TS]: https://chart.apis.google.com/chart?cht=tx&chl=25<TS
-
-[critical_crit_weight]: https://chart.apis.google.com/chart?cht=tx&chl==4.00
-[highrisk_crit_weight]: https://chart.apis.google.com/chart?cht=tx&chl==3.00
-[mediumrisk_crit_weight]: https://chart.apis.google.com/chart?cht=tx&chl==2.00
-[lowrisk_crit_weight]: https://chart.apis.google.com/chart?cht=tx&chl==1.00
-
-[critical_fib_weight]: https://chart.apis.google.com/chart?cht=tx&chl==4.24
-[highrisk_fib_weight]: https://chart.apis.google.com/chart?cht=tx&chl==2.62
-[mediumrisk_fib_weight]: https://chart.apis.google.com/chart?cht=tx&chl==1.62
-[lowrisk_fib_weight]: https://chart.apis.google.com/chart?cht=tx&chl==1.00

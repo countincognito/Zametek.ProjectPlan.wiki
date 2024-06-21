@@ -6,13 +6,13 @@ As a rule-of-thumb, when writing code most software developers would aim for a c
 
 The `Cyclomatic Complexity` metric is defined as:
 
-![cyclomatic_complexity]
+$$E-N+2P$$
 
 where:
 
-* ![E] is the number of edges of the graph
-* ![N] is the number of nodes of the graph
-* ![P] is the number of [connected components](https://en.wikipedia.org/wiki/Component_(graph_theory))
+* $E$ is the number of edges of the graph
+* $N$ is the number of nodes of the graph
+* $P$ is the number of [connected components](https://en.wikipedia.org/wiki/Component_(graph_theory))
 
 ## Resourced Cyclomatic Complexity
 
@@ -21,8 +21,3 @@ Resource dependencies are not automatically taken into account when calculating 
 For more details see:
 
 * [[Project compilation|Project-compilation]]
-
-[cyclomatic_complexity]: https://chart.apis.google.com/chart?cht=tx&chl=E-N%2B2P
-[E]: https://chart.apis.google.com/chart?cht=tx&chl=E
-[N]: https://chart.apis.google.com/chart?cht=tx&chl=N
-[P]: https://chart.apis.google.com/chart?cht=tx&chl=P
