@@ -1,6 +1,6 @@
 The `Activity Risk` metric is defined as:
 
-$$Risk=1-\frac{F_{1}+{...}+{F}_{i}+{...}+{F}_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}$$
+$$Risk=1-\frac{F_{1}+{...}+F_{i}+{...}+F_{N}}{M\times{N}}=1-\frac{\displaystyle\sum_{i=1}^{N}F_{i}}{M\times{N}}$$
 
 Where:
 

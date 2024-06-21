@@ -35,7 +35,7 @@ There are four criticality categories:
   * Default **Criticality Weight** $=2.00$
   * Default **Fibonacci Weight** $=1.62$
 * **Low Risk**
-  * $25<TS$
+  * $25\lt{TS}$
   * Default colour green
   * Default **Criticality Weight** $=1.00$
   * Default **Fibonacci Weight** $=1.00$

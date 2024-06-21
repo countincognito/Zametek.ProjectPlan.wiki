@@ -12,7 +12,7 @@ As the series progresses, the ratio between two consecutive Fibonacci numbers te
 
 The `Fibonacci Risk` metric is defined as:
 
-$$Risk=\frac{\varphi_{C}{N}_{C}+\varphi_{R}{N}_{R}+\varphi_{Y}{N}_{Y}+\varphi_{G}{N}_{G}}{\varphi_{C}{N}}$$
+$$Risk=\frac{\varphi_{C}N_{C}+\varphi_{R}N_{R}+\varphi_{Y}N_{Y}+\varphi_{G}N_{G}}{\varphi_{C}N}$$
 
 where:
 
@@ -24,7 +24,7 @@ where:
 * $N_{R}$ is the number of (red) high-risk activities
 * $N_{Y}$ is the number of (yellow) medium-risk activities
 * $N_{G}$ is the number of (green) low-risk activities
-* $N$ is the total number activities in the project, i.e. ${N}_{C}+{N}_{R}+{N}_{Y}+{N}_{G}$
+* $N$ is the total number activities in the project, i.e. $N_{C}+N_{R}+N_{Y}+N_{G}$
 
 Using the default settings from the `Arrow Graph Settings` window, the formula would be:
 
