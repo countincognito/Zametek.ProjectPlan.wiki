@@ -10,7 +10,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Cyclomatic Complexity** - a quantitative measure of the number of linearly independent paths through a network (see [[Cyclomatic complexity|Cyclomatic-complexity]])
 * **Dependency** - a specific relationship between two activities in which an upstream activity must be completed before the downstream activity can begin
 * **Direct Cost** - a price or cost that _can_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
-* **Display Order** - the order in which resources are displayed in charts and other visual representations
+* **Display Order** - the order in which resources and work streams are displayed in charts and other visual representations
 * **Dummy (Dummy Activity)** - an activity of zero duration that is created solely for the purpose of showing a specific relationship between other activities
 * **Duration** - the (estimated) time that will be required in order to complete an activity
 * **Earned-Value Analysis** - a project management technique for monitoring, evaluating and predicting project performance, based on measuring how much time and cost should have been spent when compared to how much work has actually been done (see [[Earned-value analysis|Earned-value-analysis]])
@@ -22,6 +22,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Gantt Chart** - a type of bar chart that illustrates a project schedule as well as dependency relationships between activities (see [[Gantt Chart|Gantt-chart]])
 * **Geometric Risk** - see [[Geometric risk|Geometric-risk]]
+* **Ignore Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: **None**, **Direct** and **Indirect** - see [[Costs|Costs]])
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities
@@ -30,8 +31,8 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Maximum LFT (Maximum Latest Finish Time)** - a user-defined value for the maximum LFT that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum EST (Minimum Earliest Start Time)** - a user-defined value for the minimum EST that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum FS (Minimum Free Slack)** - a user-defined value for the minimum FS that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
-* **No Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [[Arrow graph|Arrow-graph]])
+* **Phase** - a special type of work stream that can be used to define the start and end of an indirect cost (see [[Costs|Costs]])
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that both activities are allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
@@ -40,3 +41,4 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])
 * **Unit Cost** - the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
+* **Work Stream** - a category for grouping related activities

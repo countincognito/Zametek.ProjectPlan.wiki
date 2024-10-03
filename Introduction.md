@@ -4,13 +4,15 @@ As the name suggests, Project Plan is a tool to help with the creation, analysis
 
 It was originally designed to be used to help manage _software_ projects in particular. However, the principles by which it operates are generic enough to be usable with most simple business projects.
 
-You can think of Project Plan rather like a (very) trimmed down version of [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software). It recreates some of its core functionalities, such as resource allocation and critical path analysis. As such, a familiarity with the way Microsoft Project works is recommended. However, it also adds a few useful features that Microsoft Project does not provide out-of-the-box, such as arrow graph generation and resource dependency resolution - all of which are covered later on in this wiki.
+You can think of Project Plan as a (very) trimmed down version of [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software). It recreates some of its core functionalities, such as resource allocation and critical path analysis. As such, a familiarity with the way Microsoft Project works can be useful. However, it also adds a few extra features that Microsoft Project does not provide out-of-the-box; such as arrow graph generation and resource dependency resolution - all of which are covered later on in this wiki.
 
 ## How Project Plan works
 
 At its core, Project Plan is essentially an **activity** and **resource** scheduler. It combines a list of activities, resources, and settings in order to calculate a project plan.
 
 Project Plan is designed to work like a software compiler: every time a change is made to an activity, a resource, or a configuration setting, a "recompilation" of the project is triggered and a new plan is created.
+
+Most planning tools work by creating a list of activities and then assigning resources to those activities. However, this is not how things work in the real world. Project Plan does the opposite by assigning activities to available (or designated) resources. This difference is subtle but crucial, and can be leveraged to make planning easier and more reflective of real life.
 
 ## Critical Path Analysis
 

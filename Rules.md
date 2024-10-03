@@ -1,7 +1,9 @@
 Project Plan follows strict rules whenever it compiles a project:
 
-* A resource will _only_ be allocated an activity if it is necessary (i.e. Project Plan will always try to compile a project with the fewest possible resources, within the given constraints)
+* A resource will _only_ be allocated an activity if it is absolutely necessary
+  * i.e. Project Plan will always try to compile a project with the fewest possible resources, within the given constraints
 * A resource may only work on _one_ activity (at most) at any given point in time
+  * This is only true in the planning stage - the tracking of resource effort is unrestricted
 * An activity can be allocated to _one or more_ resources at any given point in time
 * An activity _cannot_ be scheduled within a project plan unless:
   * All its dependencies are satisfied; and
