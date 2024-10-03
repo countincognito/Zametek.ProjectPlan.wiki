@@ -14,7 +14,7 @@ For more details see:
 * [[Activities|Activities]]
 * [[Resources|Resources]]
 
-## Open Project Plan Files (ZPP)
+## Project Plan Files (ZPP)
 
 Project Plan uses simple JSON format files to store its data. These use the extension **.zpp**.
 
@@ -22,7 +22,7 @@ You can open an existing project plan file via the menu bar (`File -> Open...`) 
 
 An example file can be found [here](assets/sample.zpp).
 
-## Import Microsoft Excel Files (XLSX)
+## Microsoft Excel Files (XLSX)
 
 Project Plan can also import raw data from an Excel file. The format is similar to the an exported Excel file (see [[Outputs|Outputs]]), but does not require the columns or worksheets that include calculated data.
 
@@ -32,7 +32,7 @@ You can import an Excel file via the menu bar (`File -> Import...`).
 
 An example file can be found [here](assets/sample_import.xlsx).
 
-## Import Microsoft Project Files (MPP and XML)
+## Microsoft Project Files (MPP and XML)
 
 Project Plan can also import activity and resource data from a Microsoft Project file. These use the extension **.mpp** and **.xml**.
 

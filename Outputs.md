@@ -8,7 +8,7 @@ You can save an existing project to file via the menu bar (`File -> Save`) or vi
 
 An example file can be found [here](assets/sample.zpp).
 
-## Export Microsoft Excel Files (XLSX)
+## Microsoft Excel Files (XLSX)
 
 Project Plan can also export raw and calculated data to an Excel file. The format is similar to the an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
 
@@ -18,60 +18,70 @@ You can export an Excel file via the menu bar (`File -> Export...`).
 
 An example file can be found [here](assets/sample_export.xlsx).
 
+## Gantt Chart
 
+When a project is successfully compiled, the gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` dropdown. The chart can also be annotated according to the grouping using the `Annotation Style` dropdown. Groups can be labelled using the `Label Groups` switch. The project finish can be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
 
+A gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
-## Export Gantt Chart
+**Note**: when exporting the chart the width is determined by the size of the image displayed on screen. However, the height will be altered to accommodate any text or annotations.
 
+Here is an example of a basic gantt chart:
 
+![Sample gantt chart](assets/sample_gantt.png)
 
+Here is an example of a grouped and annotated gantt chart:
 
+![Sample grouped and annotated gantt chart](assets/sample_gantt_grouped.png)
 
+## Arrow Graph
 
+When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab. This image is static, but it can be zoomed and panned. The graph is constructed according to the project activity network and the `Arrow Graph Settings`.
 
-## Export Arrow Graph
+An arrow graph can be saved by right-clicking on the image and selecting `Save As...`. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`.
 
-When a project is successfully compiled, it is possible to generate an arrow graph network diagram on the `Arrow Graph` tab via the `Generate Arrow Graph` button. This graph is constructed according to the project activity network, and the `Arrow Graph Settings`.
+An arrow graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) format can be easily rendered on screen using tools such as [yEd](https://www.yworks.com/products/yed), which allows for custom presentation of the activity network.
 
-Once an arrow graph has been generated, a copy can be exported via the `Export to GraphML` button. This will open a dialog window allowing you to specify the name and location of the new file.
+Here is an example of an arrow graph:
 
-The arrow graph export file uses the [GraphML](https://en.wikipedia.org/wiki/GraphML) format, which can be easily rendered on screen using tools such as [yEd](https://www.yworks.com/products/yed).
+![Sample arrow diagram](assets/sample_arrow_diagram.png)
 
 For more details see:
 
 * [[Arrow graph|Arrow-graph]]
 
-## Export Resource Chart
+## Resource Chart
 
 When a project is successfully compiled, a resource chart will be automatically generated in the `Resource Chart` tab. This chart is constructed according to how the various activities are allocated to the project resources, and the `Resource Settings`.
 
-The resource chart image can be copied to the clipboard using the `Chart to Clipboard` button. The height and width of the image can be set using the `Height` and `Width` number spinners (respectively) - these values are measured in pixels.
+A resource chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
-The data behind a resource chart can be exported to a **.csv** file using the `Export to CSV` button. This file will contain:
+**Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 
-* A column for the time schedule (either in number of days or specific dates)
-* Columns for each of the resources
+Here is an example of a resource chart:
 
-The values for the resource columns will appear as either 0 or 1 for each day, or (if the `Export as costs` box is checked) as 0 or the unit value specified in `Resource Settings` for the given resource.
+![Sample resource chart](assets/sample_resource.png)
 
 For more details see:
 
 * [[Dates|Dates]]
 * [[Resources|Resources]]
 
-## Export Earned-Value Chart
+## Earned-Value Chart
 
-When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network.
+When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network. Any projections for planning, progress or effort can be added using the `View Projections` switch.
 
-The earned-value chart image can be copied to the clipboard using the `Chart to Clipboard` button. The height and width of the image can be set using the `Height` and `Width` number spinners (respectively) - these values are measured in pixels.
+An earned-value chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
-The data behind a earned-value chart can be exported to a **.csv** file using the `Export to CSV` button. This file will contain:
+**Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 
-* A column for the time schedule (either in number of days or specific dates)
-* A column for the activity ID
-* A column for the activity name
-* A column for the earned-value (measured as days)
-* A column for the earned-value (measured as %)
+Here is an example of a basic earned-value chart:
+
+![Sample EV chart](assets/sample_ev.png)
+
+Here is an example of an earned-value chart with projections:
+
+![Sample EV chart with projections](assets/sample_ev_projections.png)
 
 For more details see:
 
