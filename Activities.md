@@ -10,6 +10,7 @@ These include:
 
 * **ID** - the unique integer identifier for the activity
 * **Duration** - (editable) a user-defined value representing the number of days required to complete the activity
+* **Activity Name** - (editable) the user-defined name for the activity
 * **Dependencies** - (editable) a user-defined (comma-separated) list of activity IDs for upstream activities that must be completed before the activity can begin
 * **Resource Dependencies** - a comma-separated list of activity IDs for upstream activities that must be completed before the activity can begin, created by virtue of the fact that the activity is allocated to one (or more) resources that are shared with the upstream activities, therefore the upstream activities must be completed before the necessary resources are available
 * **Dummy** - a toggle indicating whether or not the activity is a dummy (i.e. zero duration) created solely for the purpose of showing a specific relationship between other activities
@@ -24,11 +25,12 @@ These include:
 * **Minimum FS (Minimum Free Slack)** - (editable) a user-defined value for the minimum FS that a given activity must have after a project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - (editable) a user-defined value for the minimum EST that a given activity must have after a project is compiled (displayed as either a day or a date)
 * **Maximum LFT (Maximum Latest Finish Time)** - (editable) a user-defined value for the maximum LFT that a given activity must have after a project is compiled (displayed as either a day or a date)
+* **Target Work Streams** - (editable) defines the list of work streams into which a given activity is grouped
 * **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
-* **No Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
+* **Ignore Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
-* **Activity Name** - (editable) the user-defined name for the activity
+* **Completed** - the percentage that a given activity is marked as completed in the `Tracker` tab
 * **Notes** - (editable) the user-defined field for any additional information
 
 ## Minimum FS, Minimum EST and Maximum LFT
@@ -38,7 +40,7 @@ By default, Project Plan will try to minimise the scheduled time required to com
 Project Plan allows the user to increase a project's available slack in two ways (depending on preference):
 
 * **Minimum FS (Minimum Free Slack)** - by editing this field, the user forces Project Plan to ensure that an activity has a minimum amount of free slack once the project is compiled
-* **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user prvents Project Plan from scheduling an activity _before_ a given point in time (this has the effect of increasing slack for any upstream dependencies)
+* **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user prevents Project Plan from scheduling an activity _before_ a given point in time (this has the effect of increasing slack for any upstream dependencies)
 
 Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents Project Plan from scheduling an activity _after_ a given point in time. Much like [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software), this can sometimes result in the project compilation producing negative values. These should be fixed as soon as possible when they appear.
 
@@ -50,17 +52,24 @@ For more details see:
 
 * [[Project compilation|Project-compilation]]
 
+## Target Work Streams
+
+Each activity has a **Target Work Streams** field: this is displayed as a drop-down list where the user can specify that the corresponding activity should be grouped into the subset of selected work streams.
+
+Activities with allocated work streams can be grouped and annotated accordingly when presented in the gantt chart (see [[Gantt chart|Gantt-chart]])
+
+A more significant use of work streams is when a work stream is also marked as a `Phase`. A work stream, that is also a phase, can be used to determine the period for which the cost of an indirect resource is calculated.
+
+For more details see:
+
+* [[Work Streams|Work-streams]]
+* [[Resources|Resources]]
+
 ## Target Resources
 
 Each activity has a **Target Resources** field: this is displayed as a drop-down list where the user can specify that the corresponding activity can only be assigned to the subset of selected resources. This means that when an activity is due to start, even if the selected target resources are unavailable and another resource is available, Project Plan will delay the start time for that activity until one (or more) of the target resources is available.
 
 Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list where the user can specify whether the activity must be allocated to all the selected target resources (**AND**), or allocated to only one of the selected target resources (**OR**). Many project planning tools will only offer the equivalent of the **AND** operator when handling allocation to resources; the **OR** operator allows Project Plan greater degrees of freedom during compilation.
-
-## No Cost Activities
-
-If an activity is marked with the **No Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ignored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
-
-When combined with the **Minimum EST** and the **Maximum LFT** fields, the **No Cost** field can be used to include vacation times or periods when specific resources as unavailable.
 
 For more details see:
 
@@ -77,3 +86,13 @@ For more details see:
 
 * [[Resources|Resources]]
 * [[Explicit Targets & Target Resources|Explicit-targets-target-resources]]
+
+## No Cost Activities
+
+If an activity is marked with the **Ignore Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ignored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
+
+When combined with the **Minimum EST** and the **Maximum LFT** fields, the **Ignore Cost** field can be used to include vacation times or periods when specific resources as unavailable.
+
+For more details see:
+
+* [[Resources|Resources]]

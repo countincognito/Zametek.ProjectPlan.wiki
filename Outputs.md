@@ -20,7 +20,7 @@ An example file can be found [here](assets/sample_export.xlsx).
 
 ## Gantt Chart
 
-When a project is successfully compiled, the gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` dropdown. The chart can also be annotated according to the grouping using the `Annotation Style` dropdown. Groups can be labelled using the `Label Groups` switch. The project finish can be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
+When a project is successfully compiled, the gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` drop-down. The chart can also be annotated according to the grouping using the `Annotation Style` drop-down. Groups can be labelled using the `Label Groups` switch. The project finish can be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
 
 A gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
