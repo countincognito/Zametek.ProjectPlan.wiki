@@ -6,15 +6,13 @@ Project Plan works the other way round: resources are real-world items (i.e. ass
 
 ## Resource Settings
 
-Resources can be added to a project via the `Resource Settings` window. This can be opened either via the menu bar (`Settings -> Resources...`) or via the keyboard shortcut (`Ctrl+R`).
+You can add or remove resources from a project using the `Add` and `Delete` buttons (respectively) in the `Resource Settings` tab. You will need to highlight the resources you wish to remove before the `Delete` button will work.
 
-You can add or remove resources from a project using the `Add` and `Delete` buttons (respectively) in the `Resource Settings` window. You will need to highlight the resources you wish to remove before the `Delete` button will work.
-
-When no resources are specified in the `Resource Settings` window, then Project Plan will automatically assume that infinite resources are available dynamically add the necessary "ghost" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any ghost resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` window.
+When no resources are specified, then Project Plan will automatically assume that infinite resources are available and dynamically add the necessary "ghost" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any ghost resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab.
 
 ## Disabling Resources
 
-Project Plan can be forced to ignore any listed resources using the `Disable Resources` checkbox at the bottom of the `Resource Settings` window. When this option is checked it is equivalent to having no resources listed at all, and so Project Plan will compile the project as if there were infinite resources available (see above). This simply saves the user having to add and remove resources from the project manually in order to run a quick comparison.
+Project Plan can be forced to ignore any listed resources using the `Disable Resources` switch in `Resource Settings` tab. When this option is checked it is equivalent to having no resources listed at all, and so Project Plan will compile the project as if there were infinite resources available (see above). This simply saves the user time instead of having to add and remove resources from the project manually in order to run a quick comparison.
 
 ## Fields
 
@@ -24,7 +22,9 @@ These include:
 
 * **ID** - the unique integer identifier for the resource
 * **Explicit Target** - (editable) defines whether or not a resource will be allocated an activity if (and only if) the activity explicitly includes the resource in its list of target resources
-* **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: **None**, **Direct** and **Indirect**)
+* **Disabled** - (editable) defines whether or not a specific resource should be ignored during project compilation
+* **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect`)
+* **Inter-activity Phases** (editable) defines the list of work stream phases across which the cost of an indirect resource should be calculated (see [[Work Streams|Work-streams]])
 * **Unit Cost** - (editable) the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
 * **Display Order** - (editable) the order in which resources are displayed in charts and other visual representations
 * **Color** - (editable) the color used to represent the resource in charts and other visual representations
@@ -41,7 +41,7 @@ For more details see:
 * [[Activities|Activities]]
 * [[Explicit Targets & Target Resources|Explicit-targets-and-target-resources]]
 
-## Resource Costing and Inter-activity Allocation
+## Resource Cost, Inter-activity Allocation and Inter-activity Phases
 
 Since a resource can be an individual or an asset, it may be necessary to cost them differently when calculating a cost estimate for a project.
 
@@ -50,16 +50,28 @@ Calculating the cost of a resource depends on several factors:
 * When the resource is performing (or being used to perform) an activity
 * The unit cost of the resource
 * The inter-activity allocation category for the resource
+* The inter-activity phases associated with the resource (only for resources with an indirect inter-activity allocation)
 
 When a resource is performing a task, there will be a day-rate cost to engage that resource, which is calculated from the unit cost.
 
-Some resources only need to be paid for when they are allocated an activity (e.g. an external contractor, a key piece of equipment), either as wages or as a daily hire charge. The inter-activity allocation for these resources should be marked as **None**, because it is not necessary to pay for these resources when they are not being used.
+Some resources only need to be paid for when they are allocated an activity (e.g. an external contractor, a key piece of equipment, etc.), either as wages or as a daily hire charge. The inter-activity allocation for these resources should be marked as `None`, because it is not necessary to pay for these resources when they are not being used.
 
-Other resources need to be paid for from the time their first activity starts until the time their last activity ends (e.g. a salaried software engineer). The inter-activity allocation for these resources should be marked as **Direct**, because the project still needs to pay for them even if they are left idle in-between activities (an employee still needs to be paid a salary even when there is no work to do). Once their final activity is completed, they can be moved off the project (perhaps to a different project) and their cost can be accounted for elsewhere.
+Other resources need to be paid for from the time their first activity starts until the time their last activity ends (e.g. a salaried software engineer). The inter-activity allocation for these resources should be marked as `Direct`, because the project still needs to pay for them even if they are left idle in-between activities (an employee still needs to be paid a salary even when there is no work to do). Once their final activity is completed, they can be moved off the project (perhaps to a different project) and their cost can be accounted for elsewhere.
 
-The final category of resource is one that needs to be paid for throughout the lifecycle of the project, even if they are not assigned any specific activities (e.g. a project manager, a software architect, a rented office, a security guard). The inter-activity allocation for these resources should be marked as **Indirect**, because the project will always need to pay for them regardless of whether they are engaged in specific project activities. These are the costs that are likely to swamp the budget when a project is delayed, since they increase linearly with the length of the project rather than with the amount of work to be done.
+The final category of resource is one that needs to be paid for throughout the lifecycle of the project, even if they are not assigned any specific activities (e.g. a project manager, a software architect, a rented office, a security guard, etc.). The inter-activity allocation for these resources should be marked as `Indirect`, because the project will always need to pay for them regardless of whether they are engaged in specific project activities. These are the costs that are likely to swamp the budget when a project is delayed, since they increase linearly with the length of the project rather than with the amount of work to be done.
+
+By default, when a resource is marked with an inter-activity allocation of `Indirect`, the cost will be calculated for the entire length of the project. However, this cost calculation can be constrained by using the resource's list of inter-activity phases. The extent of the phases is subsequently determined by the schedule of activities within the project.
+
+To explain: each activity in a project has a **Target Work Streams** field, where the user can specify that the activity should be grouped into the subset of selected work streams. If a work stream is marked as a `Phase`, then it can also be used to determine the period for which the cost of an indirect resource is calculated. Usually, a phase begins from the start time of the first scheduled activity to the end time of the last scheduled activity, where both activities are marked with the corresponding work stream phase. When an indirect resource is marked with this same work stream phase, its final cost will be calculated for this time period instead of the entire length of the project.
+
+There two exceptions to this:
+
+1. If an indirect resource is allocated a specific activity to perform, which occurs outside of a given work stream phase, then the cost calculation is extended to include that same activity (essentially filling in the gap between the activity and the end points of the phase)
+1. Since phases can overlap each other, if an indirect resource is marked with more than one phase, then the total cost is calculated over the union of all the phases (from the earliest start time to the latest end time)
 
 For more details see:
 
 * [[Outputs|Outputs]]
 * [[Costs|Costs]]
+* [[Activities|Activities]]
+* [[Work Streams|Work-streams]]

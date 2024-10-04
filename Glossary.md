@@ -24,7 +24,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Geometric Risk** - see [[Geometric risk|Geometric-risk]]
 * **Ignore Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
-* **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: **None**, **Direct** and **Indirect** - see [[Costs|Costs]])
+* **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect` - see [[Costs|Costs]])
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities
 * **LFT (Latest Finish Time)** - the latest an activity can finish according to the critical path analysis and the availability of resources
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources
@@ -36,7 +36,7 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that both activities are allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
-* **Resource Operator** - defines how activities are allocated to target resources during project compilation: when **AND** then the activity is allocated to all the target resources; when **OR** then the activity is allocated to only one of the target resources (see [[Activities|Activities]])
+* **Resource Operator** - defines how activities are allocated to target resources during project compilation: when `AND` then the activity is allocated to all the target resources; when `OR` then the activity is allocated to only one of the target resources (see [[Activities|Activities]])
 * **Target Resources** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])

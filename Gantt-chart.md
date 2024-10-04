@@ -1,11 +1,24 @@
-Project Plan is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart) using the `Gantt Chart` tab. This chart is generated using the same resource schedules in the output panel at the bottom of the `Activities` tab.
+Project Plan is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), which is automatically rendered in the `Gantt Chart` tab when a project is successfully compiled. This chart is generated using the same resource schedules in the output panel at the bottom of the `Activities` tab.
 
-The Gantt chart is not automatically rendered, but needs to be generated using the `Generate Gantt Chart` button in the right-hand panel. The date marking the beginning of the chart is selected using the date picker - this value always defaults to the start date of the project, but can be subsequently altered.
+By default, the horizontal bars of the chart can be ordered according to start and end dates. They can also be grouped using the `Group by` drop-down. The available grouping values are: `None` (the default), `Resource` or `WorkStream`.
 
-The scope of the chart (i.e. the length of time displayed) can be altered using the `Days to show` input box.
+These groupings can also be annotated using the `Annotation Style` drop-down, which wraps the groupings in highlighted boxes. The available annotation style values are: `None` (the default), `Plain` (the boxes are highlighted in light blue) or `Color` (the boxes are highlighted with the color of the corresponding resource or workstream).
 
-The horizontal bars of the chart can be ordered according to start and end dates (by default), or can be grouped according to the resources to which they are allocated using the `Group by Resource` checkbox.
+Annotated groups can be labelled using the `Label Groups` switch, which displays the name of the corresponding resources or workstream at the top left corner of the highlighted annotation box.
+
+The project finish time can also be added to the top right corner of the chart using the `Show Project Finish` switch. This value will either be displayed as a number or as a date, depending on whether the `Show Dates` option is toggled under the `Settings` menu.
+ 
+Finally, any tracking values that exist in the `Tracker` tab can be highlighted in the chart using the `Show Tracking` switch.
+
+Here is an example of a basic Gantt chart:
+
+![Sample Gantt chart](assets/sample_gantt.png)
+
+Here is an example of a grouped and annotated Gantt chart:
+
+![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)
 
 For more details see:
 
 * [[Outputs|Outputs]]
+* [[Tracker|Tracker]]

@@ -1,28 +1,28 @@
-Project Plan runs on the model of a compiler: every change that is made to a project triggers a "recompilation", which automatically performs a critical path analysis, activity prioritisation, and activity-resource allocation. The outputs of the recompilation are displayed in the output window at the bottom of the `Activities` tab. This either displays resource schedules (on a successful compilation), or any relevant error messages.
+Project Plan runs on the model of a compiler: every change that is made to a project triggers a "recompilation", which automatically performs a critical path analysis, activity prioritisation, and activity-resource allocation. The outputs of the recompilation are displayed in the `Output` tab. This either displays resource schedules (on a successful compilation) or any relevant error messages.
 
 ## Automatic Recompilation
 
 Project recompilation is automatic by default. However, for larger projects automatic recompilation may be inconvenient due to the time taken to process everything. You can toggle this setting via the menu bar (`Compile -> Auto Compile`).
 
-When automatic recompilation is disabled, the project will wait for the user to actively request a compilation via the menu bar (`Compile -> Compile`). During this time, any displayed outputs that are considered "stale" will be highlighted with a red outline until a compilation is performed and the calculations are up-to-date.
-
-Any outputs that have to regenerated manually (e.g. the `Gantt Chart` and `Arrow Graph` tabs) will be similarly highlighted with red outlines whenever their data is considered "stale", even with automatic recompilation activated.
+When automatic recompilation is disabled, the project will wait for the user to actively request a compilation via the menu bar (`Compile -> Compile`). During this time, any displayed outputs that are considered "stale" will be highlighted with a red menu bar until a compilation is performed and the calculations are up-to-date.
 
 ## Compilation Errors
 
-If a project has been configured incorrectly, or the input data is logically inconsistent, then this will produce an invalid compilation and errors will be flagged up. These errors are displayed in the output window at the bottom of the `Activities` tab.
+If a project has been configured incorrectly, or the input data is logically inconsistent, then this will produce an invalid compilation and errors will be flagged up. These errors are displayed in the `Output` tab.
 
 Compilation errors will typically occur for the following reasons:
 
 * Circular dependencies between activities
 * Missing dependencies (i.e. an activity lists a non-existant activity as a dependency)
-* Invalid constraints (i.e. an activity has constraints that are mutually exclusive, such as having **Minimum FS** and **Maximum LFT** set at the same time)
+* Invalid constraints (e.g. an activity has constraints that are mutually exclusive, such as having **Minimum FS** and **Maximum LFT** set at the same time)
 * Having all resources marked as explicit targets, while also having activities with no target resources listed
+* Having activites with target resources, but those resources are marked as disabled
 
 For more details see:
 
 * [[Activities|Activities]]
 * [[Resources|Resources]]
+* [[Explicit Targets & Target Resources|Explicit-targets-and-target-resources]]
 
 ## Activity Prioritisation
 
@@ -50,17 +50,15 @@ For more details see:
 
 The dependencies for an activity can be explicitly described in its **Dependencies** field (see [[Activities|Activities]]). However, it is also possible for an _implicit_ dependency to exist between two (or more) activities (i.e. even when no such dependencies are listed in the upstream activity's **Dependencies** field).
 
-Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources), and they could theoretically be scheduled at the same time. Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource can only work on one activity at a time.
+Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources), and they could theoretically be scheduled at the same time. Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource should only be scheduled to work on one activity at a time.
 
-In this situation, Project Plan picks an order for the activities so that they do not overlap when allocated to specific resources. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency. The similar behaviour in Microsoft Project would be **Resource Leveling**, but Project Plan does this by default.
+In this situation, Project Plan picks an order for the activities so that they do not overlap when allocated to specific resources. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency. The similar behaviour in Microsoft Project would be **Resource Leveling**, but Project Plan does this automatically by default.
 
 When an activity is allocated to a given resource, Project Plan adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource in order to enforce this chosen order. These values will dynamically change during project compilation and cannot be edited manually.
 
-## Resourced Cyclomatic Complexity
+## Cyclomatic Complexity
 
 Project Plan automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
-
-A resourced cyclomatic complexity can be calculated via the menu bar (`Compile -> Resourced Cyclomatic Complexity...`). However, for larger projects this can be slow due to the additional calculations required.
 
 For more details see:
 

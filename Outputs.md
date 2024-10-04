@@ -12,7 +12,7 @@ An example file can be found [here](assets/sample.zpp).
 
 Project Plan can also export raw and calculated data to an Excel file. The format is similar to the an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
 
-Additional calculated data exported in the file includes values for rendering the gantt chart (see [[Gantt chart|Gantt-chart]]), the resource allocation chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
+Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource allocation chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
 
 You can export an Excel file via the menu bar (`File -> Export...`).
 
@@ -20,19 +20,23 @@ An example file can be found [here](assets/sample_export.xlsx).
 
 ## Gantt Chart
 
-When a project is successfully compiled, the gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` drop-down. The chart can also be annotated according to the grouping using the `Annotation Style` drop-down. Groups can be labelled using the `Label Groups` switch. The project finish can be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
+When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` drop-down. The chart can also be annotated according to the grouping using the `Annotation Style` drop-down. Groups can be labelled using the `Label Groups` switch. The project finish time can also be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
 
-A gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+A Gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
 **Note**: when exporting the chart the width is determined by the size of the image displayed on screen. However, the height will be altered to accommodate any text or annotations.
 
-Here is an example of a basic gantt chart:
+Here is an example of a basic Gantt chart:
 
-![Sample gantt chart](assets/sample_gantt.png)
+![Sample Gantt chart](assets/sample_gantt.png)
 
-Here is an example of a grouped and annotated gantt chart:
+Here is an example of a grouped and annotated Gantt chart:
 
-![Sample grouped and annotated gantt chart](assets/sample_gantt_grouped.png)
+![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)
+
+For more details see:
+
+* [[Gantt chart|Gantt-chart]]
 
 ## Arrow Graph
 

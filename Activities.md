@@ -28,7 +28,7 @@ These include:
 * **Target Work Streams** - (editable) defines the list of work streams into which a given activity is grouped
 * **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
 * **Ignore Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
-* **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when **AND** then all target resources are allocated the activity; when **OR** then only one of the target resources is allocated the activity
+* **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `OR` then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Completed** - the percentage that a given activity is marked as completed in the `Tracker` tab
 * **Notes** - (editable) the user-defined field for any additional information
@@ -56,7 +56,7 @@ For more details see:
 
 Each activity has a **Target Work Streams** field: this is displayed as a drop-down list where the user can specify that the corresponding activity should be grouped into the subset of selected work streams.
 
-Activities with allocated work streams can be grouped and annotated accordingly when presented in the gantt chart (see [[Gantt chart|Gantt-chart]])
+Activities with allocated work streams can be grouped and annotated accordingly when presented in the Gantt chart (see [[Gantt chart|Gantt-chart]])
 
 A more significant use of work streams is when a work stream is also marked as a `Phase`. A work stream, that is also a phase, can be used to determine the period for which the cost of an indirect resource is calculated.
 
@@ -69,7 +69,7 @@ For more details see:
 
 Each activity has a **Target Resources** field: this is displayed as a drop-down list where the user can specify that the corresponding activity can only be assigned to the subset of selected resources. This means that when an activity is due to start, even if the selected target resources are unavailable and another resource is available, Project Plan will delay the start time for that activity until one (or more) of the target resources is available.
 
-Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list where the user can specify whether the activity must be allocated to all the selected target resources (**AND**), or allocated to only one of the selected target resources (**OR**). Many project planning tools will only offer the equivalent of the **AND** operator when handling allocation to resources; the **OR** operator allows Project Plan greater degrees of freedom during compilation.
+Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list where the user can specify whether the activity must be allocated to all the selected target resources (`AND`), or allocated to only one of the selected target resources (`OR`). Many project planning tools will only offer the equivalent of the `AND` operator when handling allocation to resources; the `OR` operator allows Project Plan greater degrees of freedom during compilation.
 
 For more details see:
 
@@ -89,7 +89,7 @@ For more details see:
 
 ## No Cost Activities
 
-If an activity is marked with the **Ignore Cost** field, then any cost incurred by a resource with **Direct** or **None** inter-activity allocation will be ignored in the final calculation. However, the cost of resources with an **Indirect** inter-activity allocation remains unchanged if they are assigned such an activity.
+If an activity is marked with the **Ignore Cost** field, then any cost incurred by a resource with `Direct` or `None` inter-activity allocation will be ignored in the final calculation. However, the cost of resources with an `Indirect` inter-activity allocation remains unchanged if they are assigned such an activity.
 
 When combined with the **Minimum EST** and the **Maximum LFT** fields, the **Ignore Cost** field can be used to include vacation times or periods when specific resources as unavailable.
 
