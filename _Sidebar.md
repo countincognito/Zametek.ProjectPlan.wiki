@@ -30,6 +30,8 @@
 
 [[Gantt chart|Gantt-chart]]
 
+[[Tracker|Tracker]]
+
 [[Arrow graph|Arrow-graph]]
 
 [[Earned-value analysis|Earned-value-analysis]]
