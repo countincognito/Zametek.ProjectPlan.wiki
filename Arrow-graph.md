@@ -6,7 +6,7 @@ The most common way to render a project network is known as Activity-on-node (AO
 
 The other way to render a project network is known as Activity-on-arrow (AOA) or [Arrow Diagramming Method](https://en.wikipedia.org/wiki/Arrow_diagramming_method) (ADM). This method displays events/milestones as nodes in the resultant graph, and the activites and dependencies as the arrows between the nodes.
 
-While node graphs are much faster to process, arrow graphs are arguably better at conveying information to the user. Project Plan takes the best of both by using node graphs for fast project compilation, but using arrow graphs for display purposes. Since arrow graphs are much slower to generate, Project Plan will only do it as an explicit request from the `Arrow Graph` tab via the `Generate Arrow Graph` button.
+While node graphs are much faster to process, arrow graphs are arguably better at conveying information to the user. Project Plan takes the best of both by using node graphs for fast project compilation, but using arrow graphs for display purposes. When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab
 
 For more details see:
 
@@ -40,7 +40,7 @@ There are four criticality categories:
   * Default **Criticality Weight** $=1.00$
   * Default **Fibonacci Weight** $=1.00$
 
-Arrow graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Arrow Graph Settings` window. This can be opened either via the menu bar (`Settings -> Arrow Graph...`) or via the keyboard shortcut (`Ctrl+G`).
+Arrow graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Arrow Graph Settings` tab. It is possible to add and remove categories as desired. However, the default values should be sufficient for most analyses.
 
 For more details see:
 

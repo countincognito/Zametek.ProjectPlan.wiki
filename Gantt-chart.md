@@ -1,4 +1,4 @@
-Project Plan is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), which is automatically rendered in the `Gantt Chart` tab when a project is successfully compiled. This chart is generated using the same resource schedules in the output panel at the bottom of the `Activities` tab.
+Project Plan is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), which is automatically rendered in the `Gantt Chart` tab when a project is successfully compiled. This chart is generated using the same resource schedules in the `Output` tab.
 
 By default, the horizontal bars of the chart can be ordered according to start and end dates. They can also be grouped using the `Group by` drop-down. The available grouping values are: `None` (the default), `Resource` or `WorkStream`.
 
@@ -8,7 +8,7 @@ Annotated groups can be labelled using the `Label Groups` switch, which displays
 
 The project finish time can also be added to the top right corner of the chart using the `Show Project Finish` switch. This value will either be displayed as a number or as a date, depending on whether the `Show Dates` option is toggled under the `Settings` menu.
  
-Finally, any tracking values that exist in the `Tracker` tab can be highlighted in the chart using the `Show Tracking` switch.
+Finally, any tracking values that exist in the `Tracking` tab can be highlighted in the chart using the `Show Tracking` switch.
 
 Here is an example of a basic Gantt chart:
 
@@ -21,4 +21,4 @@ Here is an example of a grouped and annotated Gantt chart:
 For more details see:
 
 * [[Outputs|Outputs]]
-* [[Tracker|Tracker]]
+* [[Tracking|Tracking]]

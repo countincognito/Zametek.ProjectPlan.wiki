@@ -2,7 +2,7 @@
 
 Generally, the greater the number of dependencies within a project the higher the cyclomatic complexity of the resultant network. However, Project Plan always performs a [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction) during project compilation to automatically prune redundant dependencies behind the scenes when performing the calculation.
 
-As a rule-of-thumb, when writing code most software developers would aim for a cyclomatic complexity of between 10-15. Cyclomatic complexity values around this region could be considered good for a project plan.
+As a rule-of-thumb, when writing code most software developers would aim for a cyclomatic complexity of between 10-15. Cyclomatic complexity values around this region could be considered good for a project plan. However, remember to take into account any outlier activities that have such large amounts of slack to render them effectively unimportant.
 
 The `Cyclomatic Complexity` metric is defined as:
 
@@ -13,10 +13,6 @@ where:
 * $E$ is the number of edges of the graph
 * $N$ is the number of nodes of the graph
 * $P$ is the number of [connected components](https://en.wikipedia.org/wiki/Component_(graph_theory))
-
-## Resourced Cyclomatic Complexity
-
-Resource dependencies are not automatically taken into account when calculating cyclomatic complexity for a project. Project Plan can perform a `Resourced Cyclomatic Complexity` on request via the menu bar (`Compile -> Resourced Cyclomatic Complexity...`).
 
 For more details see:
 

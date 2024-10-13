@@ -9,9 +9,10 @@ Each cost metric is categorised according to all the **Inter-activity Allocation
 * `Other Cost` is total cost of resources with an **Inter-activity Allocation** value of **None**
 * `Total Cost` is sum of all of the above
 
-A detailed breakdown of the costs can be seen in the `Resource Chart` tab. When the `Export as costs` box is checked, the `Export to CSV` button will produce a **.csv** file containing the cost per day for each resource.
+A detailed breakdown of the costs can be seen in the exported Excel file for the project.
 
 For more details see:
 
 * [[Outputs|Outputs]]
 * [[Resources|Resources]]
+* [[Work Streams|Work-streams]]
