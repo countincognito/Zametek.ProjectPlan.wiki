@@ -27,11 +27,11 @@ Here is an example of a resource chart that uses work stream phases for the indi
 
 Notice how the indirect resources QA2 and CM are scheduled for a specific fraction of the project roughly corresponding to the construction period. The total indirect cost for this example was calculated at 845,250 units.
 
-Here is an example of the same resource chart that does **not** use work stream phases for indirect resources QA2 and CM:
+Here is an example of the same resource chart that does **not** use work stream phases for the indirect resources QA2 and CM:
 
 ![Sample resource chart without phases](assets/sample_resource_no_phases.png)
 
-Notice how the indirect resources QA2 and CM are now scheduled for the entire length of the project. The total indirect cost for this example was calculated at 913,750 units.
+Notice how the indirect resources QA2 and CM are now scheduled for the entire length of the project. This time the total indirect cost for this example was calculated at 913,750 units.
 
 For more details see:
 
