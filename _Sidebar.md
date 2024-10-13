@@ -52,6 +52,6 @@
 
 [[Costs|Costs]]
 
-## Tips, tricks and gotchas
+<!-- ## Tips, tricks and gotchas
 
-[[Conditional resource targeting|Conditional-resource-targeting]]
+[[Conditional resource targeting|Conditional-resource-targeting]] -->
