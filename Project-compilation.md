@@ -22,7 +22,7 @@ For more details see:
 
 * [[Activities|Activities]]
 * [[Resources|Resources]]
-* [[Explicit Targets & Target Resources|Explicit-targets-and-target-resources]]
+* [[Explicit Targets and Target Resources|Explicit-targets-and-target-resources]]
 
 ## Activity Prioritisation
 

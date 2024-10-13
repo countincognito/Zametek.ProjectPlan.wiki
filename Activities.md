@@ -85,7 +85,7 @@ If the **Target Resources** field is left empty, then Project Plan will allocate
 For more details see:
 
 * [[Resources|Resources]]
-* [[Explicit Targets & Target Resources|Explicit-targets-and-target-resources]]
+* [[Explicit Targets and Target Resources|Explicit-targets-and-target-resources]]
 
 ## No Cost Activities
 

@@ -24,7 +24,7 @@
 
 [[Work Streams|Work-streams]]
 
-[[Explicit Targets & Target Resources|Explicit-targets-and-target-resources]]
+[[Explicit Targets and Target Resources|Explicit-targets-and-target-resources]]
 
 [[Project compilation|Project-compilation]]
 
