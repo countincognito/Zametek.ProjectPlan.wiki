@@ -30,7 +30,7 @@ These include:
 * **Ignore Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `OR` then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
-* **Completed** - the percentage that a given activity is marked as completed in the `Tracker` tab
+* **Completed** - the percentage that a given activity is marked as completed in the `Tracking` tab
 * **Notes** - (editable) the user-defined field for any additional information
 
 ## Minimum FS, Minimum EST and Maximum LFT

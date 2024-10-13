@@ -30,7 +30,7 @@
 
 [[Gantt chart|Gantt-chart]]
 
-[[Tracker|Tracker]]
+[[Tracking|Tracking]]
 
 [[Arrow graph|Arrow-graph]]
 
