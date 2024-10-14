@@ -51,7 +51,3 @@
 [[Duration|Duration]]
 
 [[Costs|Costs]]
-
-<!-- ## Tips, tricks and gotchas
-
-[[Conditional resource targeting|Conditional-resource-targeting]] -->
