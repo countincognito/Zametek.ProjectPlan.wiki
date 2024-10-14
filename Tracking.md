@@ -4,8 +4,10 @@ As with all other aspects of running a project, Project Plan does not place acti
 
 ## Resource Tracking
 
-When tracking the effort expended by a given resource on a particular day, 
+In progress...
 
+<!-- When tracking the effort expended by a given resource on a particular day, 
+ -->
 
 
 
@@ -24,7 +26,7 @@ When tracking the effort expended by a given resource on a particular day,
 
 ## Activity Tracking
 
-
+In progress...
 
 
 
