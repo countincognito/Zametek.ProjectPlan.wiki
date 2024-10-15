@@ -14,6 +14,8 @@ Project Plan is designed to work like a software compiler: every time a change i
 
 Most planning tools work by creating a list of activities and then assigning resources to those activities. However, this is not how things work in the real world. Project Plan does the opposite by assigning activities to available (or designated) resources. This difference is subtle but crucial, and can be leveraged to make planning easier and more reflective of real life.
 
+![Sample full screen activities tab](assets/sample_full_activities.png)
+
 ## Critical Path Analysis
 
 In order to use Project Plan properly, it is important to understand [critical path analysis](https://en.wikipedia.org/wiki/Critical_path_method) (CPA) and how to use it.

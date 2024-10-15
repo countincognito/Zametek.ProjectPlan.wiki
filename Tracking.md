@@ -1,51 +1,44 @@
 Project Plan is not intended as a project tracker. However, it does offer some basic tracking capability using the `Tracking` tab.
 
-As with all other aspects of running a project, Project Plan does not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the progress achieved independently from the effort expended.
+As with all other aspects of running a project, Project Plan does not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the level of progress achieved over time separately from the amount of effort expended over time.
 
 ## Resource Tracking
 
-In progress...
+Resource tracking is used to measure the amount of effort expended over time. This is done by highlighting a particular day for a given resource and opening the multi-select drop-down. This drop-down has three columns:
 
-<!-- When tracking the effort expended by a given resource on a particular day, 
- -->
+1. A selectable checkbox to signify that the resource worked on a particular activity on that day
+1. A percentage value to signify how much of the day the resource spent working on that activity
+    1. **Note**: the total percentage effort across all activities for a given day is not restricted to 100% (a resource can be recorded as having worked more or less than a full day if that is accurate)
+1. The activity ID
+    1. **Note**: hovering over the ID value with the mouse pointer will reveal the activity name in the tooltip for easy reference
 
+There is a fast navigation button for each resource row in the `Find` column, which will help you quickly find the most recent day for a particular resource that has a valid input value.
 
+* `>>` means that the most recent day is later and to the right
+* `<<` means that the most recent day is earlier and to the left
+* `==` means that you are currently on the most recent day
+* `-` means that no valid entries appear in the row
 
-
-
+Please be aware that, if a resource is removed from a project, then all the corresponding tracking entries for that resources will be removed as well. As such, if historical tracking accuracy is important, then it is recommended to leave any old resources in the project in order to reflect the historical reality.
 
 ![Sample resource tracking](assets/sample_tracking_resources.png)
 
-
-
-
-
-
-
-
-
 ## Activity Tracking
 
-In progress...
+Activity tracking is used to measure the level of progress achieved over time. This is done by highlighting a particular day for a given activity and adding a percentage value for how complete that activity was on that day.
 
+**Note**: the maximum level of progress possible for a given activity is 100%, and it is not necessary for any resource to have expended any effort on that activity for the progress to count (the two measurements are completely independent). It is also possible for the level of progress for a given activity to go down as well as up over time.
 
+There is a fast navigation button for each activity row in the `Find` column, which will help you quickly find the most recent day for a particular activity that has a valid input value.
 
+* `>>` means that the most recent day is later and to the right
+* `<<` means that the most recent day is earlier and to the left
+* `==` means that you are currently on the most recent day
+* `-` means that no valid entries appear in the row
+
+Please be aware that, if an activity is removed from a project, then all the corresponding tracking entries for that activity will be removed as well. Plus, all the corresponding tracking entries for that activity across all resources will be removed as well. As such, if historical tracking accuracy is important, then it is recommended to leave any old activities in the project in order to reflect the historical reality.
 
 ![Sample activity tracking](assets/sample_tracking_activities.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 For more details see:
 
