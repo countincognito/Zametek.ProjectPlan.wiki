@@ -96,3 +96,13 @@ When combined with the **Minimum EST** and the **Maximum LFT** fields, the **Ign
 For more details see:
 
 * [[Resources|Resources]]
+
+## Milestones
+
+Milestones are just dummy activities that can be used to converge dependencies for specific upstream activities. Simply highlight the activities you wish to converge to a common milestone and use the `Add Milestone` button. A new milestone activity will be added to the project and the necessary activity dependencies updated.
+
+Since Project Plan automatically performs transitive reduction during project compilation, there is no need to clean up the existing dependencies. This also means that, in order to remove a milestone, all you need to do is delete the milestone activity and the original activity dependency network will be restored.
+
+For more details see:
+
+* [[Project compilation|Project-compilation]]
