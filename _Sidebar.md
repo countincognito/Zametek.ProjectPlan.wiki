@@ -2,6 +2,8 @@
 
 [[Home|Home]]
 
+[[Quick start|Quick-start]]
+
 ## Overview
 
 [[Introduction|Introduction]]
@@ -33,6 +35,8 @@
 [[Tracking|Tracking]]
 
 [[Arrow graph|Arrow-graph]]
+
+[[Resource chart|Resource-chart]]
 
 [[Earned-value analysis|Earned-value-analysis]]
 

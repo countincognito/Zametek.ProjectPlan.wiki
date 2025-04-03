@@ -7,7 +7,7 @@ where:
 * $L$ is the total length of the project in working days
 * $D$ is the number of working days per week
 
-The number of working days per week will vary depending on whether or not Project Plan is using business days.
+The number of working days per week will vary depending on whether or not projectplan.net is using business days.
 
 For more details see:
 

@@ -1,0 +1,57 @@
+## Installation
+
+The tool can be used either as plain binaries or via an installer.
+
+The most recent version can be run as a stand-alone executable, but may require [dotnet 8.0](https://dotnet.microsoft.com/en-us/download/dotnet) (or above) in order to run.
+
+You can download the latest release from [www.getprojectplan.net](https://www.getprojectplan.net).
+
+### Windows
+
+The Windows edition can be installed either as plain binaries or via an installer.
+
+#### Binaries
+
+To use the plain binaries, download the zip files called `projectplandotnet-vX.X.X.win-x64.zip` and `zpp-vX.X.X.win-x64.zip` (where `X.X.X` is the version number).
+
+Extract the `projectplandotnet-vX.X.X.win-x64.zip` file to a new folder and locate the file called `projectplandotnet.exe`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+
+Extract the `zpp-vX.X.X.win-x64.zip` file to a new folder and locate the file called `zpp.exe`. This is the command-line tool and it can be run from the command-line only.
+
+#### Installer
+
+To use the installer, download the file called `projectplandotnet.X.X.X.installer.x64.msi` (where `X.X.X` is the version number).
+
+Run the installer as normal and it will give the option to install both the desktop application and the command-line tool.
+
+**Note**: the installer is unsigned so you will need to grant it separate permission to perform the installation when you run it.
+
+### Linux
+
+The Linux edition can only be installed as plain binaries.
+
+When running on Ubuntu or WSL, you will likely need to install the following packages for the compiled binary to run:
+
+```
+sudo apt-get update
+sudo apt-get install libfontconfig1
+sudo apt-get install libice6
+sudo apt-get install libsm6
+sudo apt-get install libgtk-3-dev
+```
+
+Download the zip files called `projectplandotnet-vX.X.X.linux-x64.zip` and `zpp-vX.X.X.linux-x64.zip` (where `X.X.X` is the version number).
+
+Extract the `projectplandotnet-vX.X.X.linux-x64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+
+Extract the `zpp-vX.X.X.linux-x64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
+
+### Mac OS
+
+The Mac OS edition can only be installed as plain binaries.
+
+Download the zip files called `projectplandotnet-vX.X.X.osx-x64.zip` and `zpp-vX.X.X.osx-x64.zip` for x64 chip architecture (where `X.X.X` is the version number).
+
+Extract the `projectplandotnet-vX.X.X.osx-x64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+
+Extract the `zpp-vX.X.X.osx-x64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.

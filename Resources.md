@@ -2,17 +2,17 @@ Resources are the other basic components of a project (along with activities), a
 
 Most project planning tools place activities/tasks at the centre of how projects are managed; this usually means that resources are (conceptually) allocated to activities. However, this is not always how real-life works: often you have no choice but to run a project with the resources that are available.
 
-Project Plan works the other way round: resources are real-world items (i.e. assets or individuals) and it is the activities that get allocated to _them_. This makes it more reflective of how projects are planned and managed in real life - it is the resources that are at the centre of how projects are planned, not the activities.
+Projectplan.net works the other way round: resources are real-world items (i.e. assets or individuals) and it is the activities that get allocated to _them_. This makes it more reflective of how projects are planned and managed in real life - it is the resources that are at the centre of how projects are planned, not the activities.
 
 ## Resource Settings
 
 You can add or remove resources from a project using the `Add` and `Delete` buttons (respectively) in the `Resource Settings` tab. You will need to highlight the resources you wish to remove before the `Delete` button will work.
 
-When no resources are specified, then Project Plan will automatically assume that infinite resources are available and dynamically add the necessary "ghost" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any ghost resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab.
+When no resources are specified, then projectplan.net will automatically assume that infinite resources are available and dynamically add the necessary "phantom" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any phantom resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab.
 
 ## Disabling Resources
 
-Project Plan can be forced to ignore any listed resources using the `Disable Resources` switch in `Resource Settings` tab. When this option is checked it is equivalent to having no resources listed at all, and so Project Plan will compile the project as if there were infinite resources available (see above). This simply saves the user time instead of having to add and remove resources from the project manually in order to run a quick comparison.
+Projectplan.net can be forced to ignore any listed resources using the `Disable Resources` switch in `Resource Settings` tab. When this option is checked it is equivalent to having no resources listed at all, and so projectplan.net will compile the project as if there were infinite resources available (see above). This simply saves the user time instead of having to add and remove resources from the project manually in order to run a quick comparison.
 
 ## Fields
 
@@ -32,9 +32,9 @@ These include:
 
 ## Explicit Targets
 
-If a resource is marked as an explicit target then Project Plan will only allocate it an activity if (**and only if**) that same resource is listed in the activity's **Target Resources** field.
+If a resource is marked as an explicit target then projectplan.net will only allocate it an activity if (**and only if**) that same resource is listed in the activity's **Target Resources** field.
 
-In effect, this means that any resources marked as explicit targets will be ignored when Project Plan tries to find an available resource for an activity with an _empty_ **Target Resources** field.
+In effect, this means that any resources marked as explicit targets will be ignored when projectplan.net tries to find an available resource for an activity with an _empty_ **Target Resources** field.
 
 For more details see:
 

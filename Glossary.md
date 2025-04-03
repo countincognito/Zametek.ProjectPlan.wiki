@@ -1,4 +1,4 @@
-Some of the key terms you will need to understand in order to use Project Plan include:
+Some of the key terms you will need to understand in order to use projectplan.net include:
 
 * **Activity** - a scheduled task within a project that requires time and allocation to a resource in order to be completed (see [[Activities|Activities]])
 * **Activity Risk** - see [[Activity risk|Activity-risk]]
@@ -41,4 +41,4 @@ Some of the key terms you will need to understand in order to use Project Plan i
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])
 * **Unit Cost** - the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
-* **Work Stream** - a category for grouping related activities
+* **Work Stream** - a category for grouping related activities (see [[Work Streams|Work-streams]])

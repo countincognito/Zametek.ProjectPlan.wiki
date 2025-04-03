@@ -1,4 +1,4 @@
-Project Plan runs on the model of a compiler: every change that is made to a project triggers a "recompilation", which automatically performs a critical path analysis, activity prioritisation, and activity-resource allocation. The outputs of the recompilation are displayed in the `Output` tab. This either displays resource schedules (on a successful compilation) or any relevant error messages.
+Projectplan.net runs on the model of a compiler: every change that is made to a project triggers a "recompilation", which automatically performs a critical path analysis, activity prioritisation, and activity-resource allocation. The outputs of the recompilation are displayed in the `Output` tab. This either displays resource schedules (on a successful compilation) or any relevant error messages.
 
 ## Automatic Recompilation
 
@@ -26,7 +26,7 @@ For more details see:
 
 ## Activity Prioritisation
 
-When Project Plan has the choice of multiple activities that it could allocate to a given resource, it uses a simple **Critical Path Priority List** algorithm to decide which option to select.
+When projectplan.net has the choice of multiple activities that it could allocate to a given resource, it uses a simple **Critical Path Priority List** algorithm to decide which option to select.
 
 There is an excellent tutorial explaining how this works in this [Youtube playlist](https://www.youtube.com/watch?v=qdqqgj0T850&list=PLROOIV7hGpZgt17x1SnRYnxcdz-ztvJ2h).
 
@@ -38,7 +38,7 @@ For example: if activity A is a dependency for activity B, and activities A and 
 
 Curating and cleaning up such details by hand can be laborious, error-prone, and difficult to track. If activity C from the above example were suddenly discovered to be no longer dependent on activity B, then immediately activity C's original dependency on activity A becomes relevant again. However, this potentially valuable information would be lost if a user were to go through the project and manually prune away any seemingly redundant dependencies.
 
-Project Plan automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and ensures that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
+Projectplan.net automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and ensures that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
 
 It is possible to prune redundant dependencies from the activities listed in a project (i.e. actively removing them from each activity's **Dependencies** field) via the menu bar (`Compile -> Transitive Reduction`). This action should be performed with caution as it may remove dependencies that could become relevant later on during planning.
 
@@ -52,13 +52,13 @@ The dependencies for an activity can be explicitly described in its **Dependenci
 
 Specifically, this occurs when two (or more) non-dependent activities are all allocated to the same resource (or resources), and they could theoretically be scheduled at the same time. Regardless of how the dependencies for those activities have been configured, in the real-world a dependency relationship would still exist because a resource should only be scheduled to work on one activity at a time.
 
-In this situation, Project Plan picks an order for the activities so that they do not overlap when allocated to specific resources. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency. The similar behaviour in Microsoft Project would be **Resource Leveling**, but Project Plan does this automatically by default.
+In this situation, projectplan.net picks an order for the activities so that they do not overlap when allocated to specific resources. So, even though the activities could _theoretically_ be performed in parallel, since they are allocated to the same resource they are constrained to be performed in serial instead. This is the definition of a resource dependency. The similar behaviour in Microsoft Project would be **Resource Leveling**, but projectplan.net does this automatically by default.
 
-When an activity is allocated to a given resource, Project Plan adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource in order to enforce this chosen order. These values will dynamically change during project compilation and cannot be edited manually.
+When an activity is allocated to a given resource, projectplan.net adds it to the **Resource Dependencies** field for any downstream activities that are also allocated to that same resource in order to enforce this chosen order. These values will dynamically change during project compilation and cannot be edited manually.
 
 ## Cyclomatic Complexity
 
-Project Plan automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
+Projectplan.net automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
 
 For more details see:
 

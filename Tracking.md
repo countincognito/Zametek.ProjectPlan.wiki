@@ -1,6 +1,6 @@
-Project Plan is not intended as a project tracker. However, it does offer some basic tracking capability using the `Tracking` tab.
+Projectplan.net is not intended as a project tracker. However, it does offer some basic tracking capability using the `Tracking` tab.
 
-As with all other aspects of running a project, Project Plan does not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the level of progress achieved over time separately from the amount of effort expended over time.
+As with all other aspects of running a project, projectplan.netdoes not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the level of progress achieved over time separately from the amount of effort expended over time.
 
 ## Resource Tracking
 
@@ -21,7 +21,7 @@ There is a fast navigation button for each resource row in the `Find` column, wh
 
 Please be aware that, if a resource is removed from a project, then all the corresponding tracking entries for that resources will be removed as well. As such, if historical tracking accuracy is important, then it is recommended to leave any old resources in the project in order to reflect the historical reality.
 
-![Sample resource tracking](assets/sample_tracking_resources.png)
+[![Sample resource tracking](assets/sample_tracking_resources.png)](assets/sample_tracking_resources.png)
 
 ## Activity Tracking
 
@@ -38,7 +38,7 @@ There is a fast navigation button for each activity row in the `Find` column, wh
 
 Please be aware that, if an activity is removed from a project, then all the corresponding tracking entries for that activity will be removed as well. Plus, all the corresponding tracking entries for that activity across all resources will be removed as well. As such, if historical tracking accuracy is important, then it is recommended to leave any old activities in the project in order to reflect the historical reality.
 
-![Sample activity tracking](assets/sample_tracking_activities.png)
+[![Sample activity tracking](assets/sample_tracking_activities.png)](assets/sample_tracking_activities.png)
 
 For more details see:
 

@@ -1,4 +1,4 @@
-Project Plan is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), which is automatically rendered in the `Gantt Chart` tab when a project is successfully compiled. This chart is generated using the same resource schedules in the `Output` tab.
+Projectplan.net is able to produce a basic [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), which is automatically rendered in the `Gantt Chart` tab when a project is successfully compiled. This chart is generated using the same resource schedules in the `Output` tab.
 
 By default, the horizontal bars of the chart can be ordered according to start and end dates. They can also be grouped using the `Group by` drop-down. The available grouping values are: `None` (the default), `Resource` or `WorkStream`.
 
@@ -12,11 +12,11 @@ Finally, any tracking values that exist in the `Tracking` tab can be highlighted
 
 Here is an example of a basic Gantt chart:
 
-![Sample Gantt chart](assets/sample_gantt.png)
+[![Sample Gantt chart](assets/sample_gantt.png)](assets/sample_gantt.png)
 
 Here is an example of a grouped and annotated Gantt chart:
 
-![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)
+[![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)](assets/sample_gantt_grouped.png)
 
 For more details see:
 

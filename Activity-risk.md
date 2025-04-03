@@ -22,7 +22,7 @@ $$Risk=1-\frac{\displaystyle\sum_{i=1}^{N}M}{M\times{N}}=1-\frac{M\times{N}}{M\t
 
 ## Standard Deviation (Std Dev) Adjustment
 
-Since individual activities with large total slack values can easily skew the Activity Risk metric, Project Plan includes an another metric called `Activity (Std Dev) Risk` to help correct for this problem. It does this by adjusting for **outliers** before running the risk calculation. An outlier is classified as any activity with a total slack value more than the **correction threshold**. The correction threshold is defined as the mean average of all the total slack values (across all activities) plus one standard deviation:
+Since individual activities with large total slack values can easily skew the Activity Risk metric, projectplan.net includes an another metric called `Activity (Std Dev) Risk` to help correct for this problem. It does this by adjusting for **outliers** before running the risk calculation. An outlier is classified as any activity with a total slack value more than the **correction threshold**. The correction threshold is defined as the mean average of all the total slack values (across all activities) plus one standard deviation:
 
 $$Threshold=\overline{F}+\sqrt{\frac{\displaystyle\sum_{i=1}^{N}{\mid{F}_{i}-\overline{F}\mid}^2}{N}}$$
 

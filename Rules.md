@@ -1,7 +1,7 @@
-Project Plan follows strict rules whenever it compiles a project:
+Projectplan.net follows strict rules whenever it compiles a project:
 
 * A resource will _only_ be allocated an activity if it is absolutely necessary
-  * i.e. Project Plan will always try to compile a project with the fewest possible resources, within the given constraints
+  * i.e. projectplan.net will always try to compile a project with the fewest possible resources, within the given constraints
 * A resource may only work on _one_ activity (at most) at any given point in time
   * This is only true in the planning stage - the tracking of resource effort is unrestricted
 * An activity can be allocated to _one or more_ resources at any given point in time
@@ -12,9 +12,9 @@ Project Plan follows strict rules whenever it compiles a project:
   * It is possible to allocate an activity to multiple resources using **Target Resources** and the `AND` **Resource Operator**
   * If an activity needs to be allocated to only a single resource (from a list of possible resources) then this can be specified using **Target Resources** and the `OR` **Resource Operator**
   * If _no_ **Target Resources** are specified, then the activity will be allocated to the first, single available resource by default
-* If _no_ resources are included as inputs to a project, then Project Plan will do two things:
+* If _no_ resources are included as inputs to a project, then projectplan.net will do two things:
   * It will ignore any **Target Resources** that an activity may have listed
-  * It will assume an infinite availability of resources and automatically generate a new (ghost) resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
+  * It will assume an infinite availability of resources and automatically generate a new (phantom) resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
 
 For more details see:
 

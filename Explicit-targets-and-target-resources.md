@@ -1,6 +1,6 @@
-The way in which Project Plan allocates activities to resources can be a bit confusing. This section will cover all the possible combinations of ways this might happen.
+The way in which projectplan.net allocates activities to resources can be a bit confusing. This section will cover all the possible combinations of ways this might happen.
 
-As a reminder, here are some of the core principles of how Project Plan operates:
+As a reminder, here are some of the core principles of how projectplan.net operates:
 
 * **Activities**:
   * Activities are any tasks that have to be completed as part of a project

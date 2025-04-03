@@ -1,4 +1,4 @@
-When a project is successfully compiled, Project Plan will display the calculated resource schedules in the `Output` tab. These are equivalent to the type of data displayed in a [[Gantt chart|Gantt-chart]]. Project Plan uses these resource schedules to perform a quick and simple [Earned-Value Analysis](https://en.wikipedia.org/wiki/Earned_value_management), which can be viewed in the `Earned-Value Chart` tab.
+When a project is successfully compiled, projectplan.net will display the calculated resource schedules in the `Output` tab. These are equivalent to the type of data displayed in a [[Gantt chart|Gantt-chart]]. Projectplan.net uses these resource schedules to perform a quick and simple [Earned-Value Analysis](https://en.wikipedia.org/wiki/Earned_value_management), which can be viewed in the `Earned-Value Chart` tab.
 
 Earned-Value Analysis (or Earned-Value Management) is a project management technique for measuring project performance and progress. It combines measurements for scope, time, and costs in a single chart.
 
@@ -9,11 +9,11 @@ The earned-value chart displays the `Plan` line according to the calculated reso
 
 Here is an example of a basic earned-value chart:
 
-![Sample EV chart](assets/sample_ev.png)
+[![Sample EV chart](assets/sample_ev.png)](assets/sample_ev.png)
 
 Here is an example of an earned-value chart with projections:
 
-![Sample EV chart with projections](assets/sample_ev_projections.png)
+[![Sample EV chart with projections](assets/sample_ev_projections.png)](assets/sample_ev_projections.png)
 
 For more details see:
 

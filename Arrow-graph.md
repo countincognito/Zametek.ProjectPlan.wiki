@@ -1,4 +1,4 @@
-Project Plan uses a [directed graph](https://en.wikipedia.org/wiki/Directed_graph) network structure under the covers to perform project compilation. There are various ways to render such networks visually. Project Plan deliberately takes an opinionated approach and leverages the techniques advocated in [Righting Software](https://rightingsoftware.org/).
+Projectplan.net uses a [directed graph](https://en.wikipedia.org/wiki/Directed_graph) network structure under the covers to perform project compilation. There are various ways to render such networks visually. Projectplan.net deliberately takes an opinionated approach and leverages the techniques advocated in [Righting Software](https://rightingsoftware.org/).
 
 ## Node and Arrow Graphs
 
@@ -6,7 +6,7 @@ The most common way to render a project network is known as Activity-on-node (AO
 
 The other way to render a project network is known as Activity-on-arrow (AOA) or [Arrow Diagramming Method](https://en.wikipedia.org/wiki/Arrow_diagramming_method) (ADM). This method displays events/milestones as nodes in the resultant graph, and the activites and dependencies as the arrows between the nodes.
 
-While node graphs are much faster to process, arrow graphs are arguably better at conveying information to the user. Project Plan takes the best of both by using node graphs for fast project compilation, but using arrow graphs for display purposes. When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab
+While node graphs are much faster to process, arrow graphs are arguably better at conveying information to the user. Projectplan.net takes the best of both by using node graphs for fast project compilation, but using arrow graphs for display purposes. When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab
 
 For more details see:
 

@@ -1,6 +1,6 @@
 By default, a project name will appear as `Untitled` in the title bar until it is saved to a named file. For example, if a project is saved to a file called `MyExample.zpp`, then the name will appear in the title bar as `MyExample`. As soon as you insert or edit any data in the project, then an asterisk is prepended to project name in order to signify its unsaved status (e.g. `*MyExample`).
 
-## Project Plan Files (ZPP)
+## Projectplan.net Files (ZPP)
 
 You can save a new project to file via the menu bar (`File -> Save As...`). This will open a dialog window allowing you to specify the name and location of the new file.
 
@@ -10,7 +10,7 @@ An example file can be found [here](assets/sample.zpp).
 
 ## Microsoft Excel Files (XLSX)
 
-Project Plan can also export raw and calculated data to an Excel file. The format is similar to the an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
+Projectplan.net can also export raw and calculated data to an Excel file. The format is similar to the an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
 
 Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource allocation chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
 
@@ -28,11 +28,11 @@ A Gantt chart can be saved by right-clicking on the chart and selecting `Save As
 
 Here is an example of a basic Gantt chart:
 
-![Sample Gantt chart](assets/sample_gantt.png)
+[![Sample Gantt chart](assets/sample_gantt.png)](assets/sample_gantt.png)
 
 Here is an example of a grouped and annotated Gantt chart:
 
-![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)
+[![Sample grouped and annotated Gantt chart](assets/sample_gantt_grouped.png)](assets/sample_gantt_grouped.png)
 
 For more details see:
 
@@ -48,7 +48,7 @@ An arrow graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) form
 
 Here is an example of an arrow graph:
 
-![Sample arrow diagram](assets/sample_arrow_diagram.png)
+[![Sample arrow diagram](assets/sample_arrow_diagram.png)](assets/sample_arrow_diagram.png)
 
 For more details see:
 
@@ -64,12 +64,13 @@ A resource chart can be saved by right-clicking on the chart and selecting `Save
 
 Here is an example of a resource chart:
 
-![Sample resource chart](assets/sample_resource.png)
+[![Sample resource chart](assets/sample_resource.png)](assets/sample_resource.png)
 
 For more details see:
 
 * [[Dates|Dates]]
 * [[Resources|Resources]]
+* [[Resource chart|Resource-chart]]
 
 ## Earned-Value Chart
 
@@ -81,11 +82,11 @@ An earned-value chart can be saved by right-clicking on the chart and selecting 
 
 Here is an example of a basic earned-value chart:
 
-![Sample EV chart](assets/sample_ev.png)
+[![Sample EV chart](assets/sample_ev.png)](assets/sample_ev.png)
 
 Here is an example of an earned-value chart with projections:
 
-![Sample EV chart with projections](assets/sample_ev_projections.png)
+[![Sample EV chart with projections](assets/sample_ev_projections.png)](assets/sample_ev_projections.png)
 
 For more details see:
 
