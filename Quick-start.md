@@ -50,8 +50,8 @@ Extract the `zpp-vX.X.X.linux-x64.zip` file to a new folder and locate the file 
 
 The Mac OS edition can only be installed as plain binaries.
 
-Download the zip files called `projectplandotnet-vX.X.X.osx-x64.zip` and `zpp-vX.X.X.osx-x64.zip` for x64 chip architecture (where `X.X.X` is the version number).
+Download the zip files called `projectplandotnet-vX.X.X.osx-arm64.zip` and `zpp-vX.X.X.osx-arm64.zip` for arm64 chip architecture (where `X.X.X` is the version number).
 
-Extract the `projectplandotnet-vX.X.X.osx-x64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+Extract the `projectplandotnet-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
 
-Extract the `zpp-vX.X.X.osx-x64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
+Extract the `zpp-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
