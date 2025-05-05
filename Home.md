@@ -1,6 +1,14 @@
-**Projectplan.net** is an Open Source, cross-platform desktop application for designing and creating project plans. It is built to automate many of the tasks necessary for good project design, as detailed in [Righting Software](https://rightingsoftware.org/). However, it can be also used as a free and simple desktop alternative to [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software) for project planning and tracking.
+**Projectplan.net** is an Open Source, cross-platform desktop application for designing and creating project plans. It is built to automate many of the tasks necessary for good project design, as detailed in [Righting Software](https://rightingsoftware.org/). However, it can be also used as a free and simple desktop alternative to Microsoft Project for project planning and tracking.
 
-You can download the latest release from [https://getprojectplan.net](https://getprojectplan.net)
+This product is freely available for download from: [https://getprojectplan.net](https://getprojectplan.net)
+
+## Donations
+
+You can donate to the project [here](https://www.patreon.com/zametek).
+
+You should only spend money on projectplan.net if you can afford to and if you want to support ongoing development.
+
+## Availability
 
 The tool is available as both a desktop application and a command-line application. The desktop application is written in [Avalonia UI](https://avaloniaui.net/) and runs cross-platform (Windows, Linux and MacOS).
 
