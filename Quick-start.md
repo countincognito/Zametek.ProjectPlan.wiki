@@ -55,3 +55,5 @@ Download the zip files called `projectplandotnet-vX.X.X.osx-arm64.zip` and `zpp-
 Extract the `projectplandotnet-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
 
 Extract the `zpp-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
+
+**Note**: due to restriction that Mac OS places on running unsigned binaries, you may see a warning the first time you try to run either binary because they are unsigned. If this happens, you can still run them if you grant permission for each binary (and some of their sub components) to run anyway from the Mac OS `Settings` menu.
