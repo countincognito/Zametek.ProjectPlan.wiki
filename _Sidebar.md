@@ -12,13 +12,23 @@
 
 [[Glossary|Glossary]]
 
+## Scenarios
+
+[[Project Scenarios|Project-scenarios]]
+
+[[Scenario chart|Scenario-chart]]
+
 ## Usage and Settings
 
 [[Inputs|Inputs]]
 
 [[Outputs|Outputs]]
 
+[[Layout|Layout]]
+
 [[Dates|Dates]]
+
+[[Non-Working Days|Non-working-days]]
 
 [[Activities|Activities]]
 
@@ -35,6 +45,8 @@
 [[Tracking|Tracking]]
 
 [[Arrow graph|Arrow-graph]]
+
+[[Vertex graph|Vertex-graph]]
 
 [[Resource chart|Resource-chart]]
 
@@ -54,4 +66,8 @@
 
 [[Duration|Duration]]
 
+[[Effort and Efficiency|Effort-and-efficiency]]
+
 [[Costs|Costs]]
+
+[[Billing and Margins|Billing-and-margins]]

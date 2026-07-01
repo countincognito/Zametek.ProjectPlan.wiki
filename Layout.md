@@ -1,0 +1,18 @@
+projectplan.net is built from a set of dockable panels and tabs - the `Activities` grid, the charts, the `Scenarios` panel, the metrics, and so on. You are not stuck with the default arrangement: panels can be moved, docked to a different edge, stacked as tabs, resized, or floated into their own window, so you can set the application up the way that suits how you work.
+
+## Saving Your Layout
+
+Once you have arranged things the way you like, choose `Settings -> Save Layout` (or press `Ctrl+L`) to remember it. The saved layout is reused the next time you open the application, so your preferred working setup is always there waiting for you.
+
+## Resetting the Layout
+
+If your panels end up somewhere awkward - or you simply want to start again from the standard arrangement - choose `Settings -> Reset Layout`. This returns everything to its default position, undoing any rearranging you have done.
+
+## Grid Arrangements
+
+The data grids throughout the application - for activities, resources, holidays and so on - also remember how you have arranged them. Reordering columns, resizing them, or sorting by a column is kept so that each grid keeps the shape you gave it rather than reverting every time.
+
+For more details see:
+
+* [[Inputs|Inputs]]
+* [[Outputs|Outputs]]

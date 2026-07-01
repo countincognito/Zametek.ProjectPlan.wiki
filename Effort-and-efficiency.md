@@ -1,0 +1,37 @@
+Where [[duration|Duration]] measures how *long* a project takes from start to finish, **effort** measures how much *work* it contains - the total amount of resource time the plan consumes. **Efficiency** then tells you how well that resource time is actually being used.
+
+These metrics are useful for spotting plans that look fine on the calendar but quietly tie up far more resource time than necessary, or that leave resources sitting idle while still committed to the project.
+
+## Effort
+
+Effort counts the resource time the schedule uses up. As with [[costs|Costs]], it is broken down by how each resource is allocated across activities:
+
+* **Direct Effort** - effort from directly-allocated resources.
+* **Indirect Effort** - effort from indirectly-allocated resources.
+* **Other Effort** - effort from resources allocated to neither.
+* **Total Effort** - the sum of all of the above; the total resource time committed to the project.
+
+There is also an **Activity Effort** figure. This is the resource time spent actually carrying out activities, as opposed to time when a resource is committed to the project but not working on anything. The gap between `Total Effort` and `Activity Effort` is, in effect, the resource time that is being held but not used.
+
+## Ignoring Effort for an Activity
+
+Each activity has an **Ignore Effort** option. Switching it on leaves the activity in the schedule but excludes its work from the activity-effort figure - handy for activities that consume calendar time but shouldn't count as productive work (for example a waiting period or an externally-handled task).
+
+## Efficiency
+
+Efficiency expresses, as a single figure, how much of the committed resource time goes into actual activity work:
+
+> **Efficiency = Activity Effort / Total Effort**
+
+A high efficiency means resources spend most of their committed time doing real work, with little idle time. A low efficiency means a lot of resource time is being reserved but wasted - often a sign that resources are committed earlier or longer than they need to be, or that work could be rescheduled to pack their time more tightly.
+
+Comparing efficiency across different [[scenarios|Project-scenarios]] is a good way to judge whether a change to the plan makes better use of your people, not just whether it finishes sooner.
+
+A detailed breakdown of effort and efficiency is included in the exported Excel file for the project.
+
+For more details see:
+
+* [[Duration|Duration]]
+* [[Costs|Costs]]
+* [[Resources|Resources]]
+* [[Scenario chart|Scenario-chart]]

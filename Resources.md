@@ -6,9 +6,18 @@ Projectplan.net works the other way round: resources are real-world items (i.e. 
 
 ## Resource Settings
 
-You can add or remove resources from a project using the `Add` and `Delete` buttons (respectively) in the `Resource Settings` tab. You will need to highlight the resources you wish to remove before the `Delete` button will work.
+You can manage resources from the `Resource Settings` tab by right-clicking the list, which offers:
 
-When no resources are specified, then projectplan.net will automatically assume that infinite resources are available and dynamically add the necessary "phantom" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any phantom resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab.
+* **Add** - add a new resource.
+* **Duplicate** - make a copy of the selected resource.
+* **Edit** - open the selected resources for editing in a dialog, useful for changing several at once.
+* **Renumber** - tidy up the resource IDs so they run in a clean sequence.
+* **Delete** - remove the selected resources (highlight them first).
+* **Disable Resources** - ignore all listed resources during compilation (see below).
+
+You can also **drag and drop** resources to change their display order.
+
+When no resources are specified, then projectplan.net will automatically assume that infinite resources are available and dynamically add the necessary "phantom" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any phantom resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab. A `Default Unit Billing` is provided alongside it, so new resources start with a sensible billing rate too.
 
 ## Disabling Resources
 
@@ -26,9 +35,14 @@ These include:
 * **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect`)
 * **Inter-activity Phases** (editable) defines the list of work stream phases across which the cost of an indirect resource should be calculated (see [[Work Streams|Work-streams]])
 * **Unit Cost** - (editable) the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
+* **Fixed Cost** - (editable) a one-off cost incurred whenever the resource is used, regardless of how long for
+* **Unit Billing** - (editable) the amount billed for the resource per unit of time it is engaged (the billing counterpart of unit cost - see [[Billing and Margins|Billing-and-margins]])
+* **Fixed Billing** - (editable) a one-off amount billed whenever the resource is used
+* **Allocation Order** - (editable) sets the priority order in which resources are considered during compilation, so you can steer which resource is picked first when more than one is available
 * **Display Order** - (editable) the order in which resources are displayed in charts and other visual representations
 * **Color** - (editable) the color used to represent the resource in charts and other visual representations
 * **Resource Name** - (editable) the user-defined name for the resource
+* **Notes** - (editable) a user-defined field for any additional information
 
 ## Explicit Targets
 
@@ -73,5 +87,6 @@ For more details see:
 
 * [[Outputs|Outputs]]
 * [[Costs|Costs]]
+* [[Billing and Margins|Billing-and-margins]]
 * [[Activities|Activities]]
 * [[Work Streams|Work-streams]]

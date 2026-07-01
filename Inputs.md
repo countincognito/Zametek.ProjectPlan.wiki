@@ -24,7 +24,7 @@ An example file can be found [here](assets/sample.zpp).
 
 ## Microsoft Excel Files (XLSX)
 
-Projectplan.net can also import raw data from an Excel file. The format is similar to the an exported Excel file (see [[Outputs|Outputs]]), but does not require the columns or worksheets that include calculated data.
+Projectplan.net can also import raw data from an Excel file. The format is similar to an exported Excel file (see [[Outputs|Outputs]]), but does not require the columns or worksheets that include calculated data. Alongside the activities and resources, the import will pick up work streams, [[activity severities|Arrow-graph]], [[non-working days|Non-working-days]], and the [[cost and billing|Billing-and-margins]] figures if they are present in the file.
 
 The easiest way to import an Excel file is to first export one from projectplan.net, edit it, and then import the updated file. Any columns or worksheets that are not required for import will just be ignored.
 
@@ -38,4 +38,4 @@ Projectplan.net can also import activity and resource data from a Microsoft Proj
 
 You can import a Microsoft Project file via the menu bar (`File -> Import...`).
 
-**Note**: any configuration settings that cannot be garnered from an Microsoft Project file (e.g. arrow graph settings) will reset to default values.
+**Note**: any configuration settings that cannot be garnered from a Microsoft Project file (e.g. graph settings) will reset to default values.

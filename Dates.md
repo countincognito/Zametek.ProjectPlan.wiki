@@ -4,15 +4,27 @@ Each project has a single start date, which appears in the `Project Start` date 
 
 ## Today's Date
 
-Each project also has a date to mark the current day, which appears in the `Today` date picker at the foot of the projectplan.net application. This value is used purely to illustrate the current date in the various charts.
+Each project also has a date to mark the current day, which appears in the `Today` date picker at the foot of the projectplan.net application. This value is used purely to illustrate the current date in the various charts, where it can be shown as a `Show Today` marker. The [[Tracking|Tracking]] tab also has a `Sync to current date` button (the `↺` symbol) that jumps straight to today.
 
 ## Displaying Dates
 
-Projectplan.net can display time periods as either days (i.e. the raw numbers number of days required) or as corresponding calendar dates. You can toggle this setting via the menu bar (`Settings -> Show Dates`) or via the keyboard shortcut (`Ctrl+D`).
+Projectplan.net can display time periods as either days (i.e. the raw number of days required) or as corresponding calendar dates. You can toggle this setting via the menu bar (`Settings -> Show Dates`) or via the keyboard shortcut (`Ctrl+D`).
 
-## Business Days
+When dates are shown, the `Settings -> Use Classic Dates` option (keyboard shortcut `Ctrl+F`) switches between projectplan.net's default date format and a more traditional one.
 
-In addition, projectplan.net can be made to ignore weekends (specifically Saturdays and Sundays) and only take into account business days. You can toggle this setting via the menu bar (`Settings -> Use Business Days`) or via the keyboard shortcut (`Ctrl+B`).
+## Non-Working Days
+
+Projectplan.net can take non-working days into account when scheduling a project, so that work is only ever planned on days that are actually available. You can choose how non-working days are treated via the menu bar (`Settings -> Non-Working Days`):
+
+* **None** - every day is treated as a working day.
+* **Weekends** - Saturdays and Sundays are treated as non-working days.
+* **Custom Calendar** - you define your own non-working days, including recurring holidays.
+
+For full details of the custom calendar see [[Non-Working Days|Non-working-days]].
+
+## Default Settings
+
+The choices for `Show Dates`, `Use Classic Dates` and `Non-Working Days` can also be set as defaults for new projects via `Settings -> Default Settings`, so each fresh project starts the way you prefer.
 
 Altering how dates should be displayed will be reflected in the following tabs:
 
@@ -21,3 +33,8 @@ Altering how dates should be displayed will be reflected in the following tabs:
 * [[Gantt chart|Gantt-chart]]
 * [[Earned-value analysis|Earned-value-analysis]]
 * [[Duration|Duration]]
+
+For more details see:
+
+* [[Non-Working Days|Non-working-days]]
+* [[Tracking|Tracking]]

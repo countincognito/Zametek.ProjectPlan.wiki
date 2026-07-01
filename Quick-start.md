@@ -2,13 +2,17 @@
 
 The tool can be used either as plain binaries or via an installer.
 
-The most recent version can be run as a stand-alone executable, but may require [dotnet 8.0](https://dotnet.microsoft.com/en-us/download/dotnet) (or above) in order to run.
+The most recent version can be run as a stand-alone executable, but may require [dotnet 10.0](https://dotnet.microsoft.com/en-us/download/dotnet) (or above) in order to run.
 
 You can download the latest release from [www.getprojectplan.net](https://www.getprojectplan.net).
 
 ### Windows
 
-The Windows edition can be installed either as plain binaries or via an installer.
+The Windows edition can be installed from the [Microsoft Store](https://www.getprojectplan.net), as plain binaries, or via an installer. Installing from the Microsoft Store is the simplest option, as it handles installation and updates for you.
+
+#### Microsoft Store
+
+Search for `projectplan.net` in the Microsoft Store, or follow the link from [www.getprojectplan.net](https://www.getprojectplan.net), and install it like any other Store app.
 
 #### Binaries
 

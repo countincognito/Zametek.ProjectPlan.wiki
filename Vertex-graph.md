@@ -1,0 +1,28 @@
+The `Vertex Graph` is the second way projectplan.net draws your project network. Where the [[Arrow Graph|Arrow-graph]] shows activities as the arrows between events, the vertex graph shows each **activity as a box (a node)**, with arrows between the boxes representing the dependencies that link them. This is the "activity-on-node" style of diagram that many people are used to from other planning tools.
+
+Having both views available means you can pick whichever reads more naturally for the plan in front of you - some networks are clearer as an arrow graph, others as a vertex graph - and switch between them freely. When a project compiles successfully, the vertex graph for the plan appears on the `Vertex Graph` tab.
+
+## Reading the Graph
+
+Each box is one activity, and the arrows show which activities must come before which. Following the arrows from left to right traces the flow of the project from its earliest work through to its final activities.
+
+The boxes are **colour-coded by how much slack each activity has**, using the same colours as the arrow graph. Critical activities - the ones with no room to slip without delaying the whole project - stand out immediately, while activities with plenty of slack are coloured differently, so you can see where the pressure points in your plan are at a glance. The colours, and the slack bands they correspond to, are controlled from the `Graph Settings` tab (see [[Arrow Graph|Arrow-graph]] for details).
+
+## Moving Around
+
+Large plans can produce large graphs, so the view gives you simple ways to get around:
+
+* **Zoom** in and out with the slider, or by scrolling the mouse wheel over the graph.
+* **Pan** by clicking and dragging within the graph to move it around.
+
+## Saving the Graph
+
+Right-click the graph and choose `Save As` to export it as an image, ready to include in a report or share with others.
+
+<!-- TODO: add screenshot of the Vertex graph, e.g. assets/sample_vertex_graph.png -->
+
+For more details see:
+
+* [[Arrow Graph|Arrow-graph]]
+* [[Project compilation|Project-compilation]]
+* [[Outputs|Outputs]]

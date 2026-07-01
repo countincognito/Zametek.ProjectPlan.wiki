@@ -1,6 +1,23 @@
 Work streams are a way of grouping related activities into categories. Each activity in the `Activities` tab has a **Target Work Streams** field. This is used to select the subset of work streams into which the activity is grouped via a drop-down list. If no work streams exist in the project, then the drop-down list will appear empty.
 
-You can add or remove work streams from a project using the `Add` and `Delete` buttons (respectively) in the `Work Stream` tab. You will need to highlight the work streams you wish to remove before the `Delete` button will work.
+You can manage work streams from the `Work Stream Settings` tab by right-clicking the list, which offers:
+
+* **Add** - add a new work stream.
+* **Duplicate** - make a copy of the selected work stream.
+* **Edit** - open the selected work streams for editing in a dialog, useful for changing several at once.
+* **Renumber** - tidy up the work stream IDs so they run in a clean sequence.
+* **Delete** - remove the selected work streams (highlight them first).
+
+You can also **drag and drop** work streams to change their display order.
+
+## Fields
+
+Each work stream has a number of fields:
+
+* **ID** - the unique integer identifier for the work stream
+* **Phase** - (editable) defines whether or not the work stream is a phase, which controls how indirect resource costs are calculated (see below)
+* **Color** - (editable) the color used to represent the work stream when grouping and annotating the Gantt chart
+* **Work Stream Name** - (editable) the user-defined name for the work stream
 
 Once a work stream has been created, activities with allocated work streams can be grouped and annotated accordingly when presented in the Gantt chart (see [[Gantt chart|Gantt-chart]])
 

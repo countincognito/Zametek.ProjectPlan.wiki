@@ -10,9 +10,11 @@ An example file can be found [here](assets/sample.zpp).
 
 ## Microsoft Excel Files (XLSX)
 
-Projectplan.net can also export raw and calculated data to an Excel file. The format is similar to the an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
+Projectplan.net can also export raw and calculated data to an Excel file. The format is similar to an imported Excel file (see [[Inputs|Inputs]]), but also contains various columns or worksheets that include calculated data.
 
-Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource allocation chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
+The exported workbook spreads the project across separate worksheets, including the activities, resources, work streams, [[activity severities|Arrow-graph]], and [[non-working days|Non-working-days]], along with the tracking entries and the values behind each chart. The activity and resource worksheets carry both [[cost and billing|Billing-and-margins]] figures, so the full financial picture travels with the export.
+
+Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
 
 You can export an Excel file via the menu bar (`File -> Export...`).
 
@@ -20,7 +22,7 @@ An example file can be found [here](assets/sample_export.xlsx).
 
 ## Gantt Chart
 
-When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars in the chart can be grouped by resource, work stream, or not at all using the `Group by` drop-down. The chart can also be annotated according to the grouping using the `Annotation Style` drop-down. Groups can be labelled using the `Label Groups` switch. The project finish time can also be added to the top right corner of the chart using the `Show Project Finish` switch. Any tracking values can be highlighted in the chart using the `Show Tracking` switch.
+When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars can be grouped by resource or work stream, annotated, and overlaid with extra context (slack, non-working days, today, milestones, the project finish, and recorded tracking) - all from the chart's right-click menu. The Gantt chart is also interactive: you can drag the end of an activity's bar to change its duration. See [[Gantt chart|Gantt-chart]] for the full set of options.
 
 A Gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
@@ -40,7 +42,7 @@ For more details see:
 
 ## Arrow Graph
 
-When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab. This image is static, but it can be zoomed and panned. The graph is constructed according to the project activity network and the `Arrow Graph Settings`.
+When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab. This image is static, but it can be zoomed and panned. The graph is constructed according to the project activity network and the `Graph Settings`.
 
 An arrow graph can be saved by right-clicking on the image and selecting `Save As...`. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`.
 
@@ -53,6 +55,16 @@ Here is an example of an arrow graph:
 For more details see:
 
 * [[Arrow graph|Arrow-graph]]
+
+## Vertex Graph
+
+When a project is successfully compiled, the vertex graph for the plan will appear on the `Vertex Graph` tab. Like the arrow graph it can be zoomed and panned, but it presents the network in the activity-on-node style, with each activity drawn as a box and coloured according to its [[activity severity|Arrow-graph]].
+
+A vertex graph can be saved by right-clicking on the image and selecting `Save As...`, in the same range of formats as the arrow graph.
+
+For more details see:
+
+* [[Vertex graph|Vertex-graph]]
 
 ## Resource Chart
 
@@ -74,7 +86,7 @@ For more details see:
 
 ## Earned-Value Chart
 
-When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network. Any projections for planning, progress or effort can be added using the `View Projections` switch.
+When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network. Projections for progress and effort can be added from the chart's right-click menu using `Show Projections`.
 
 An earned-value chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
@@ -92,3 +104,14 @@ For more details see:
 
 * [[Dates|Dates]]
 * [[Earned-value analysis|Earned-value-analysis]]
+
+## Scenario Chart
+
+The `Scenario Chart` tab plots your saved [[project scenarios|Project-scenarios]] against one another, so you can compare different versions of a plan on a single chart - for example weighing finish time against cost. Unlike the other charts it is not generated from a single compile; it is built up from the scenarios you have tracked.
+
+A scenario chart can be saved by right-clicking on the chart and selecting `Save As...`.
+
+For more details see:
+
+* [[Project scenarios|Project-scenarios]]
+* [[Scenario chart|Scenario-chart]]

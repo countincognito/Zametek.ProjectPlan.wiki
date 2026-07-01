@@ -1,0 +1,40 @@
+The `Scenario Chart` lets you compare several plans at a glance. Instead of looking at one project in isolation, it plots each of your scenarios as a point on a graph, so you can see how they stack up against one another across whatever measures matter to you.
+
+This is the natural companion to the [[Project Scenarios|Project-scenarios]] feature: once a file holds a family of related plans - a baseline, an optimistic variant, a worst-case variant, and so on - the `Scenario Chart` is where you bring them together and weigh them up.
+
+## What the Chart Shows
+
+Each point on the chart represents one scenario. Its position is decided by the two measures you pick: one for the horizontal axis and one for the vertical axis. For example, you might put total cost along the bottom and overall risk up the side, then see at a glance which plans give you the best balance of the two.
+
+Only the scenarios you have marked as **tracked** appear on the chart. The eye-shaped toggle in the `Scenarios` panel decides which plans are included, so you can focus the comparison on just the handful you care about and leave the rest out. See [[Project Scenarios|Project-scenarios]] for how tracking works.
+
+## Choosing the Axes
+
+Right-click the chart to choose what each axis measures. The `Tracked Metric X Axis` menu sets the horizontal measure and `Tracked Metric Y Axis` sets the vertical one. You can choose from a wide range of measures, including:
+
+* the various **risk** scores for the plan,
+* its overall **duration**,
+* **cost**, **billing** and **margin** totals,
+* **effort** and **efficiency** figures,
+* and measures of the network's **complexity**.
+
+Pick whichever pair best captures the trade-off you are exploring. Setting an axis to `None` leaves it empty.
+
+## Trend Lines
+
+To help reveal a relationship between your two chosen measures, you can overlay a **trend line** through the points. The `Curve Fitting Type` menu offers a range of shapes - a straight line, or various curves - and you can also turn it off entirely. When a trend line is shown, the formula that describes it is displayed beneath the chart, so you can read off the relationship as well as see it.
+
+## Labelling and Saving
+
+A few more options are available from the right-click menu:
+
+* **Show Names** labels each point with the name of the scenario it represents, so you can tell the plans apart without guessing.
+* **Save As** saves the chart as an image, ready to drop into a report or presentation.
+* **Reset** returns the chart to its default view.
+
+<!-- TODO: add screenshot of the Scenario chart, e.g. assets/sample_scenario_chart.png -->
+
+For more details see:
+
+* [[Project Scenarios|Project-scenarios]]
+* [[Outputs|Outputs]]

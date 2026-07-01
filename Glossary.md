@@ -2,7 +2,10 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 
 * **Activity** - a scheduled task within a project that requires time and allocation to a resource in order to be completed (see [[Activities|Activities]])
 * **Activity Risk** - see [[Activity risk|Activity-risk]]
+* **Activity Severity** - a band that classifies how critical an activity is, based on its slack, used to colour the arrow and vertex graphs (see [[Arrow graph|Arrow-graph]])
+* **Allocation Order** - the priority order in which resources are considered during compilation, so you can steer which resource is picked first when more than one is available (see [[Resources|Resources]])
 * **Arrow Graph** - a network diagram in which activities and dependencies are represented by arrows, and events/milestones are represented by nodes (see [[Arrow graph|Arrow-graph]])
+* **Billing** - the amount charged for a resource or activity, the counterpart of cost; the difference between the two is the margin (see [[Billing and Margins|Billing-and-margins]])
 * **Critical Activity** - an activity on the critical path (or an activity with zero TS)
 * **Critical Path** - the sequence of activities in a project that add up to the longest overall duration for that project (or the quickest time in which a project can be completed)
 * **Critical Path Analysis** - an algorithm for scheduling a set of project activities (see [[Introduction|Introduction]])
@@ -14,10 +17,14 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 * **Dummy (Dummy Activity)** - an activity of zero duration that is created solely for the purpose of showing a specific relationship between other activities
 * **Duration** - the (estimated) time that will be required in order to complete an activity
 * **Earned-Value Analysis** - a project management technique for monitoring, evaluating and predicting project performance, based on measuring how much time and cost should have been spent when compared to how much work has actually been done (see [[Earned-value analysis|Earned-value-analysis]])
+* **Efficiency** - the proportion of expended effort that was spent on actual activities, as opposed to idle or inter-activity time (see [[Effort and Efficiency|Effort-and-efficiency]])
+* **Effort** - the amount of resource time expended on a project, categorised in the same way as cost (see [[Effort and Efficiency|Effort-and-efficiency]])
 * **EFT (Earliest Finish Time)** - the earliest an activity can finish according to the critical path analysis and the availability of resources
 * **EST (Earliest Start Time)** - the earliest an activity can start according to the critical path analysis and the availability of resources
 * **Explicit Target** - defines whether or not a resource will be allocated an activity if (and only if) the activity explicitly includes the resource in its list of target resources (see [[Resources|Resources]])
 * **Fibonacci Risk** - see [[Fibonacci risk|Fibonacci-risk]]
+* **Fixed Billing** - a one-off amount billed whenever a resource is used, regardless of how long for (see [[Billing and Margins|Billing-and-margins]])
+* **Fixed Cost** - a one-off cost incurred whenever a resource is used, regardless of how long for (see [[Costs|Costs]])
 * **Float** - another term for **Slack**
 * **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Gantt Chart** - a type of bar chart that illustrates a project schedule as well as dependency relationships between activities (see [[Gantt Chart|Gantt-chart]])
@@ -26,19 +33,27 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect` - see [[Costs|Costs]])
 * **IS (Interfering Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline, but while still delaying the start of one (or more) downstream, non-critical activities
+* **Isolated** - a mark indicating that an activity has no dependencies and no successors, so it stands alone in the network rather than being connected to any other activity (see [[Activities|Activities]])
+* **Margin** - the difference between a project's billing and its cost, i.e. the profit (see [[Billing and Margins|Billing-and-margins]])
 * **LFT (Latest Finish Time)** - the latest an activity can finish according to the critical path analysis and the availability of resources
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources
 * **Maximum LFT (Maximum Latest Finish Time)** - a user-defined value for the maximum LFT that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum EST (Minimum Earliest Start Time)** - a user-defined value for the minimum EST that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
 * **Minimum FS (Minimum Free Slack)** - a user-defined value for the minimum FS that a given activity must have after a project is compiled (see [[Project compilation|Project-compilation]])
-* **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows (see [[Arrow graph|Arrow-graph]])
+* **Node Graph** - a network diagram in which activities are represented by nodes, and dependencies are represented by arrows; also called a vertex graph (see [[Vertex graph|Vertex-graph]])
+* **Non-Working Day** - a day that is excluded from scheduling, such as a weekend or holiday, so that work is only planned on days that are actually available (see [[Non-Working Days|Non-working-days]])
 * **Phase** - a special type of work stream that can be used to define the start and end of an indirect cost (see [[Costs|Costs]])
+* **Planning Dependency** - a soft, scheduling-only ordering constraint imposed for planning reasons, kept separate from the genuine logical dependencies (see [[Activities|Activities]])
+* **Project Scenario** - a saved version of a plan that can be compared against other scenarios (see [[Project scenarios|Project-scenarios]])
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that both activities are allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
 * **Resource Operator** - defines how activities are allocated to target resources during project compilation: when `AND` then the activity is allocated to all the target resources; when `OR` then the activity is allocated to only one of the target resources (see [[Activities|Activities]])
+* **Successor** - an activity that depends on a given activity, i.e. the downstream side of a dependency (see [[Activities|Activities]])
 * **Target Resources** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])
+* **Unit Billing** - the amount billed for a given resource per unit of time it is engaged, the billing counterpart of unit cost (see [[Billing and Margins|Billing-and-margins]])
 * **Unit Cost** - the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
+* **Vertex Graph** - a network diagram in which activities are represented by nodes (vertices), and dependencies are represented by arrows (see [[Vertex graph|Vertex-graph]])
 * **Work Stream** - a category for grouping related activities (see [[Work Streams|Work-streams]])

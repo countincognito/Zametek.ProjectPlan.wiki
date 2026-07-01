@@ -1,6 +1,16 @@
 Activities are one of the basic components of a project, and constitute the tasks that need to be completed for the project to end.
 
-You can add or remove activities from a project using the `Add` and `Delete` buttons (respectively) in the `Activities` tab. You will need to highlight the activities you wish to remove before the `Delete` button will work.
+You can manage activities from the `Activities` tab. Right-click the list to bring up the full set of actions:
+
+* **Add** - append a new activity to the end of the list.
+* **Insert** - add a new activity directly above the selected one.
+* **Add Milestone** - converge the selected activities onto a new milestone (see below).
+* **Edit** - open the selected activities for editing in a dialog, which is handy for changing several at once.
+* **Duplicate** - make a copy of the selected activity.
+* **Renumber** - tidy up the activity IDs so they run in a clean sequence.
+* **Delete** - remove the selected activities (highlight them first).
+
+You can also **drag and drop** activities to change the order in which they are displayed, letting you arrange the list to match the way you think about the project. This display order is independent of the activities' IDs and dependencies; it only affects how the list is presented.
 
 ## Fields
 
@@ -12,8 +22,11 @@ These include:
 * **Duration** - (editable) a user-defined value representing the number of days required to complete the activity
 * **Activity Name** - (editable) the user-defined name for the activity
 * **Dependencies** - (editable) a user-defined (comma-separated) list of activity IDs for upstream activities that must be completed before the activity can begin
+* **Planning Dependencies** - (editable) a user-defined (comma-separated) list of activity IDs treated as soft, scheduling-only ordering constraints (see below)
 * **Resource Dependencies** - a comma-separated list of activity IDs for upstream activities that must be completed before the activity can begin, created by virtue of the fact that the activity is allocated to one (or more) resources that are shared with the upstream activities, therefore the upstream activities must be completed before the necessary resources are available
+* **Successors** - a comma-separated list of the activity IDs that depend on this activity (the downstream side of its dependencies), shown for reference
 * **Dummy** - a toggle indicating whether or not the activity is a dummy (i.e. zero duration) created solely for the purpose of showing a specific relationship between other activities
+* **Isolated** - a mark indicating that the activity has no dependencies and no successors, so it stands alone in the network rather than being connected to any other activity
 * **Critical** - a toggle indicating whether or not the activity is on the critical path (i.e. zero total slack/TS)
 * **EST (Earliest Start Time)** - the earliest an activity can start according to the critical path analysis and the availability of resources (displayed as either a day or a date)
 * **LST (Latest Start Time)** - the latest an activity can start according to the critical path analysis and the availability of resources (displayed as either a day or a date)
@@ -28,11 +41,26 @@ These include:
 * **Target Work Streams** - (editable) defines the list of work streams into which a given activity is grouped
 * **Target Resources** - (editable) defines the list of resources to which a given activity can be allocated
 * **Ignore Cost** - (editable) a mark signifying that the cost of a specific activity should not be included in the non-indirect cost of a project
+* **Ignore Billing** - (editable) a mark signifying that the billing of a specific activity should not be included in the project's billing (and therefore margin)
 * **Ignore Effort** - (editable) a mark signifying that the effort of a specific activity should not be included in the non-indirect effort of a project
+* **Ignore Risk** - (editable) a mark signifying that the activity should be left out of the project's risk metrics
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `OR` then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Completed** - the percentage that a given activity is marked as completed in the `Tracking` tab
 * **Notes** - (editable) the user-defined field for any additional information
+
+## Dependencies and Planning Dependencies
+
+There are two ways to say that one activity should come before another.
+
+* **Dependencies** are genuine, logical "must finish before" links - the upstream activity has to be complete before this one can really begin, because of how the work actually fits together.
+* **Planning Dependencies** are softer. They are extra ordering constraints you impose purely for planning reasons - sequencing work to manage risk, or simply because you prefer to tackle things in a certain order - even though there is no real-world requirement for it.
+
+Both kinds influence the schedule in the same way, so the activity is ordered after whatever it depends on. The difference is that planning dependencies are kept separate from your genuine logical network, so you can experiment with how you'd *like* the work sequenced without muddying the record of what truly must happen before what. This makes it easy to add or remove planning preferences later without losing track of the real dependencies underneath.
+
+For more details see:
+
+* [[Project compilation|Project-compilation]]
 
 ## Minimum FS, Minimum EST and Maximum LFT
 
@@ -107,6 +135,18 @@ When combined with the **Minimum EST** and the **Maximum LFT** fields, the **Ign
 For more details see:
 
 * [[Resources|Resources]]
+
+## No Billing and No Risk Activities
+
+Alongside **Ignore Cost** and **Ignore Effort**, two further marks let you fine-tune what an activity contributes to:
+
+* **Ignore Billing** leaves the activity in the schedule but excludes it from the project's [[billing and margin|Billing-and-margins]]. This is useful for work you are not charging for, such as internal or goodwill tasks.
+* **Ignore Risk** leaves the activity out of the project's [[risk metrics|Activity-risk]]. This is handy for activities that shouldn't skew the risk picture - for example padding, vacation periods, or externally-handled work.
+
+For more details see:
+
+* [[Billing and Margins|Billing-and-margins]]
+* [[Activity risk|Activity-risk]]
 
 ## Milestones
 

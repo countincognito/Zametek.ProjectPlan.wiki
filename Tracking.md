@@ -1,6 +1,8 @@
 Projectplan.net is not intended as a project tracker. However, it does offer some basic tracking capability using the `Tracking` tab.
 
-As with all other aspects of running a project, projectplan.netdoes not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the level of progress achieved over time separately from the amount of effort expended over time.
+As with all other aspects of running a project, projectplan.net does not place activities at the centre of tracking. Instead it tries to keep things simple and more reflective of real life by measuring the level of progress achieved over time separately from the amount of effort expended over time.
+
+The `Tracking` tab shows one day at a time, with controls along the bottom for moving between days. A `Sync to current date` button (the `↺` symbol) jumps straight to today, so you can record the latest progress without scrolling through the calendar.
 
 ## Resource Tracking
 
@@ -28,6 +30,8 @@ Please be aware that, if a resource is removed from a project, then all the corr
 Activity tracking is used to measure the level of progress achieved over time. This is done by highlighting a particular day for a given activity and adding a percentage value for how complete that activity was on that day.
 
 **Note**: the maximum level of progress possible for a given activity is 100%, and it is not necessary for any resource to have expended any effort on that activity for the progress to count (the two measurements are completely independent). It is also possible for the level of progress for a given activity to go down as well as up over time.
+
+To save you hunting for the latest figure, the **most recent recorded progress** for each activity is shown as a small boxed percentage next to its name, so you can see at a glance how complete every activity currently is.
 
 There is a fast navigation button for each activity row in the `Find` column, which will help you quickly find the most recent day for a particular activity that has a valid input value.
 
