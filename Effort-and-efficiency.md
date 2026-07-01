@@ -4,11 +4,11 @@ These metrics are useful for spotting plans that look fine on the calendar but q
 
 ## Effort
 
-Effort counts the resource time the schedule uses up. As with [[costs|Costs]], it is broken down by how each resource is allocated across activities:
+Effort counts the resource time the schedule uses up. As with [[costs|Costs]], it is grouped into `Direct`, `Indirect` and `Other` figures using the same rules: time a resource spends working on activities is grouped by its **Activity Allocation**, and time committed between activities is grouped by its **Inter-activity Allocation** (see [[Resources|Resources]]).
 
-* **Direct Effort** - effort from directly-allocated resources.
-* **Indirect Effort** - effort from indirectly-allocated resources.
-* **Other Effort** - effort from resources allocated to neither.
+* **Direct Effort** - all effort grouped as direct.
+* **Indirect Effort** - all effort grouped as indirect.
+* **Other Effort** - all effort grouped as other.
 * **Total Effort** - the sum of all of the above; the total resource time committed to the project.
 
 There is also an **Activity Effort** figure. This is the resource time spent actually carrying out activities, as opposed to time when a resource is committed to the project but not working on anything. The gap between `Total Effort` and `Activity Effort` is, in effect, the resource time that is being held but not used.

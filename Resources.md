@@ -32,7 +32,8 @@ These include:
 * **ID** - the unique integer identifier for the resource
 * **Explicit Target** - (editable) defines whether or not a resource will be allocated an activity if (and only if) the activity explicitly includes the resource in its list of target resources
 * **Disabled** - (editable) defines whether or not a specific resource should be ignored during project compilation
-* **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect`)
+* **Activity Allocation** - (editable) defines how the cost, billing and effort of the time a resource spends _actually working on activities_ is attributed when calculating a budget (acceptable values are: `Direct`, `Indirect` and `Other`)
+* **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent _between_ allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect`)
 * **Inter-activity Phases** (editable) defines the list of work stream phases across which the cost of an indirect resource should be calculated (see [[Work Streams|Work-streams]])
 * **Unit Cost** - (editable) the basic cost of a given resource per unit of time during which the cost is accrued (i.e. per day)
 * **Fixed Cost** - (editable) a one-off cost incurred whenever the resource is used, regardless of how long for
@@ -54,6 +55,15 @@ For more details see:
 
 * [[Activities|Activities]]
 * [[Explicit Targets and Target Resources|Explicit-targets-and-target-resources]]
+
+## How a Resource's Time is Categorised
+
+A project's `Direct`, `Indirect` and `Other` totals - for [[cost|Costs]], [[billing|Billing-and-margins]] and [[effort|Effort-and-efficiency]] - are built up from your resources. Each resource splits its time on the project into two parts, and you decide how each part is categorised:
+
+* **Activity Allocation** governs the time a resource spends _actually working on activities_. You can mark this time as `Direct`, `Indirect` or `Other`.
+* **Inter-activity Allocation** governs the time a resource is committed to the project but sits _between_ activities (reserved but idle). You can mark this as `None` (not paid for between activities at all), `Direct` or `Indirect`.
+
+Keeping the two separate means, for example, that an engineer's hands-on work can count as `Direct` while any idle time they are still paid for is treated differently - giving you a more faithful picture of where the money and effort really go. The way inter-activity time is charged, and for how long, is explained in detail below.
 
 ## Resource Cost, Inter-activity Allocation and Inter-activity Phases
 

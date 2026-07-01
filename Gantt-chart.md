@@ -33,9 +33,9 @@ Several overlays can be switched on to add context to the timeline:
 
 The `Show Connections` selector beneath the chart lets you trace dependencies. Pick one or more activities from the list and the chart draws the links between them and the activities they depend on, so you can follow a chain of work through the plan without the chart becoming a tangle of lines. Leave the selection empty to keep the view clean.
 
-## Saving the Chart
+## Saving and Copying the Chart
 
-`Save As` exports the chart as an image for reports, and `Reset` returns it to its default appearance.
+`Copy Image` copies the chart straight to the clipboard so you can paste it into a document or email, `Save As` exports it as an image file for reports, and `Reset` returns it to its default appearance.
 
 Here is an example of a basic Gantt chart:
 

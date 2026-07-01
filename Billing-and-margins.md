@@ -17,7 +17,7 @@ If most of your resources bill at the same rate, you can set a `Default Unit Bil
 
 ## Categories
 
-Just like costs, billing and margin are broken down by how each resource is allocated across activities, giving `Direct`, `Indirect` and `Other` figures along with a `Total`:
+Just like costs, billing and margin are broken down into `Direct`, `Indirect` and `Other` figures along with a `Total`. The grouping follows exactly the same rules as costs: billing for the time a resource spends working on activities is grouped by its **Activity Allocation**, while billing for time between activities (and any fixed billing) is grouped by its **Inter-activity Allocation** (see [[Costs|Costs]] and [[Resources|Resources]]).
 
 * **Billing** - `Direct Billing`, `Indirect Billing`, `Other Billing` and `Total Billing`.
 * **Margin** - `Direct Margin`, `Indirect Margin`, `Other Margin` and `Total Margin`, each being the corresponding billing minus the corresponding cost.

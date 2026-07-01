@@ -42,9 +42,9 @@ For more details see:
 
 ## Arrow Graph
 
-When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab. This image is static, but it can be zoomed and panned. The graph is constructed according to the project activity network and the `Graph Settings`.
+When a project is successfully compiled, the arrow graph for the plan will appear on the `Arrow Graph` tab. The graph is interactive: you can zoom, pan, and drag individual nodes to rearrange the diagram, and your arrangement is saved with the project. Its right-click menu also offers `Fit to View`, `Reset Layout`, `Show Names`, and a choice of `Edge Routing` styles. The graph is constructed according to the project activity network and the `Graph Settings`.
 
-An arrow graph can be saved by right-clicking on the image and selecting `Save As...`. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`.
+An arrow graph can be copied to the clipboard by right-clicking on the image and selecting `Copy Image`, or exported to a file by selecting `Save As...`. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`.
 
 An arrow graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) format can be easily rendered on screen using tools such as [yEd](https://www.yworks.com/products/yed), which allows for custom presentation of the activity network.
 
@@ -58,9 +58,9 @@ For more details see:
 
 ## Vertex Graph
 
-When a project is successfully compiled, the vertex graph for the plan will appear on the `Vertex Graph` tab. Like the arrow graph it can be zoomed and panned, but it presents the network in the activity-on-node style, with each activity drawn as a box and coloured according to its [[activity severity|Arrow-graph]].
+When a project is successfully compiled, the vertex graph for the plan will appear on the `Vertex Graph` tab. Like the arrow graph it is interactive - you can zoom, pan, drag nodes to rearrange it, and use `Fit to View`, `Reset Layout`, and `Edge Routing` from the right-click menu - but it presents the network in the activity-on-node style, with each activity drawn as a box and coloured according to its [[activity severity|Arrow-graph]].
 
-A vertex graph can be saved by right-clicking on the image and selecting `Save As...`, in the same range of formats as the arrow graph.
+A vertex graph can be copied to the clipboard with `Copy Image` or exported with `Save As...` from the right-click menu, in the same range of formats as the arrow graph.
 
 For more details see:
 
@@ -70,7 +70,7 @@ For more details see:
 
 When a project is successfully compiled, a resource chart will be automatically generated in the `Resource Chart` tab. This chart is constructed according to how the various activities are allocated to the project resources, and the `Resource Settings`.
 
-A resource chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+A resource chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
 **Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 
@@ -88,7 +88,7 @@ For more details see:
 
 When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network. Projections for progress and effort can be added from the chart's right-click menu using `Show Projections`.
 
-An earned-value chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+An earned-value chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 
 **Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 
@@ -109,7 +109,7 @@ For more details see:
 
 The `Scenario Chart` tab plots your saved [[project scenarios|Project-scenarios]] against one another, so you can compare different versions of a plan on a single chart - for example weighing finish time against cost. Unlike the other charts it is not generated from a single compile; it is built up from the scenarios you have tracked.
 
-A scenario chart can be saved by right-clicking on the chart and selecting `Save As...`.
+A scenario chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`.
 
 For more details see:
 

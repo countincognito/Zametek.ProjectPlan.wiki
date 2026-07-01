@@ -1,6 +1,7 @@
 Some of the key terms you will need to understand in order to use projectplan.net include:
 
 * **Activity** - a scheduled task within a project that requires time and allocation to a resource in order to be completed (see [[Activities|Activities]])
+* **Activity Allocation** - defines how the cost, billing and effort of the time a resource spends actually working on activities is categorised as `Direct`, `Indirect` or `Other`, as distinct from its inter-activity allocation (see [[Resources|Resources]])
 * **Activity Risk** - see [[Activity risk|Activity-risk]]
 * **Activity Severity** - a band that classifies how critical an activity is, based on its slack, used to colour the arrow and vertex graphs (see [[Arrow graph|Arrow-graph]])
 * **Allocation Order** - the priority order in which resources are considered during compilation, so you can steer which resource is picked first when more than one is available (see [[Resources|Resources]])

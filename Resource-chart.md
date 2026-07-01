@@ -30,9 +30,9 @@ Two markers can be overlaid from the right-click menu:
 * **Show Today** draws a line at today's date, so you can see where the project stands right now.
 * **Show Milestones** marks the project's [[milestones|Activities]] along the timeline.
 
-## Saving the Chart
+## Saving and Copying the Chart
 
-`Save As` exports the chart as an image for use in reports, and `Reset` returns the view to its default.
+`Copy Image` copies the chart to the clipboard so you can paste it straight into a document or email, `Save As` exports it as an image file for use in reports, and `Reset` returns the view to its default.
 
 <!-- TODO: add screenshot of the Resource chart, e.g. assets/sample_resource_chart.png -->
 

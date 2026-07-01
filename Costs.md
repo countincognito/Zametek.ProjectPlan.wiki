@@ -2,12 +2,18 @@ The cost metrics show the various costs that will be accrued for the duration of
 
 The unit cost of each resource can be set in the `Resource Settings` window under the respective **Unit Cost** field. Each resource also has a **Fixed Cost** field for a one-off charge that is incurred whenever the resource is used, regardless of how long for. Both feed into the cost metrics below.
 
-Each cost metric is categorised according to all the **Inter-activity Allocation** values for each resource:
+Each cost is grouped into a `Direct`, `Indirect` or `Other` figure. Which group a cost falls into depends on what the resource was doing when the cost was accrued (see [[Resources|Resources]] for how a resource's time is split):
 
-* `Direct Cost` is total cost of resources with an **Inter-activity Allocation** value of **Direct**
-* `Indirect Cost` is total cost of resources with an **Inter-activity Allocation** value of **Indirect**
-* `Other Cost` is total cost of resources with an **Inter-activity Allocation** value of **None**
-* `Total Cost` is sum of all of the above
+* the cost of time a resource spends **working on activities** is grouped according to its **Activity Allocation** (`Direct`, `Indirect` or `Other`)
+* the cost of time a resource is committed to the project **between activities** is grouped according to its **Inter-activity Allocation** (`Direct`, `Indirect`, or `Other` where the value is `None`)
+* any **Fixed Cost** is grouped according to the resource's **Inter-activity Allocation**
+
+These combine to give:
+
+* `Direct Cost` - the total of everything grouped as direct
+* `Indirect Cost` - the total of everything grouped as indirect
+* `Other Cost` - the total of everything grouped as other
+* `Total Cost` - the sum of all of the above
 
 A detailed breakdown of the costs can be seen in the exported Excel file for the project.
 

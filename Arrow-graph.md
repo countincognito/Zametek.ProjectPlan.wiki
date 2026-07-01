@@ -16,6 +16,30 @@ For more details see:
 * [[Outputs|Outputs]]
 * [[Project compilation|Project-compilation]]
 
+## Moving Around and Rearranging
+
+The arrow graph is interactive, so you are not stuck with the automatic layout:
+
+* **Zoom** in and out with the slider at the top of the tab, or by scrolling the mouse wheel over the graph.
+* **Pan** by clicking and dragging an empty part of the background to move the whole graph around.
+* **Rearrange** the diagram by dragging individual nodes; click a node to select it and drag it wherever reads best. This is handy for untangling busy areas or lining things up for a report.
+
+Your manual arrangement is remembered - it is saved as part of the project, so the graph looks the same the next time you open the file.
+
+The right-click menu gives you a few more ways to tidy the view:
+
+* **Fit to View** - zooms and centres the graph so the whole network fits on screen.
+* **Reset Layout** - discards any manual rearranging and returns the graph to its automatically calculated layout.
+* **Show Names** - labels each activity arrow with its name as well as its ID (this option is unique to the arrow graph).
+* **Edge Routing** - chooses how the connecting lines are drawn between nodes. The options are `Spline`, `Spline Bundling`, `Straight Line`, `Sugiyama Splines`, `Rectilinear`, `Rectilinear to Center`, and `None`. Different routing styles suit different networks, so it is worth trying a few to see which keeps your diagram clearest.
+
+## Saving and Copying
+
+The right-click menu also lets you take the graph out of projectplan.net:
+
+* **Copy Image** - copies the current graph to the clipboard, ready to paste straight into a document or email.
+* **Save As** - exports the graph to a file. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`. A graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) can be rendered using tools such as [yEd](https://www.yworks.com/products/yed) for custom presentation of the activity network.
+
 ## Graph Settings
 
 When rendering a graph, the different levels of slack associated with each activity are coloured according to the **Graph Settings**. Each activity is sorted into an **activity severity** band based on its total slack, and each band has a colour as well as weightings that are used when calculating the different risk factors for the project. These same colours and bands are used for both the arrow graph and the [[Vertex Graph|Vertex-graph]].

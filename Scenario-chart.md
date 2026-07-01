@@ -29,7 +29,8 @@ To help reveal a relationship between your two chosen measures, you can overlay 
 A few more options are available from the right-click menu:
 
 * **Show Names** labels each point with the name of the scenario it represents, so you can tell the plans apart without guessing.
-* **Save As** saves the chart as an image, ready to drop into a report or presentation.
+* **Copy Image** copies the chart to the clipboard, ready to paste straight into a document or email.
+* **Save As** saves the chart as an image file, ready to drop into a report or presentation.
 * **Reset** returns the chart to its default view.
 
 <!-- TODO: add screenshot of the Scenario chart, e.g. assets/sample_scenario_chart.png -->
