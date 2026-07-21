@@ -1,10 +1,18 @@
-Projectplan.net produces a [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), automatically rendered in the `Gantt Chart` tab whenever a project is successfully compiled. Each activity is drawn as a horizontal bar laid out along a timeline, built from the same resource schedules shown in the `Output` tab.
+Projectplan.net produces a [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), automatically rendered in the `Gantt Chart` tab whenever a project is compiled. Each activity is drawn as a horizontal bar laid out along a timeline, built from the same resource schedules shown in the `Output` tab. Even when compilation fails with an error, the chart is still drawn from the last known schedule, so you can see the state of the plan while you fix the problem.
 
 All of the chart's options live in its **right-click menu**, so right-click anywhere on the chart to change what it shows.
 
+## Bar Colours
+
+Each bar is coloured according to its activity's severity - the same slack-based colour bands used by the [[arrow and vertex graphs|Arrow-graph]] - so the critical work stands out at a glance.
+
+If you want a specific activity to keep a colour of your choosing instead, switch on its **Override Color** field in the [[Activities|Activities]] grid and pick a colour in its **Color** field. That activity's bar then always uses your chosen colour, which is handy for making a particular piece of work easy to spot regardless of its slack.
+
+<!-- TODO: add screenshot of a Gantt chart with an activity using a colour override, e.g. assets/sample_gantt_color_override.png -->
+
 ## Adjusting Durations Directly
 
-The Gantt chart is interactive. You can **drag the end of an activity's bar** to lengthen or shorten its duration, and a small tooltip follows your cursor showing the new duration as you drag. Because every edit triggers a recompile, the rest of the plan re-arranges itself around the change straight away - a quick, visual way to experiment with "what if this took a bit longer?" without going back to the [[Activities|Activities]] grid.
+The Gantt chart is interactive. **Hold `Shift` and drag the right-hand edge of an activity's bar** to lengthen or shorten its duration, and a small tooltip follows your cursor showing the new duration as you drag. Because every edit triggers a recompile, the rest of the plan re-arranges itself around the change straight away - a quick, visual way to experiment with "what if this took a bit longer?" without going back to the [[Activities|Activities]] grid.
 
 ## Grouping and Annotating
 
@@ -16,6 +24,8 @@ Groups can be wrapped in highlighted boxes using `Annotation Style`:
 * **Plain** - the boxes are highlighted in a neutral colour.
 * **Color** - each box takes the colour of its resource or work stream.
 
+Annotations work without grouping too: with `Group by` set to `None`, each activity is wrapped in its own box instead.
+
 When groups are annotated, `Show Group Labels` adds the name of each resource or work stream to the corner of its box so you can tell them apart.
 
 ## Markers and Overlays
@@ -25,7 +35,7 @@ Several overlays can be switched on to add context to the timeline:
 * **Show Slack** - reveals how much slack each activity has, so you can see which bars have room to move and which are critical.
 * **Show Non-Working Days** - shades the [[non-working days|Non-working-days]] across the chart, so you can see the gaps the schedule leaves for weekends and holidays. (Available when dates are shown.)
 * **Show Today** - draws a line at today's date to show where the project stands right now.
-* **Show Milestones** - marks the project's milestones along the timeline.
+* **Show Milestones** - marks the project's milestones along the timeline (drawn as arrow heads).
 * **Show Project Finish** - adds the project's finish point to the top right of the chart, shown as a number or a date depending on the `Show Dates` setting.
 * **Show Tracking** - overlays any progress recorded in the [[Tracking|Tracking]] tab.
 

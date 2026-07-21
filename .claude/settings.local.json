@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/count/source/repos\")",
+      "Bash(grep -A1 'name=\"ToolTip___TRACKED_VAR__\"\\\\|name=\"Label___TRACKED_VAR__\"' src/Zametek.Resource.ProjectPlan/ToolTips.resx)",
+      "Bash(awk '/name=\"ToolTip___TRACKED_VAR__\"/{f=1} f{print} /<\\\\/data>/{if\\(f\\)exit}' src/Zametek.Resource.ProjectPlan/ToolTips.resx)",
+      "Bash(awk '/name=\"__TRACKED_VAR__\"/{f=1} f{print} /<\\\\/data>/{if\\(f\\)exit}' src/Zametek.Resource.ProjectPlan/Menus.resx)",
+      "Bash(grep -iE \"\\\\.axaml$|ViewModel\\\\.cs$\")"
+    ]
+  }
+}

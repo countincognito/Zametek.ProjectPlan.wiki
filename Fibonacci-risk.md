@@ -26,7 +26,7 @@ where:
 * $N_{G}$ is the number of (green) low-risk activities
 * $N$ is the total number activities in the project, i.e. $N_{C}+N_{R}+N_{Y}+N_{G}$
 
-Using the default settings from the `Arrow Graph Settings` window, the formula would be:
+Using the default settings from the `Graph Settings` tab, the formula would be:
 
 $$Risk=\frac{{4.24}\times{N_{C}}+{2.62}\times{N_{R}}+{1.62}\times{N_{Y}}+N_{G}}{{4.24}\times{N}}$$
 

@@ -40,6 +40,11 @@ The right-click menu also lets you take the graph out of projectplan.net:
 * **Copy Image** - copies the current graph to the clipboard, ready to paste straight into a document or email.
 * **Save As** - exports the graph to a file. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`. A graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) can be rendered using tools such as [yEd](https://www.yworks.com/products/yed) for custom presentation of the activity network.
 
+Both `Copy Image` and `Save As` offer a choice of two renderings:
+
+* **Vector** - redraws the graph with clean, crisp shapes that stay sharp at any size. This is the best choice for reports and print.
+* **High Fidelity** - captures the graph exactly as it appears on screen, matching what you are looking at.
+
 <!-- TODO: add screenshot of the interactive arrow graph with its right-click menu open (showing Fit to View, Reset Layout, Show Names, Edge Routing), e.g. assets/sample_arrow_graph_interactive.png -->
 
 ## Graph Settings

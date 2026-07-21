@@ -14,7 +14,7 @@ where:
 * $N_{G}$ is the number of (green) low-risk activities
 * $N$ is the total number activities in the project, i.e. $N_{C}+N_{R}+N_{Y}+N_{G}$
 
-Using the default settings from the `Arrow Graph Settings` window, the formula would be:
+Using the default settings from the `Graph Settings` tab, the formula would be:
 
 $$Risk=\frac{4N_{C}+3N_{R}+2N_{Y}+1N_{G}}{4N}$$
 
@@ -26,7 +26,7 @@ The minimum possible Criticality Risk (i.e. when all activities are low-risk) wo
 
 $$Risk=\frac{W_{C}\times{0}+W_{R}\times{0}+W_{Y}\times{0}+W_{G}\times{N}}{W_{C}N}=\frac{W_{G}}{W_{C}}$$
 
-Using the default settings from the `Arrow Graph Settings` window, the result of the above formula would be:
+Using the default settings from the `Graph Settings` tab, the result of the above formula would be:
 
 $$Risk=\frac{1}{4}=0.25$$
 

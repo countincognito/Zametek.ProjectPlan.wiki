@@ -12,7 +12,13 @@ If your panels end up somewhere awkward - or you simply want to start again from
 
 ## Grid Arrangements
 
-The data grids throughout the application - for activities, resources, holidays and so on - also remember how you have arranged them. Reordering columns, resizing them, or sorting by a column is kept so that each grid keeps the shape you gave it rather than reverting every time.
+The data grids throughout the application - for activities, resources, holidays and so on - also remember how you have arranged them. Reordering columns, resizing them, or sorting by a column is kept so that each grid keeps the shape you gave it rather than reverting every time. Each grid also remembers where you had scrolled to, so switching between tabs doesn't lose your place in a long list.
+
+## Themes
+
+The overall look of the application can be changed via `Settings -> Themes`. Alongside the standard `Default`, `Light` and `Dark` themes there are several colour schemes to choose from - `Aquatic`, `Desert`, `Dusk` and `NightSky` - so you can pick whichever is easiest on your eyes. The charts and graphs follow the selected theme too.
+
+<!-- TODO: add screenshot of the application in a non-default theme (e.g. Dark or NightSky), e.g. assets/sample_theme.png -->
 
 For more details see:
 
