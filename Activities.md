@@ -12,6 +12,8 @@ You can manage activities from the `Activities` tab. Right-click the list to bri
 
 You can also **drag and drop** activities to change the order in which they are displayed, letting you arrange the list to match the way you think about the project. This display order is independent of the activities' IDs and dependencies; it only affects how the list is presented.
 
+<!-- TODO: add screenshot of the Activities grid with the right-click menu open, e.g. assets/sample_activities.png -->
+
 ## Fields
 
 Each activity has a number of fields that are either editable or readonly. Editable fields appear as yellow cells and readonly fields appear as white cells.
@@ -44,7 +46,7 @@ These include:
 * **Ignore Billing** - (editable) a mark signifying that the billing of a specific activity should not be included in the project's billing (and therefore margin)
 * **Ignore Effort** - (editable) a mark signifying that the effort of a specific activity should not be included in the non-indirect effort of a project
 * **Ignore Risk** - (editable) a mark signifying that the activity should be left out of the project's risk metrics
-* **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `OR` then only one of the target resources is allocated the activity
+* **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `AND (Enabled)` then all target resources that are currently _enabled_ are allocated the activity (any disabled ones are skipped); when `OR` then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
 * **Completed** - the percentage that a given activity is marked as completed in the `Tracking` tab
 * **Notes** - (editable) the user-defined field for any additional information
@@ -98,7 +100,15 @@ For more details see:
 
 Each activity has a **Target Resources** field: this is displayed as a drop-down list where the user can specify that the corresponding activity can only be assigned to the subset of selected resources. This means that when an activity is due to start, even if the selected target resources are unavailable and another resource is available, projectplan.net will delay the start time for that activity until one (or more) of the target resources is available.
 
-Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list where the user can specify whether the activity must be allocated to all the selected target resources (`AND`), or allocated to only one of the selected target resources (`OR`). Many project planning tools will only offer the equivalent of the `AND` operator when handling allocation to resources; the `OR` operator allows projectplan.net greater degrees of freedom during compilation.
+Inline with the **Target Resources** field, each activity also has a **Resource Operator** field: this is displayed as a drop-down list with three choices for how the selected target resources are used:
+
+* **AND** - the activity must be allocated to _all_ of the selected target resources. If any one of them has been disabled (or is otherwise unavailable), the activity cannot proceed.
+* **AND (Enabled)** - the activity is allocated to all of the selected target resources that are currently _enabled_, quietly skipping any that have been disabled. This is the more forgiving version of `AND`: disabling one of the listed resources no longer blocks the activity, it simply goes ahead with whichever of them are still enabled. This makes it easy to disable a resource for a quick comparison without having to edit every activity that targets it (see [[Resources|Resources]] for disabling resources).
+* **OR** - the activity is allocated to only _one_ of the selected target resources.
+
+Many project planning tools will only offer the equivalent of the `AND` operator when handling allocation to resources; the `AND (Enabled)` and `OR` operators allow projectplan.net greater degrees of freedom during compilation.
+
+<!-- TODO: add screenshot of the Resource Operator drop-down showing AND, AND (Enabled) and OR, e.g. assets/sample_resource_operator.png -->
 
 For more details see:
 

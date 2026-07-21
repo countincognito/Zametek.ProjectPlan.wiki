@@ -40,6 +40,8 @@ The right-click menu also lets you take the graph out of projectplan.net:
 * **Copy Image** - copies the current graph to the clipboard, ready to paste straight into a document or email.
 * **Save As** - exports the graph to a file. The image can be saved as a `JPEG`, `PNG`, `PDF`, `SVG`, `GraphML`, or `GraphViz`. A graph exported as [GraphML](https://en.wikipedia.org/wiki/GraphML) can be rendered using tools such as [yEd](https://www.yworks.com/products/yed) for custom presentation of the activity network.
 
+<!-- TODO: add screenshot of the interactive arrow graph with its right-click menu open (showing Fit to View, Reset Layout, Show Names, Edge Routing), e.g. assets/sample_arrow_graph_interactive.png -->
+
 ## Graph Settings
 
 When rendering a graph, the different levels of slack associated with each activity are coloured according to the **Graph Settings**. Each activity is sorted into an **activity severity** band based on its total slack, and each band has a colour as well as weightings that are used when calculating the different risk factors for the project. These same colours and bands are used for both the arrow graph and the [[Vertex Graph|Vertex-graph]].

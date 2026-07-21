@@ -1,5 +1,7 @@
 projectplan.net is built from a set of dockable panels and tabs - the `Activities` grid, the charts, the `Scenarios` panel, the metrics, and so on. You are not stuck with the default arrangement: panels can be moved, docked to a different edge, stacked as tabs, resized, or floated into their own window, so you can set the application up the way that suits how you work.
 
+<!-- TODO: add screenshot of a customised panel layout (e.g. a chart docked alongside the Activities grid), e.g. assets/sample_layout.png -->
+
 ## Saving Your Layout
 
 Once you have arranged things the way you like, choose `Settings -> Save Layout` (or press `Ctrl+L`) to remember it. The saved layout is reused the next time you open the application, so your preferred working setup is always there waiting for you.

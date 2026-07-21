@@ -24,6 +24,8 @@ Just like costs, billing and margin are broken down into `Direct`, `Indirect` an
 
 This lets you see, for example, whether your directly-allocated work is profitable on its own, separately from the overheads.
 
+<!-- TODO: add screenshot of the metrics panel showing billing and margin alongside cost, e.g. assets/sample_billing_margin.png -->
+
 ## Excluding Activities from Billing
 
 Sometimes a particular activity should not contribute to the billed total - for instance internal work, rework, or a goodwill task you are not charging for. Each activity has an **Ignore Billing** option; switching it on leaves the activity in the plan and still counts its cost, but excludes it from the billing (and therefore lowers the margin accordingly). This is useful for seeing the true profitability of a plan when some of the work is non-billable.

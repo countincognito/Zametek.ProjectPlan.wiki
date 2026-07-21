@@ -27,6 +27,8 @@ A high efficiency means resources spend most of their committed time doing real 
 
 Comparing efficiency across different [[scenarios|Project-scenarios]] is a good way to judge whether a change to the plan makes better use of your people, not just whether it finishes sooner.
 
+<!-- TODO: add screenshot of the metrics panel showing the effort figures and efficiency, e.g. assets/sample_effort_efficiency.png -->
+
 A detailed breakdown of effort and efficiency is included in the exported Excel file for the project.
 
 For more details see:

@@ -15,6 +15,8 @@ These combine to give:
 * `Other Cost` - the total of everything grouped as other
 * `Total Cost` - the sum of all of the above
 
+<!-- TODO: add screenshot of the metrics panel showing the Direct/Indirect/Other/Total cost figures, e.g. assets/sample_cost_metrics.png -->
+
 A detailed breakdown of the costs can be seen in the exported Excel file for the project.
 
 Cost is one half of the financial picture. The amount you charge for a project is tracked separately as billing, and the difference between the two is the project's margin. For more on this see [[Billing and Margins|Billing-and-margins]].

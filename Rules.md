@@ -10,6 +10,7 @@ Projectplan.net follows strict rules whenever it compiles a project:
   * Sufficient resources are available at the necessary point in time
 * An activity _must_ be allocated to _one or more_ available resources (depending on the constraints) in order for it to be scheduled
   * It is possible to allocate an activity to multiple resources using **Target Resources** and the `AND` **Resource Operator**
+  * The `AND (Enabled)` **Resource Operator** works like `AND` but only requires the target resources that are currently enabled, skipping any that have been disabled
   * If an activity needs to be allocated to only a single resource (from a list of possible resources) then this can be specified using **Target Resources** and the `OR` **Resource Operator**
   * If _no_ **Target Resources** are specified, then the activity will be allocated to the first, single available resource by default
 * If _no_ resources are included as inputs to a project, then projectplan.net will do two things:
