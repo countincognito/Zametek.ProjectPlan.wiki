@@ -35,16 +35,16 @@ Each chart and graph can be written to a directory, in a format of your choosing
 zpp --input MyExample.zpp --gantt-directory ./out --gantt-size 1600:900
 ```
 
-| Output | Directory option | Format option | Size option |
-|---|---|---|---|
-| [[Gantt chart|Gantt-chart]] | `--gantt-directory` | `--gantt-format` | `--gantt-size` |
-| [[Arrow graph|Arrow-graph]] | `--arrow-directory` | `--arrow-format` | - |
-| [[Vertex graph|Vertex-graph]] | `--vertex-directory` | `--vertex-format` | - |
-| [[Resource chart|Resource-chart]] | `--resource-directory` | `--resource-format` | `--resource-size` |
-| [[Earned-value chart|Earned-value-analysis]] | `--ev-directory` | `--ev-format` | `--ev-size` |
-| [[Scenario chart|Scenario-chart]] | `--scenario-chart-directory` | `--scenario-chart-format` | `--scenario-chart-size` |
+Each output has its own set of options, named after it:
 
-The charts can be written as `Jpeg`, `Png`, `Bmp`, `Webp` or `Svg`. The two graphs offer `Jpeg`, `Png`, `Pdf`, `Svg`, `GraphML` or `Dot`. Every format option defaults to `Jpeg`.
+* [[Gantt chart|Gantt-chart]] - `--gantt-directory`, `--gantt-format`, `--gantt-size`
+* [[Arrow graph|Arrow-graph]] - `--arrow-directory`, `--arrow-format`
+* [[Vertex graph|Vertex-graph]] - `--vertex-directory`, `--vertex-format`
+* [[Resource chart|Resource-chart]] - `--resource-directory`, `--resource-format`, `--resource-size`
+* [[Earned-value chart|Earned-value-analysis]] - `--ev-directory`, `--ev-format`, `--ev-size`
+* [[Scenario chart|Scenario-chart]] - `--scenario-chart-directory`, `--scenario-chart-format`, `--scenario-chart-size`
+
+The two graphs take no size option. The charts can be written as `Jpeg`, `Png`, `Bmp`, `Webp` or `Svg`; the graphs offer `Jpeg`, `Png`, `Pdf`, `Svg`, `GraphML` or `Dot`. Every format option defaults to `Jpeg`.
 
 ## Other Options
 
