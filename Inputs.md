@@ -20,6 +20,10 @@ Projectplan.net uses simple JSON format files to store its data. These use the e
 
 You can open an existing project plan file via the menu bar (`File -> Open...`) or via the keyboard shortcut (`Ctrl+O`).
 
+Recently opened files are listed under `File -> Open Recent`, so you can pick up where you left off without browsing for the file again. `Clear Recently Opened...` at the bottom of that list empties it.
+
+`File -> Close` closes the current project and returns you to a clean slate, and `File -> Exit` closes the application. In both cases you will be warned first if the project has unsaved changes.
+
 An example file can be found [here](assets/sample.zpp).
 
 ## Microsoft Excel Files (XLSX)

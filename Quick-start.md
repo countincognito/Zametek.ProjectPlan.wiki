@@ -4,6 +4,8 @@ The tool can be used either as plain binaries or via an installer.
 
 The most recent version can be run as a stand-alone executable, but may require [dotnet 10.0](https://dotnet.microsoft.com/en-us/download/dotnet) (or above) in order to run.
 
+Two programs are provided: the desktop application, and a command-line tool called `zpp` for compiling projects and generating charts without opening a window (see [[Command line|Command-line]]).
+
 You can download the latest release from [www.getprojectplan.net](https://www.getprojectplan.net).
 
 ### Windows

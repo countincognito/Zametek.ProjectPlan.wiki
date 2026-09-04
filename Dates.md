@@ -4,7 +4,7 @@ Each project has a single start date, which appears in the `Project Start` date 
 
 ## Today's Date
 
-Each project also has a date to mark the current day, which appears in the `Today` date picker at the foot of the projectplan.net application. This value is used purely to illustrate the current date in the various charts, where it can be shown as a `Show Today` marker. The [[Tracking|Tracking]] tab also has a `Sync to current date` button (the `↺` symbol) that jumps straight to today.
+Each project also has a date to mark the current day, which appears in the `Today` date picker at the foot of the projectplan.net application. This value is used purely to illustrate the current date in the various charts, where it can be shown as a `Show Today` marker. Both [[tracking|Tracking]] tabs also have a `Sync to current date` button (the `↺` symbol) that jumps straight to today.
 
 ## Displaying Dates
 

@@ -2,10 +2,10 @@ When a project is successfully compiled, projectplan.net will display the calcul
 
 Earned-Value Analysis (or Earned-Value Management) is a project management technique for measuring project performance and progress. It combines measurements for scope, time, and costs in a single chart.
 
-The earned-value chart displays the `Plan` line according to the calculated resource schedules for a compiled project. The other two lines on the chart are the `Progress` and `Effort` lines. These are calculated from the values in the `Tracking` tab:
+The earned-value chart displays the `Plan` line according to the calculated resource schedules for a compiled project. The other two lines on the chart are the `Progress` and `Effort` lines. These are calculated from the values recorded in the [[tracking|Tracking]] tabs:
 
-* `Progress` is calculated from the percentage completion for each activity at a given time
-* `Effort` is calculated from the percentage of time spent working on specific activities by each resource at a given time
+* `Progress` is calculated from the percentage completion for each activity at a given time, as recorded in `Progress Tracking`
+* `Effort` is calculated from the percentage of time spent working on specific activities by each resource at a given time, as recorded in `Effort Tracking`
 
 ## Filtering by Resource
 

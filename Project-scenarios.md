@@ -41,6 +41,8 @@ The right-click menu on any scenario or folder provides the usual organisation t
 * **Delete** - remove a scenario or folder. Deleting a folder also removes everything inside it.
 * **Sort** - choose how the tree is ordered: by `Name`, `Created On`, or `Modified On`, in either ascending or descending order.
 
+`Cut`, `Copy`, `Paste` and `Delete` all work on **several selected items at once**, so you can reorganise or clear out a batch of scenarios in one go rather than one at a time.
+
 ## Tags
 
 Any scenario can be given one or more **tags** - short free-text labels that appear next to its name. Tags are a quick way to mark and group scenarios according to your own conventions, for example `Approved`, `Baseline`, `Q3`, or `For Review`.

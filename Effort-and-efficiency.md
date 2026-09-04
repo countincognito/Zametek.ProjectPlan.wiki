@@ -29,11 +29,12 @@ Comparing efficiency across different [[scenarios|Project-scenarios]] is a good 
 
 <!-- TODO: add screenshot of the metrics panel showing the effort figures and efficiency, e.g. assets/sample_effort_efficiency.png -->
 
-A detailed breakdown of effort and efficiency is included in the exported Excel file for the project.
+A detailed breakdown of effort and efficiency is included in the exported Excel file for the project. For a resource-by-resource view of the same figures - including each resource's own efficiency - see the [[Resource metrics|Resource-metrics]] tab.
 
 For more details see:
 
 * [[Duration|Duration]]
 * [[Costs|Costs]]
 * [[Resources|Resources]]
+* [[Resource metrics|Resource-metrics]]
 * [[Scenario chart|Scenario-chart]]

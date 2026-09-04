@@ -22,7 +22,7 @@ An example file can be found [here](assets/sample_export.xlsx).
 
 ## Gantt Chart
 
-When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars can be grouped by resource or work stream, annotated, and overlaid with extra context (slack, non-working days, today, milestones, the project finish, and recorded tracking) - all from the chart's right-click menu. The Gantt chart is also interactive: you can drag the end of an activity's bar to change its duration. See [[Gantt chart|Gantt-chart]] for the full set of options.
+When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars can be grouped by resource or work stream, annotated, and overlaid with extra context (slack, non-working days, today, milestones, the project finish, and recorded tracking) - all from the chart's right-click menu. The Gantt chart is also interactive: holding `Shift` and dragging the right-hand edge of an activity's bar changes its duration. See [[Gantt chart|Gantt-chart]] for the full set of options.
 
 A Gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
 

@@ -26,11 +26,19 @@ A **second vertical axis** is also available: the `Y2 Axis Metric` menu plots an
 
 To help reveal a relationship between your chosen measures, you can overlay a **trend line** through the points. Each vertical axis has its own menu - `Y1 Curve Fitting` and `Y2 Curve Fitting` - offering a range of shapes: a straight line, or various curves, and you can also turn either off entirely. When a trend line is shown, the formula that describes it is displayed beneath the chart, so you can read off the relationship as well as see it.
 
+`Y1 Absolute Curve Fitting` and `Y2 Absolute Curve Fitting` draw the fitted curve as absolute values, so it never dips below zero. This is useful when the measure itself only makes sense as a magnitude and you care how big the effect is rather than which side of zero it falls on.
+
+## Rates of Change
+
+Once a curve fitting is in place, `Show Y1 Derivative` and `Show Y2 Derivative` swap the fitted curve for its **first derivative** - in other words, its rate of change. Instead of "how much does cost rise as duration rises?", the derivative answers "how *quickly* is it rising at each point?", which is the natural way to spot where a trade-off starts to bite: the point where a little more duration begins buying you a lot more cost.
+
+The axis is relabelled to show what is being plotted, in the form `d(cost) / d(duration)`. Because the scenario points belong to the fitted curve rather than to its derivative, they are not drawn alongside it. These options only become available once the corresponding axis has a curve fitting selected, and if there are too few scenarios to fit a curve the chart falls back to the ordinary view.
+
 ## Labelling and Saving
 
 A few more options are available from the right-click menu:
 
-* **Show Names** labels each point with the name of the scenario it represents, so you can tell the plans apart without guessing.
+* **Show Y1 Names** and **Show Y2 Names** label each point on that axis with the name of the scenario it represents, so you can tell the plans apart without guessing.
 * **Copy Image** copies the chart to the clipboard, ready to paste straight into a document or email.
 * **Save As** saves the chart as an image file, ready to drop into a report or presentation.
 * **Reset** returns the chart to its default view.

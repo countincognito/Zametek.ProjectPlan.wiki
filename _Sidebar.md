@@ -24,6 +24,8 @@
 
 [[Outputs|Outputs]]
 
+[[Command line|Command-line]]
+
 [[Layout|Layout]]
 
 [[Dates|Dates]]
@@ -71,3 +73,5 @@
 [[Costs|Costs]]
 
 [[Billing and Margins|Billing-and-margins]]
+
+[[Resource metrics|Resource-metrics]]

@@ -37,7 +37,7 @@ Several overlays can be switched on to add context to the timeline:
 * **Show Today** - draws a line at today's date to show where the project stands right now.
 * **Show Milestones** - marks the project's milestones along the timeline (drawn as arrow heads).
 * **Show Project Finish** - adds the project's finish point to the top right of the chart, shown as a number or a date depending on the `Show Dates` setting.
-* **Show Tracking** - overlays any progress recorded in the [[Tracking|Tracking]] tab.
+* **Show Tracking** - overlays any progress recorded in the [[Progress Tracking|Tracking]] tab.
 
 ## Showing Connections
 

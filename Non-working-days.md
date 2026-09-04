@@ -29,6 +29,7 @@ Right-click anywhere in the panel to manage the list:
 * **Duplicate** - make a copy of the selected holiday, handy when two holidays share a similar pattern.
 * **Edit** - open the holiday in the calendar editor (see below).
 * **Delete** - remove the selected holidays.
+* **Copy Table** - copy the whole list to the clipboard, ready to paste into a spreadsheet or report.
 
 ## The Calendar Editor
 

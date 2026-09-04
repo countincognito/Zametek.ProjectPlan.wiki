@@ -17,7 +17,7 @@ These combine to give:
 
 <!-- TODO: add screenshot of the metrics panel showing the Direct/Indirect/Other/Total cost figures, e.g. assets/sample_cost_metrics.png -->
 
-A detailed breakdown of the costs can be seen in the exported Excel file for the project.
+A detailed breakdown of the costs can be seen in the exported Excel file for the project, and the [[Resource metrics|Resource-metrics]] tab shows the same figures broken down resource by resource.
 
 Cost is one half of the financial picture. The amount you charge for a project is tracked separately as billing, and the difference between the two is the project's margin. For more on this see [[Billing and Margins|Billing-and-margins]].
 
@@ -27,3 +27,4 @@ For more details see:
 * [[Resources|Resources]]
 * [[Work Streams|Work-streams]]
 * [[Billing and Margins|Billing-and-margins]]
+* [[Resource metrics|Resource-metrics]]

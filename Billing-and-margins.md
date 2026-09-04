@@ -34,7 +34,7 @@ Sometimes a particular activity should not contribute to the billed total - for 
 
 If you are using projectplan.net purely for scheduling and do not want to see billing or margin at all, `Settings -> Hide Billing` removes them from view, leaving just the cost side of things. This keeps the interface uncluttered when the financial side is not relevant.
 
-A full breakdown of billing and margin, alongside the costs, is available in the exported Excel file for the project.
+A full breakdown of billing and margin, alongside the costs, is available in the exported Excel file for the project. The [[Resource metrics|Resource-metrics]] tab shows the billing figures broken down resource by resource.
 
 For more details see:
 

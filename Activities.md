@@ -12,6 +12,8 @@ You can manage activities from the `Activities` tab. Right-click the list to bri
 
 You can also **drag and drop** activities to change the order in which they are displayed, letting you arrange the list to match the way you think about the project. This display order is independent of the activities' IDs and dependencies; it only affects how the list is presented.
 
+The right-click menu also offers **Copy Table**, which copies the whole grid to the clipboard ready to paste into a spreadsheet or report.
+
 <!-- TODO: add screenshot of the Activities grid with the right-click menu open, e.g. assets/sample_activities.png -->
 
 ## Fields
@@ -50,7 +52,7 @@ These include:
 * **Color** - (editable) the custom colour used for the activity when **Override Color** is switched on
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `AND (Enabled)` then all target resources that are currently _enabled_ are allocated the activity (any disabled ones are skipped); when `OR` then only one of the target resources is allocated the activity
 * **Allocated to Resources** - displays resources to which the activity was allocated after project compilation
-* **Completed** - the percentage that a given activity is marked as completed in the `Tracking` tab
+* **Completed** - the most recent percentage that a given activity is marked as completed in the [[Progress Tracking|Tracking]] tab, shown as a boxed figure coloured amber while the activity is incomplete and green once it reaches 100%
 * **Notes** - (editable) the user-defined field for any additional information
 
 ## Dependencies and Planning Dependencies

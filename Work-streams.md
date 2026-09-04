@@ -8,7 +8,7 @@ You can manage work streams from the `Work Stream Settings` tab by right-clickin
 * **Renumber** - tidy up the work stream IDs so they run in a clean sequence.
 * **Delete** - remove the selected work streams (highlight them first).
 
-You can also **drag and drop** work streams to change their display order.
+You can also **drag and drop** work streams to change their display order, and **Copy Table** copies the whole grid to the clipboard ready to paste into a spreadsheet or report.
 
 ## Fields
 

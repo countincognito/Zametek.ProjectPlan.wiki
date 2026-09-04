@@ -74,7 +74,7 @@ There are four activity severities by default:
   * Default **Criticality Weight** $=1.00$
   * Default **Fibonacci Weight** $=1.00$
 
-Graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Graph Settings` tab. Each activity severity has a `Slack Limit` (the most slack an activity can have and still fall into that band), a `Criticality Weight`, a `Fibonacci Weight`, and a colour. You can add, duplicate and remove severities as desired by right-clicking the list. However, the default values should be sufficient for most analyses.
+Graph settings are project specific (i.e. saved as part of a project configuration) and can be edited via the `Graph Settings` tab. Each activity severity has a `Slack Limit` (the most slack an activity can have and still fall into that band), a `Criticality Weight`, a `Fibonacci Weight`, and a colour. You can add, duplicate and remove severities as desired by right-clicking the list, and `Copy Table` copies the settings to the clipboard. However, the default values should be sufficient for most analyses.
 
 For more details see:
 
