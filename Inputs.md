@@ -24,7 +24,11 @@ Recently opened files are listed under `File -> Open Recent`, so you can pick up
 
 `File -> Close` closes the current project and returns you to a clean slate, and `File -> Exit` closes the application. In both cases you will be warned first if the project has unsaved changes.
 
-An example file can be found [here](assets/sample.zpp).
+An example file can be found here:
+
+* [sample.zpp](assets/sample.zpp)
+* [tracker_sample.zpp](assets/tracker_sample.zpp)
+* [multi_scenario_sample.zpp](assets/multi_scenario_sample.zpp)
 
 ## Microsoft Excel Files (XLSX)
 
