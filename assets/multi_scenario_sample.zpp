@@ -11,7 +11,7 @@
       "Name": "00-Normal Sln",
       "CreatedOn": "2026-01-16T16:00:47.9551913+00:00",
       "IsTracked": false,
-      "ModifiedOn": "2026-09-10T21:19:44.6053387+01:00"
+      "ModifiedOn": "2026-09-13T19:16:19.7757+01:00"
     },
     {
       "Id": "45c0d264-6718-45de-9b5a-0cc87521d6b4",
@@ -29,7 +29,7 @@
       "Name": "Iteration 01",
       "CreatedOn": "2026-08-16T17:38:09.3777124+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:11:49.8095691+01:00"
+      "ModifiedOn": "2026-09-13T18:32:30.0830715+01:00"
     },
     {
       "Id": "7ee3b582-e18d-4cd2-b33d-88e7c30a1c5a",
@@ -38,7 +38,7 @@
       "Name": "Iteration 01",
       "CreatedOn": "2026-08-16T17:38:09.3777124+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:15:33.598111+01:00"
+      "ModifiedOn": "2026-09-13T18:32:56.5174304+01:00"
     },
     {
       "Id": "f77b3174-4d90-44f8-932d-ae6126c719c5",
@@ -47,7 +47,7 @@
       "Name": "Iteration 01",
       "CreatedOn": "2026-08-16T17:38:09.3777124+01:00",
       "IsTracked": false,
-      "ModifiedOn": "2026-09-10T21:18:30.2642993+01:00"
+      "ModifiedOn": "2026-09-13T18:33:43.6137416+01:00"
     },
     {
       "Id": "730daafd-e7e4-4e3a-bae8-93c9a5e7cf13",
@@ -65,7 +65,7 @@
       "Name": "Iteration 04",
       "CreatedOn": "2026-08-16T17:38:32.628973+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:07:11.246251+01:00"
+      "ModifiedOn": "2026-09-13T18:32:01.8264361+01:00"
     },
     {
       "Id": "19422435-cf60-4724-b88f-782bde81195c",
@@ -74,7 +74,7 @@
       "Name": "Iteration 02",
       "CreatedOn": "2026-08-16T17:38:32.628973+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:06:34.4913456+01:00"
+      "ModifiedOn": "2026-09-13T19:16:02.4947646+01:00"
     },
     {
       "Id": "2dedba5c-5bca-453c-9cb9-9d8d53eec97b",
@@ -83,7 +83,7 @@
       "Name": "Iteration 03",
       "CreatedOn": "2026-08-16T17:38:32.628973+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:06:35.6990055+01:00"
+      "ModifiedOn": "2026-09-13T18:31:56.5143266+01:00"
     },
     {
       "Id": "ce5c2a08-0460-4070-b9b9-8dad0ec0ca24",
@@ -92,7 +92,7 @@
       "Name": "Iteration 06",
       "CreatedOn": "2026-08-16T17:38:32.628973+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:10:34.4273919+01:00"
+      "ModifiedOn": "2026-09-13T18:32:19.462012+01:00"
     },
     {
       "Id": "61b098fc-fc54-400d-9b1e-97966f9a326e",
@@ -101,7 +101,7 @@
       "Name": "Iteration 01",
       "CreatedOn": "2026-08-17T18:08:27.216905+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:06:33.4674028+01:00"
+      "ModifiedOn": "2026-09-13T19:16:15.8610653+01:00"
     },
     {
       "Id": "7fd904fe-15b1-44f5-8d78-08c2b22b2364",
@@ -128,7 +128,7 @@
       "Name": "Iteration 02",
       "CreatedOn": "2026-08-17T18:12:01.3142206+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:12:23.5993887+01:00"
+      "ModifiedOn": "2026-09-13T18:32:35.2246051+01:00"
     },
     {
       "Id": "bad762ef-b0a7-47fa-bddb-48e619b4c210",
@@ -137,7 +137,7 @@
       "Name": "Iteration 03",
       "CreatedOn": "2026-08-18T11:00:31.0899548+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:12:31.7786277+01:00"
+      "ModifiedOn": "2026-09-13T18:32:40.3587978+01:00"
     },
     {
       "Id": "94da8e2f-704e-4319-84b6-c54d2ece62ef",
@@ -146,7 +146,7 @@
       "Name": "Iteration 02",
       "CreatedOn": "2026-08-18T11:00:50.4604608+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:17:23.4232316+01:00"
+      "ModifiedOn": "2026-09-13T18:33:04.0297932+01:00"
     },
     {
       "Id": "d088f15e-2e5c-4b96-96fa-dd4beccdb783",
@@ -155,7 +155,7 @@
       "Name": "Iteration 03",
       "CreatedOn": "2026-08-18T11:01:08.0543086+01:00",
       "IsTracked": false,
-      "ModifiedOn": "2026-09-10T21:17:21.0897994+01:00"
+      "ModifiedOn": "2026-09-13T18:33:20.0876038+01:00"
     },
     {
       "Id": "76542fa5-45e4-43a0-bbc1-ac241b988353",
@@ -164,7 +164,7 @@
       "Name": "Iteration 05",
       "CreatedOn": "2026-08-18T11:01:49.7512997+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:14:58.5034574+01:00"
+      "ModifiedOn": "2026-09-13T18:32:51.2498566+01:00"
     },
     {
       "Id": "796913ea-91c9-4e81-8b84-d538a6ec321b",
@@ -173,7 +173,7 @@
       "Name": "Iteration 05",
       "CreatedOn": "2026-08-18T11:01:59.7322222+01:00",
       "IsTracked": false,
-      "ModifiedOn": "2026-09-10T21:17:57.4801952+01:00"
+      "ModifiedOn": "2026-09-13T18:33:37.5448876+01:00"
     },
     {
       "Id": "f4c8e736-0585-4b78-bc69-146994938a69",
@@ -182,7 +182,7 @@
       "Name": "Iteration 05",
       "CreatedOn": "2026-08-18T11:03:16.5978647+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:07:17.3773518+01:00"
+      "ModifiedOn": "2026-09-13T18:32:10.0433372+01:00"
     },
     {
       "Id": "4798ae13-e2f4-4d02-b715-413a8207af07",
@@ -191,7 +191,7 @@
       "Name": "Iteration 04",
       "CreatedOn": "2026-08-18T11:04:47.2372291+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-10T21:14:06.6509739+01:00"
+      "ModifiedOn": "2026-09-13T18:32:45.631609+01:00"
     },
     {
       "Id": "f86168cd-2234-4d61-ba01-81c5d64b9a23",
@@ -200,7 +200,7 @@
       "Name": "Iteration 04",
       "CreatedOn": "2026-08-18T11:05:00.3181885+01:00",
       "IsTracked": false,
-      "ModifiedOn": "2026-09-10T21:17:54.115588+01:00"
+      "ModifiedOn": "2026-09-13T18:33:30.8423482+01:00"
     }
   ],
   "Files": [
@@ -2684,7 +2684,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -2707,7 +2709,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -3017,33 +3021,33 @@
           },
           "Costs": {
             "Direct": 353500.0,
-            "Indirect": 1105000.0,
+            "Indirect": 1024000.0,
             "Other": 0.0,
-            "Total": 1458500.0
+            "Total": 1377500.0
           },
           "Billings": {
             "Direct": 404000.0,
-            "Indirect": 1313000.0,
+            "Indirect": 1219000.0,
             "Other": 0.0,
-            "Total": 1717000.0
+            "Total": 1623000.0
           },
           "Margins": {
             "Direct": 0.125,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15996718621821165,
             "Other": 0.0,
-            "Total": 0.15055329062317996,
+            "Total": 0.15126309303758473,
             "DirectAbsolute": 50500.0,
-            "IndirectAbsolute": 208000.0,
+            "IndirectAbsolute": 195000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 258500.0
+            "TotalAbsolute": 245500.0
           },
           "Efforts": {
             "Direct": 505.0,
-            "Indirect": 1300.0,
+            "Indirect": 1170.0,
             "Other": 0.0,
-            "Total": 1805.0,
+            "Total": 1675.0,
             "Activity": 720.0,
-            "Efficiency": 0.3988919667590028
+            "Efficiency": 0.4298507462686567
           },
           "Network": {
             "CyclomaticComplexity": 18,
@@ -3227,15 +3231,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 156000.0,
+              "Indirect": 114000.0,
               "Other": 0.0,
-              "Total": 156000.0
+              "Total": 114000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 182000.0,
+              "Indirect": 133000.0,
               "Other": 0.0,
-              "Total": 182000.0
+              "Total": 133000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -3243,17 +3247,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 26000.0,
+              "IndirectAbsolute": 19000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 26000.0
+              "TotalAbsolute": 19000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 260.0,
+              "Indirect": 190.0,
               "Other": 0.0,
-              "Total": 260.0,
+              "Total": 190.0,
               "Activity": 10.0,
-              "Efficiency": 0.038461538461538464
+              "Efficiency": 0.05263157894736842
             }
           },
           {
@@ -3261,15 +3265,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 169000.0,
+              "Indirect": 130000.0,
               "Other": 0.0,
-              "Total": 169000.0
+              "Total": 130000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 195000.0,
+              "Indirect": 150000.0,
               "Other": 0.0,
-              "Total": 195000.0
+              "Total": 150000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -3277,17 +3281,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 26000.0,
+              "IndirectAbsolute": 20000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 26000.0
+              "TotalAbsolute": 20000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 260.0,
+              "Indirect": 200.0,
               "Other": 0.0,
-              "Total": 260.0,
+              "Total": 200.0,
               "Activity": 20.0,
-              "Efficiency": 0.07692307692307693
+              "Efficiency": 0.1
             }
           },
           {
@@ -6342,7 +6346,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -6365,7 +6371,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -6675,33 +6683,33 @@
           },
           "Costs": {
             "Direct": 386000.0,
-            "Indirect": 956250.0,
+            "Indirect": 887750.0,
             "Other": 0.0,
-            "Total": 1342250.0
+            "Total": 1273750.0
           },
           "Billings": {
             "Direct": 443000.0,
-            "Indirect": 1136250.0,
+            "Indirect": 1056750.0,
             "Other": 0.0,
-            "Total": 1579250.0
+            "Total": 1499750.0
           },
           "Margins": {
             "Direct": 0.12866817155756208,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15992429619115212,
             "Other": 0.0,
-            "Total": 0.15007123634636696,
+            "Total": 0.15069178196366062,
             "DirectAbsolute": 57000.0,
-            "IndirectAbsolute": 180000.0,
+            "IndirectAbsolute": 169000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 237000.0
+            "TotalAbsolute": 226000.0
           },
           "Efforts": {
             "Direct": 570.0,
-            "Indirect": 1125.0,
+            "Indirect": 1015.0,
             "Other": 0.0,
-            "Total": 1695.0,
+            "Total": 1585.0,
             "Activity": 720.0,
-            "Efficiency": 0.4247787610619469
+            "Efficiency": 0.45425867507886436
           },
           "Network": {
             "CyclomaticComplexity": 23,
@@ -6919,15 +6927,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 135000.0,
+              "Indirect": 99000.0,
               "Other": 0.0,
-              "Total": 135000.0
+              "Total": 99000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 157500.0,
+              "Indirect": 115500.0,
               "Other": 0.0,
-              "Total": 157500.0
+              "Total": 115500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -6935,17 +6943,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22500.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22500.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 225.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 225.0,
+              "Total": 165.0,
               "Activity": 10.0,
-              "Efficiency": 0.044444444444444446
+              "Efficiency": 0.06060606060606061
             }
           },
           {
@@ -6953,15 +6961,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 146250.0,
+              "Indirect": 113750.0,
               "Other": 0.0,
-              "Total": 146250.0
+              "Total": 113750.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 168750.0,
+              "Indirect": 131250.0,
               "Other": 0.0,
-              "Total": 168750.0
+              "Total": 131250.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -6969,17 +6977,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22500.0,
+              "IndirectAbsolute": 17500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22500.0
+              "TotalAbsolute": 17500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 225.0,
+              "Indirect": 175.0,
               "Other": 0.0,
-              "Total": 225.0,
+              "Total": 175.0,
               "Activity": 20.0,
-              "Efficiency": 0.08888888888888889
+              "Efficiency": 0.11428571428571428
             }
           },
           {
@@ -10035,7 +10043,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -10058,7 +10068,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -10368,33 +10380,33 @@
           },
           "Costs": {
             "Direct": 386000.0,
-            "Indirect": 1020000.0,
+            "Indirect": 932750.0,
             "Other": 0.0,
-            "Total": 1406000.0
+            "Total": 1318750.0
           },
           "Billings": {
             "Direct": 443000.0,
-            "Indirect": 1212000.0,
+            "Indirect": 1110750.0,
             "Other": 0.0,
-            "Total": 1655000.0
+            "Total": 1553750.0
           },
           "Margins": {
             "Direct": 0.12866817155756208,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16025208192662616,
             "Other": 0.0,
-            "Total": 0.15045317220543808,
+            "Total": 0.1512469831053902,
             "DirectAbsolute": 57000.0,
-            "IndirectAbsolute": 192000.0,
+            "IndirectAbsolute": 178000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 249000.0
+            "TotalAbsolute": 235000.0
           },
           "Efforts": {
             "Direct": 570.0,
-            "Indirect": 1200.0,
+            "Indirect": 1060.0,
             "Other": 0.0,
-            "Total": 1770.0,
+            "Total": 1630.0,
             "Activity": 720.0,
-            "Efficiency": 0.4067796610169492
+            "Efficiency": 0.44171779141104295
           },
           "Network": {
             "CyclomaticComplexity": 23,
@@ -10612,15 +10624,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 144000.0,
+              "Indirect": 99000.0,
               "Other": 0.0,
-              "Total": 144000.0
+              "Total": 99000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 168000.0,
+              "Indirect": 115500.0,
               "Other": 0.0,
-              "Total": 168000.0
+              "Total": 115500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -10628,17 +10640,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 24000.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 24000.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 240.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 240.0,
+              "Total": 165.0,
               "Activity": 10.0,
-              "Efficiency": 0.041666666666666664
+              "Efficiency": 0.06060606060606061
             }
           },
           {
@@ -10646,15 +10658,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 156000.0,
+              "Indirect": 113750.0,
               "Other": 0.0,
-              "Total": 156000.0
+              "Total": 113750.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 180000.0,
+              "Indirect": 131250.0,
               "Other": 0.0,
-              "Total": 180000.0
+              "Total": 131250.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -10662,17 +10674,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 24000.0,
+              "IndirectAbsolute": 17500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 24000.0
+              "TotalAbsolute": 17500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 240.0,
+              "Indirect": 175.0,
               "Other": 0.0,
-              "Total": 240.0,
+              "Total": 175.0,
               "Activity": 20.0,
-              "Efficiency": 0.08333333333333333
+              "Efficiency": 0.11428571428571428
             }
           },
           {
@@ -13726,7 +13738,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -13749,7 +13763,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -14059,33 +14075,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 977500.0,
+            "Indirect": 890250.0,
             "Other": 0.0,
-            "Total": 1355000.0
+            "Total": 1267750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1161500.0,
+            "Indirect": 1060250.0,
             "Other": 0.0,
-            "Total": 1595000.0
+            "Total": 1493750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.1603395425607168,
             "Other": 0.0,
-            "Total": 0.15047021943573669,
+            "Total": 0.1512970711297071,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 184000.0,
+            "IndirectAbsolute": 170000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 240000.0
+            "TotalAbsolute": 226000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1150.0,
+            "Indirect": 1010.0,
             "Other": 0.0,
-            "Total": 1710.0,
+            "Total": 1570.0,
             "Activity": 720.0,
-            "Efficiency": 0.42105263157894735
+            "Efficiency": 0.4585987261146497
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -14337,15 +14353,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 138000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 138000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 161000.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 161000.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -14353,17 +14369,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23000.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23000.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 230.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 230.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.043478260869565216
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -14371,15 +14387,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 149500.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 149500.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 172500.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 172500.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -14387,17 +14403,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23000.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23000.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 230.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 230.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.08695652173913043
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -17455,7 +17471,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -17478,7 +17496,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -17788,33 +17808,33 @@
           },
           "Costs": {
             "Direct": 353500.0,
-            "Indirect": 1083750.0,
+            "Indirect": 1009000.0,
             "Other": 0.0,
-            "Total": 1437250.0
+            "Total": 1362500.0
           },
           "Billings": {
             "Direct": 404000.0,
-            "Indirect": 1287750.0,
+            "Indirect": 1201000.0,
             "Other": 0.0,
-            "Total": 1691750.0
+            "Total": 1605000.0
           },
           "Margins": {
             "Direct": 0.125,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15986677768526228,
             "Other": 0.0,
-            "Total": 0.15043593911629968,
+            "Total": 0.15109034267912771,
             "DirectAbsolute": 50500.0,
-            "IndirectAbsolute": 204000.0,
+            "IndirectAbsolute": 192000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 254500.0
+            "TotalAbsolute": 242500.0
           },
           "Efforts": {
             "Direct": 505.0,
-            "Indirect": 1275.0,
+            "Indirect": 1155.0,
             "Other": 0.0,
-            "Total": 1780.0,
+            "Total": 1660.0,
             "Activity": 720.0,
-            "Efficiency": 0.4044943820224719
+            "Efficiency": 0.43373493975903615
           },
           "Network": {
             "CyclomaticComplexity": 18,
@@ -17998,15 +18018,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 153000.0,
+              "Indirect": 114000.0,
               "Other": 0.0,
-              "Total": 153000.0
+              "Total": 114000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 178500.0,
+              "Indirect": 133000.0,
               "Other": 0.0,
-              "Total": 178500.0
+              "Total": 133000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -18014,17 +18034,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25500.0,
+              "IndirectAbsolute": 19000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25500.0
+              "TotalAbsolute": 19000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 255.0,
+              "Indirect": 190.0,
               "Other": 0.0,
-              "Total": 255.0,
+              "Total": 190.0,
               "Activity": 10.0,
-              "Efficiency": 0.0392156862745098
+              "Efficiency": 0.05263157894736842
             }
           },
           {
@@ -18032,15 +18052,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 165750.0,
+              "Indirect": 130000.0,
               "Other": 0.0,
-              "Total": 165750.0
+              "Total": 130000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 191250.0,
+              "Indirect": 150000.0,
               "Other": 0.0,
-              "Total": 191250.0
+              "Total": 150000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -18048,17 +18068,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25500.0,
+              "IndirectAbsolute": 20000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25500.0
+              "TotalAbsolute": 20000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 255.0,
+              "Indirect": 200.0,
               "Other": 0.0,
-              "Total": 255.0,
+              "Total": 200.0,
               "Activity": 20.0,
-              "Efficiency": 0.0784313725490196
+              "Efficiency": 0.1
             }
           },
           {
@@ -21114,7 +21134,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -21137,7 +21159,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -21447,33 +21471,33 @@
           },
           "Costs": {
             "Direct": 386000.0,
-            "Indirect": 998750.0,
+            "Indirect": 917750.0,
             "Other": 0.0,
-            "Total": 1384750.0
+            "Total": 1303750.0
           },
           "Billings": {
             "Direct": 443000.0,
-            "Indirect": 1186750.0,
+            "Indirect": 1092750.0,
             "Other": 0.0,
-            "Total": 1629750.0
+            "Total": 1535750.0
           },
           "Margins": {
             "Direct": 0.12866817155756208,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.1601464195836193,
             "Other": 0.0,
-            "Total": 0.1503298051848443,
+            "Total": 0.15106625427315643,
             "DirectAbsolute": 57000.0,
-            "IndirectAbsolute": 188000.0,
+            "IndirectAbsolute": 175000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 245000.0
+            "TotalAbsolute": 232000.0
           },
           "Efforts": {
             "Direct": 570.0,
-            "Indirect": 1175.0,
+            "Indirect": 1045.0,
             "Other": 0.0,
-            "Total": 1745.0,
+            "Total": 1615.0,
             "Activity": 720.0,
-            "Efficiency": 0.41260744985673353
+            "Efficiency": 0.4458204334365325
           },
           "Network": {
             "CyclomaticComplexity": 23,
@@ -21691,15 +21715,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 141000.0,
+              "Indirect": 99000.0,
               "Other": 0.0,
-              "Total": 141000.0
+              "Total": 99000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 164500.0,
+              "Indirect": 115500.0,
               "Other": 0.0,
-              "Total": 164500.0
+              "Total": 115500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -21707,17 +21731,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23500.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23500.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 235.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 235.0,
+              "Total": 165.0,
               "Activity": 10.0,
-              "Efficiency": 0.0425531914893617
+              "Efficiency": 0.06060606060606061
             }
           },
           {
@@ -21725,15 +21749,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 152750.0,
+              "Indirect": 113750.0,
               "Other": 0.0,
-              "Total": 152750.0
+              "Total": 113750.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 176250.0,
+              "Indirect": 131250.0,
               "Other": 0.0,
-              "Total": 176250.0
+              "Total": 131250.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -21741,17 +21765,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23500.0,
+              "IndirectAbsolute": 17500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23500.0
+              "TotalAbsolute": 17500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 235.0,
+              "Indirect": 175.0,
               "Other": 0.0,
-              "Total": 235.0,
+              "Total": 175.0,
               "Activity": 20.0,
-              "Efficiency": 0.0851063829787234
+              "Efficiency": 0.11428571428571428
             }
           },
           {
@@ -24808,7 +24832,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -24831,7 +24857,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -25141,33 +25169,33 @@
           },
           "Costs": {
             "Direct": 353500.0,
-            "Indirect": 1062500.0,
+            "Indirect": 994000.0,
             "Other": 0.0,
-            "Total": 1416000.0
+            "Total": 1347500.0
           },
           "Billings": {
             "Direct": 404000.0,
-            "Indirect": 1262500.0,
+            "Indirect": 1183000.0,
             "Other": 0.0,
-            "Total": 1666500.0
+            "Total": 1587000.0
           },
           "Margins": {
             "Direct": 0.125,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15976331360946747,
             "Other": 0.0,
-            "Total": 0.15031503150315031,
+            "Total": 0.1509136735979836,
             "DirectAbsolute": 50500.0,
-            "IndirectAbsolute": 200000.0,
+            "IndirectAbsolute": 189000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 250500.0
+            "TotalAbsolute": 239500.0
           },
           "Efforts": {
             "Direct": 505.0,
-            "Indirect": 1250.0,
+            "Indirect": 1140.0,
             "Other": 0.0,
-            "Total": 1755.0,
+            "Total": 1645.0,
             "Activity": 720.0,
-            "Efficiency": 0.41025641025641024
+            "Efficiency": 0.4376899696048632
           },
           "Network": {
             "CyclomaticComplexity": 18,
@@ -25351,15 +25379,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 150000.0,
+              "Indirect": 114000.0,
               "Other": 0.0,
-              "Total": 150000.0
+              "Total": 114000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 175000.0,
+              "Indirect": 133000.0,
               "Other": 0.0,
-              "Total": 175000.0
+              "Total": 133000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -25367,17 +25395,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25000.0,
+              "IndirectAbsolute": 19000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25000.0
+              "TotalAbsolute": 19000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 250.0,
+              "Indirect": 190.0,
               "Other": 0.0,
-              "Total": 250.0,
+              "Total": 190.0,
               "Activity": 10.0,
-              "Efficiency": 0.04
+              "Efficiency": 0.05263157894736842
             }
           },
           {
@@ -25385,15 +25413,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 162500.0,
+              "Indirect": 130000.0,
               "Other": 0.0,
-              "Total": 162500.0
+              "Total": 130000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 187500.0,
+              "Indirect": 150000.0,
               "Other": 0.0,
-              "Total": 187500.0
+              "Total": 150000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -25401,17 +25429,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25000.0,
+              "IndirectAbsolute": 20000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25000.0
+              "TotalAbsolute": 20000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 250.0,
+              "Indirect": 200.0,
               "Other": 0.0,
-              "Total": 250.0,
+              "Total": 200.0,
               "Activity": 20.0,
-              "Efficiency": 0.08
+              "Efficiency": 0.1
             }
           },
           {
@@ -28465,7 +28493,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -28488,7 +28518,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -28798,33 +28830,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 956250.0,
+            "Indirect": 875250.0,
             "Other": 0.0,
-            "Total": 1333750.0
+            "Total": 1252750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1136250.0,
+            "Indirect": 1042250.0,
             "Other": 0.0,
-            "Total": 1569750.0
+            "Total": 1475750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.160230271048213,
             "Other": 0.0,
-            "Total": 0.15034241121197642,
+            "Total": 0.1511096052854481,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 180000.0,
+            "IndirectAbsolute": 167000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 236000.0
+            "TotalAbsolute": 223000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1125.0,
+            "Indirect": 995.0,
             "Other": 0.0,
-            "Total": 1685.0,
+            "Total": 1555.0,
             "Activity": 720.0,
-            "Efficiency": 0.42729970326409494
+            "Efficiency": 0.4630225080385852
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -29076,15 +29108,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 135000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 135000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 157500.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 157500.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -29092,17 +29124,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22500.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22500.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 225.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 225.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.044444444444444446
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -29110,15 +29142,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 146250.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 146250.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 168750.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 168750.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -29126,17 +29158,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22500.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22500.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 225.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 225.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.08888888888888889
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -32194,7 +32226,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -32217,7 +32251,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -32527,33 +32563,33 @@
           },
           "Costs": {
             "Direct": 353500.0,
-            "Indirect": 1126250.0,
+            "Indirect": 1039000.0,
             "Other": 0.0,
-            "Total": 1479750.0
+            "Total": 1392500.0
           },
           "Billings": {
             "Direct": 404000.0,
-            "Indirect": 1338250.0,
+            "Indirect": 1237000.0,
             "Other": 0.0,
-            "Total": 1742250.0
+            "Total": 1641000.0
           },
           "Margins": {
             "Direct": 0.125,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16006467259498788,
             "Other": 0.0,
-            "Total": 0.15066724063710718,
+            "Total": 0.1514320536258379,
             "DirectAbsolute": 50500.0,
-            "IndirectAbsolute": 212000.0,
+            "IndirectAbsolute": 198000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 262500.0
+            "TotalAbsolute": 248500.0
           },
           "Efforts": {
             "Direct": 505.0,
-            "Indirect": 1325.0,
+            "Indirect": 1185.0,
             "Other": 0.0,
-            "Total": 1830.0,
+            "Total": 1690.0,
             "Activity": 720.0,
-            "Efficiency": 0.39344262295081966
+            "Efficiency": 0.4260355029585799
           },
           "Network": {
             "CyclomaticComplexity": 18,
@@ -32737,15 +32773,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 159000.0,
+              "Indirect": 114000.0,
               "Other": 0.0,
-              "Total": 159000.0
+              "Total": 114000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 185500.0,
+              "Indirect": 133000.0,
               "Other": 0.0,
-              "Total": 185500.0
+              "Total": 133000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -32753,17 +32789,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 26500.0,
+              "IndirectAbsolute": 19000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 26500.0
+              "TotalAbsolute": 19000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 265.0,
+              "Indirect": 190.0,
               "Other": 0.0,
-              "Total": 265.0,
+              "Total": 190.0,
               "Activity": 10.0,
-              "Efficiency": 0.03773584905660377
+              "Efficiency": 0.05263157894736842
             }
           },
           {
@@ -32771,15 +32807,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 172250.0,
+              "Indirect": 130000.0,
               "Other": 0.0,
-              "Total": 172250.0
+              "Total": 130000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 198750.0,
+              "Indirect": 150000.0,
               "Other": 0.0,
-              "Total": 198750.0
+              "Total": 150000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -32787,17 +32823,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 26500.0,
+              "IndirectAbsolute": 20000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 26500.0
+              "TotalAbsolute": 20000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 265.0,
+              "Indirect": 200.0,
               "Other": 0.0,
-              "Total": 265.0,
+              "Total": 200.0,
               "Activity": 20.0,
-              "Efficiency": 0.07547169811320754
+              "Efficiency": 0.1
             }
           },
           {
@@ -35855,7 +35891,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -35878,7 +35916,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -36188,33 +36228,33 @@
           },
           "Costs": {
             "Direct": 353500.0,
-            "Indirect": 1071000.0,
+            "Indirect": 1000000.0,
             "Other": 0.0,
-            "Total": 1424500.0
+            "Total": 1353500.0
           },
           "Billings": {
             "Direct": 404000.0,
-            "Indirect": 1272600.0,
+            "Indirect": 1190200.0,
             "Other": 0.0,
-            "Total": 1676600.0
+            "Total": 1594200.0
           },
           "Margins": {
             "Direct": 0.125,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15980507477734834,
             "Other": 0.0,
-            "Total": 0.15036383156387928,
+            "Total": 0.15098481997239996,
             "DirectAbsolute": 50500.0,
-            "IndirectAbsolute": 201600.0,
+            "IndirectAbsolute": 190200.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 252100.0
+            "TotalAbsolute": 240700.0
           },
           "Efforts": {
             "Direct": 505.0,
-            "Indirect": 1260.0,
+            "Indirect": 1146.0,
             "Other": 0.0,
-            "Total": 1765.0,
+            "Total": 1651.0,
             "Activity": 720.0,
-            "Efficiency": 0.40793201133144474
+            "Efficiency": 0.436099333737129
           },
           "Network": {
             "CyclomaticComplexity": 18,
@@ -36398,15 +36438,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 151200.0,
+              "Indirect": 114000.0,
               "Other": 0.0,
-              "Total": 151200.0
+              "Total": 114000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 176400.0,
+              "Indirect": 133000.0,
               "Other": 0.0,
-              "Total": 176400.0
+              "Total": 133000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -36414,17 +36454,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25200.0,
+              "IndirectAbsolute": 19000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25200.0
+              "TotalAbsolute": 19000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 252.0,
+              "Indirect": 190.0,
               "Other": 0.0,
-              "Total": 252.0,
+              "Total": 190.0,
               "Activity": 10.0,
-              "Efficiency": 0.03968253968253968
+              "Efficiency": 0.05263157894736842
             }
           },
           {
@@ -36432,15 +36472,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 163800.0,
+              "Indirect": 130000.0,
               "Other": 0.0,
-              "Total": 163800.0
+              "Total": 130000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 189000.0,
+              "Indirect": 150000.0,
               "Other": 0.0,
-              "Total": 189000.0
+              "Total": 150000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -36448,17 +36488,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 25200.0,
+              "IndirectAbsolute": 20000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 25200.0
+              "TotalAbsolute": 20000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 252.0,
+              "Indirect": 200.0,
               "Other": 0.0,
-              "Total": 252.0,
+              "Total": 200.0,
               "Activity": 20.0,
-              "Efficiency": 0.07936507936507936
+              "Efficiency": 0.1
             }
           },
           {
@@ -39512,7 +39552,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -39535,7 +39577,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -39845,33 +39889,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 922250.0,
+            "Indirect": 851250.0,
             "Other": 0.0,
-            "Total": 1299750.0
+            "Total": 1228750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1095850.0,
+            "Indirect": 1013450.0,
             "Other": 0.0,
-            "Total": 1529350.0
+            "Total": 1446950.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16004736296807934,
             "Other": 0.0,
-            "Total": 0.15012913983064702,
+            "Total": 0.15079995853346695,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 173600.0,
+            "IndirectAbsolute": 162200.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 229600.0
+            "TotalAbsolute": 218200.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1085.0,
+            "Indirect": 971.0,
             "Other": 0.0,
-            "Total": 1645.0,
+            "Total": 1531.0,
             "Activity": 720.0,
-            "Efficiency": 0.4376899696048632
+            "Efficiency": 0.47028086218158066
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -40123,15 +40167,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 130200.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 130200.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 151900.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 151900.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -40139,17 +40183,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21700.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21700.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 217.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 217.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.04608294930875576
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -40157,15 +40201,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 141050.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 141050.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 162750.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 162750.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -40173,17 +40217,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21700.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21700.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 217.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 217.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.09216589861751152
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -43236,7 +43280,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -43259,7 +43305,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -43569,33 +43617,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 913750.0,
+            "Indirect": 845250.0,
             "Other": 0.0,
-            "Total": 1291250.0
+            "Total": 1222750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1085750.0,
+            "Indirect": 1006250.0,
             "Other": 0.0,
-            "Total": 1519250.0
+            "Total": 1439750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16,
             "Other": 0.0,
-            "Total": 0.15007404969557347,
+            "Total": 0.15072061121722521,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 172000.0,
+            "IndirectAbsolute": 161000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 228000.0
+            "TotalAbsolute": 217000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1075.0,
+            "Indirect": 965.0,
             "Other": 0.0,
-            "Total": 1635.0,
+            "Total": 1525.0,
             "Activity": 720.0,
-            "Efficiency": 0.44036697247706424
+            "Efficiency": 0.4721311475409836
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -43847,15 +43895,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 129000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 129000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 150500.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 150500.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -43863,17 +43911,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21500.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21500.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 215.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 215.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.046511627906976744
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -43881,15 +43929,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 139750.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 139750.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 161250.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 161250.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -43897,17 +43945,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21500.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21500.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 215.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 215.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.09302325581395349
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -44014,7 +44062,7 @@
           }
         ],
         "DisplaySettings": {
-          "ShowDates": false,
+          "ShowDates": true,
           "UseClassicDates": true,
           "NonWorkingDayMode": 2,
           "HideCost": false,
@@ -44252,53 +44300,18 @@
         "VertexGraphLayout": {
           "Nodes": [
             {
-              "Id": 1,
-              "X": 25.0,
-              "Y": 529.9999999999995
-            },
-            {
-              "Id": 48,
-              "X": 3509.375,
-              "Y": 355.0
-            },
-            {
               "Id": 25,
               "X": 2289.84375,
               "Y": 355.0
             },
             {
-              "Id": 19,
-              "X": 1767.1875,
-              "Y": 437.4999999999998
-            },
-            {
-              "Id": 15,
+              "Id": 14,
               "X": 1070.3125,
-              "Y": 254.99999999999977
+              "Y": 354.9999999999998
             },
             {
-              "Id": 17,
-              "X": 1941.40625,
-              "Y": 254.99999999999977
-            },
-            {
-              "Id": 32,
-              "X": 2986.71875,
-              "Y": 455.0
-            },
-            {
-              "Id": 22,
-              "X": 1418.75,
-              "Y": 437.4999999999998
-            },
-            {
-              "Id": 26,
-              "X": 2464.0625,
-              "Y": 154.99999999999977
-            },
-            {
-              "Id": 29,
-              "X": 2464.0625,
+              "Id": 34,
+              "X": 3335.15625,
               "Y": 355.0
             },
             {
@@ -44307,23 +44320,43 @@
               "Y": 454.9999999999998
             },
             {
-              "Id": 5,
-              "X": 721.875,
-              "Y": 529.9999999999998
-            },
-            {
-              "Id": 33,
+              "Id": 31,
               "X": 2986.71875,
-              "Y": 254.99999999999977
+              "Y": 355.0
             },
             {
-              "Id": 35,
-              "X": 3335.15625,
+              "Id": 40,
+              "X": 3683.59375,
+              "Y": 342.5
+            },
+            {
+              "Id": 22,
+              "X": 1418.75,
+              "Y": 437.4999999999998
+            },
+            {
+              "Id": 19,
+              "X": 1767.1875,
+              "Y": 437.4999999999998
+            },
+            {
+              "Id": 28,
+              "X": 2464.0625,
               "Y": 455.0
             },
             {
-              "Id": 47,
-              "X": 3160.9375,
+              "Id": 10,
+              "X": 896.09375,
+              "Y": 529.9999999999998
+            },
+            {
+              "Id": 42,
+              "X": 3857.8125,
+              "Y": 392.5
+            },
+            {
+              "Id": 46,
+              "X": 2638.28125,
               "Y": 355.0
             },
             {
@@ -44332,144 +44365,9 @@
               "Y": 529.9999999999998
             },
             {
-              "Id": 39,
-              "X": 3683.59375,
-              "Y": 442.5
-            },
-            {
-              "Id": 13,
-              "X": 1070.3125,
-              "Y": 454.9999999999998
-            },
-            {
-              "Id": 45,
-              "X": 2115.625,
-              "Y": 354.9999999999998
-            },
-            {
-              "Id": 8,
-              "X": 3509.375,
-              "Y": 517.5
-            },
-            {
-              "Id": 38,
-              "X": 3683.59375,
-              "Y": 217.5
-            },
-            {
-              "Id": 9,
-              "X": 3683.59375,
-              "Y": 542.5
-            },
-            {
-              "Id": 14,
-              "X": 1070.3125,
-              "Y": 354.9999999999998
-            },
-            {
-              "Id": 12,
-              "X": 3683.59375,
-              "Y": 25.0
-            },
-            {
-              "Id": 10,
-              "X": 896.09375,
-              "Y": 529.9999999999998
-            },
-            {
-              "Id": 34,
-              "X": 3335.15625,
-              "Y": 355.0
-            },
-            {
-              "Id": 24,
-              "X": 2289.84375,
-              "Y": 254.99999999999977
-            },
-            {
-              "Id": 30,
-              "X": 2812.5,
-              "Y": 437.5
-            },
-            {
-              "Id": 36,
-              "X": 3335.15625,
-              "Y": 254.99999999999977
-            },
-            {
-              "Id": 4,
-              "X": 547.65625,
-              "Y": 529.9999999999998
-            },
-            {
-              "Id": 40,
-              "X": 3683.59375,
-              "Y": 317.5
-            },
-            {
-              "Id": 11,
-              "X": 3509.375,
-              "Y": 92.49999999999977
-            },
-            {
-              "Id": 21,
-              "X": 1941.40625,
-              "Y": 354.9999999999998
-            },
-            {
-              "Id": 31,
-              "X": 2986.71875,
-              "Y": 355.0
-            },
-            {
-              "Id": 46,
-              "X": 2638.28125,
-              "Y": 355.0
-            },
-            {
-              "Id": 2,
-              "X": 199.21875,
-              "Y": 529.9999999999998
-            },
-            {
-              "Id": 42,
-              "X": 3857.8125,
-              "Y": 317.5
-            },
-            {
-              "Id": 43,
-              "X": 4032.03125,
-              "Y": 167.5
-            },
-            {
-              "Id": 44,
-              "X": 1244.53125,
-              "Y": 354.9999999999998
-            },
-            {
               "Id": 23,
               "X": 3857.8125,
-              "Y": 67.5
-            },
-            {
-              "Id": 28,
-              "X": 2464.0625,
-              "Y": 455.0
-            },
-            {
-              "Id": 18,
-              "X": 1592.96875,
-              "Y": 437.4999999999998
-            },
-            {
-              "Id": 7,
-              "X": 896.09375,
-              "Y": 429.9999999999998
-            },
-            {
-              "Id": 6,
-              "X": 1244.53125,
-              "Y": 92.49999999999977
+              "Y": 142.5
             },
             {
               "Id": 27,
@@ -44477,9 +44375,159 @@
               "Y": 254.99999999999977
             },
             {
+              "Id": 38,
+              "X": 3683.59375,
+              "Y": 167.5
+            },
+            {
+              "Id": 24,
+              "X": 2289.84375,
+              "Y": 254.99999999999977
+            },
+            {
+              "Id": 8,
+              "X": 3509.375,
+              "Y": 517.5
+            },
+            {
+              "Id": 45,
+              "X": 2115.625,
+              "Y": 354.9999999999998
+            },
+            {
+              "Id": 36,
+              "X": 3335.15625,
+              "Y": 254.99999999999977
+            },
+            {
+              "Id": 26,
+              "X": 2464.0625,
+              "Y": 154.99999999999977
+            },
+            {
+              "Id": 47,
+              "X": 3160.9375,
+              "Y": 355.0
+            },
+            {
+              "Id": 15,
+              "X": 1070.3125,
+              "Y": 254.99999999999977
+            },
+            {
+              "Id": 5,
+              "X": 721.875,
+              "Y": 529.9999999999998
+            },
+            {
+              "Id": 12,
+              "X": 3683.59375,
+              "Y": 25.0
+            },
+            {
+              "Id": 32,
+              "X": 2986.71875,
+              "Y": 455.0
+            },
+            {
               "Id": 41,
               "X": 3857.8125,
-              "Y": 167.5
+              "Y": 242.5
+            },
+            {
+              "Id": 35,
+              "X": 3335.15625,
+              "Y": 455.0
+            },
+            {
+              "Id": 29,
+              "X": 2464.0625,
+              "Y": 355.0
+            },
+            {
+              "Id": 44,
+              "X": 1244.53125,
+              "Y": 354.9999999999998
+            },
+            {
+              "Id": 9,
+              "X": 3683.59375,
+              "Y": 542.5
+            },
+            {
+              "Id": 18,
+              "X": 1592.96875,
+              "Y": 437.4999999999998
+            },
+            {
+              "Id": 17,
+              "X": 1941.40625,
+              "Y": 254.99999999999977
+            },
+            {
+              "Id": 48,
+              "X": 3509.375,
+              "Y": 355.0
+            },
+            {
+              "Id": 11,
+              "X": 3509.375,
+              "Y": 92.49999999999977
+            },
+            {
+              "Id": 33,
+              "X": 2986.71875,
+              "Y": 254.99999999999977
+            },
+            {
+              "Id": 43,
+              "X": 4032.03125,
+              "Y": 242.5
+            },
+            {
+              "Id": 7,
+              "X": 896.09375,
+              "Y": 429.9999999999998
+            },
+            {
+              "Id": 39,
+              "X": 3683.59375,
+              "Y": 442.5
+            },
+            {
+              "Id": 4,
+              "X": 547.65625,
+              "Y": 529.9999999999998
+            },
+            {
+              "Id": 30,
+              "X": 2812.5,
+              "Y": 437.5
+            },
+            {
+              "Id": 13,
+              "X": 1070.3125,
+              "Y": 454.9999999999998
+            },
+            {
+              "Id": 1,
+              "X": 25.0,
+              "Y": 529.9999999999995
+            },
+            {
+              "Id": 2,
+              "X": 199.21875,
+              "Y": 529.9999999999998
+            },
+            {
+              "Id": 6,
+              "X": 1244.53125,
+              "Y": 92.49999999999977
+            },
+            {
+              "Id": 21,
+              "X": 1941.40625,
+              "Y": 354.9999999999998
             }
           ]
         }
@@ -46963,7 +47011,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -46986,7 +47036,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -47296,33 +47348,33 @@
           },
           "Costs": {
             "Direct": 386000.0,
-            "Indirect": 977500.0,
+            "Indirect": 902750.0,
             "Other": 0.0,
-            "Total": 1363500.0
+            "Total": 1288750.0
           },
           "Billings": {
             "Direct": 443000.0,
-            "Indirect": 1161500.0,
+            "Indirect": 1074750.0,
             "Other": 0.0,
-            "Total": 1604500.0
+            "Total": 1517750.0
           },
           "Margins": {
             "Direct": 0.12866817155756208,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16003721795766457,
             "Other": 0.0,
-            "Total": 0.1502025553131817,
+            "Total": 0.15088123867567121,
             "DirectAbsolute": 57000.0,
-            "IndirectAbsolute": 184000.0,
+            "IndirectAbsolute": 172000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 241000.0
+            "TotalAbsolute": 229000.0
           },
           "Efforts": {
             "Direct": 570.0,
-            "Indirect": 1150.0,
+            "Indirect": 1030.0,
             "Other": 0.0,
-            "Total": 1720.0,
+            "Total": 1600.0,
             "Activity": 720.0,
-            "Efficiency": 0.4186046511627907
+            "Efficiency": 0.45
           },
           "Network": {
             "CyclomaticComplexity": 23,
@@ -47540,15 +47592,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 138000.0,
+              "Indirect": 99000.0,
               "Other": 0.0,
-              "Total": 138000.0
+              "Total": 99000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 161000.0,
+              "Indirect": 115500.0,
               "Other": 0.0,
-              "Total": 161000.0
+              "Total": 115500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -47556,17 +47608,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23000.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23000.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 230.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 230.0,
+              "Total": 165.0,
               "Activity": 10.0,
-              "Efficiency": 0.043478260869565216
+              "Efficiency": 0.06060606060606061
             }
           },
           {
@@ -47574,15 +47626,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 149500.0,
+              "Indirect": 113750.0,
               "Other": 0.0,
-              "Total": 149500.0
+              "Total": 113750.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 172500.0,
+              "Indirect": 131250.0,
               "Other": 0.0,
-              "Total": 172500.0
+              "Total": 131250.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -47590,17 +47642,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 23000.0,
+              "IndirectAbsolute": 17500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 23000.0
+              "TotalAbsolute": 17500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 230.0,
+              "Indirect": 175.0,
               "Other": 0.0,
-              "Total": 230.0,
+              "Total": 175.0,
               "Activity": 20.0,
-              "Efficiency": 0.08695652173913043
+              "Efficiency": 0.11428571428571428
             }
           },
           {
@@ -50654,7 +50706,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -50677,7 +50731,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -50987,33 +51043,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 935000.0,
+            "Indirect": 860250.0,
             "Other": 0.0,
-            "Total": 1312500.0
+            "Total": 1237750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1111000.0,
+            "Indirect": 1024250.0,
             "Other": 0.0,
-            "Total": 1544500.0
+            "Total": 1457750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.1601171588967537,
             "Other": 0.0,
-            "Total": 0.15021042408546456,
+            "Total": 0.1509175098610873,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 176000.0,
+            "IndirectAbsolute": 164000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 232000.0
+            "TotalAbsolute": 220000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1100.0,
+            "Indirect": 980.0,
             "Other": 0.0,
-            "Total": 1660.0,
+            "Total": 1540.0,
             "Activity": 720.0,
-            "Efficiency": 0.43373493975903615
+            "Efficiency": 0.4675324675324675
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -51265,15 +51321,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 132000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 132000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 154000.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 154000.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -51281,17 +51337,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22000.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22000.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 220.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 220.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.045454545454545456
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -51299,15 +51355,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 143000.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 143000.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 165000.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 165000.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -51315,17 +51371,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22000.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22000.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 220.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 220.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.09090909090909091
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -54381,7 +54437,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -54404,7 +54462,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -54714,33 +54774,33 @@
           },
           "Costs": {
             "Direct": 386000.0,
-            "Indirect": 964750.0,
+            "Indirect": 893750.0,
             "Other": 0.0,
-            "Total": 1350750.0
+            "Total": 1279750.0
           },
           "Billings": {
             "Direct": 443000.0,
-            "Indirect": 1146350.0,
+            "Indirect": 1063950.0,
             "Other": 0.0,
-            "Total": 1589350.0
+            "Total": 1506950.0
           },
           "Margins": {
             "Direct": 0.12866817155756208,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15996992339865596,
             "Other": 0.0,
-            "Total": 0.15012426463648662,
+            "Total": 0.15076810776734464,
             "DirectAbsolute": 57000.0,
-            "IndirectAbsolute": 181600.0,
+            "IndirectAbsolute": 170200.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 238600.0
+            "TotalAbsolute": 227200.0
           },
           "Efforts": {
             "Direct": 570.0,
-            "Indirect": 1135.0,
+            "Indirect": 1021.0,
             "Other": 0.0,
-            "Total": 1705.0,
+            "Total": 1591.0,
             "Activity": 720.0,
-            "Efficiency": 0.4222873900293255
+            "Efficiency": 0.4525455688246386
           },
           "Network": {
             "CyclomaticComplexity": 23,
@@ -54958,15 +55018,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 136200.0,
+              "Indirect": 99000.0,
               "Other": 0.0,
-              "Total": 136200.0
+              "Total": 99000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 158900.0,
+              "Indirect": 115500.0,
               "Other": 0.0,
-              "Total": 158900.0
+              "Total": 115500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -54974,17 +55034,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22700.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22700.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 227.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 227.0,
+              "Total": 165.0,
               "Activity": 10.0,
-              "Efficiency": 0.04405286343612335
+              "Efficiency": 0.06060606060606061
             }
           },
           {
@@ -54992,15 +55052,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 147550.0,
+              "Indirect": 113750.0,
               "Other": 0.0,
-              "Total": 147550.0
+              "Total": 113750.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 170250.0,
+              "Indirect": 131250.0,
               "Other": 0.0,
-              "Total": 170250.0
+              "Total": 131250.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -55008,17 +55068,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 22700.0,
+              "IndirectAbsolute": 17500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 22700.0
+              "TotalAbsolute": 17500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 227.0,
+              "Indirect": 175.0,
               "Other": 0.0,
-              "Total": 227.0,
+              "Total": 175.0,
               "Activity": 20.0,
-              "Efficiency": 0.0881057268722467
+              "Efficiency": 0.11428571428571428
             }
           },
           {
@@ -58071,7 +58131,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -58094,7 +58156,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -58404,33 +58468,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 913750.0,
+            "Indirect": 845250.0,
             "Other": 0.0,
-            "Total": 1291250.0
+            "Total": 1222750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1085750.0,
+            "Indirect": 1006250.0,
             "Other": 0.0,
-            "Total": 1519250.0
+            "Total": 1439750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.16,
             "Other": 0.0,
-            "Total": 0.15007404969557347,
+            "Total": 0.15072061121722521,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 172000.0,
+            "IndirectAbsolute": 161000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 228000.0
+            "TotalAbsolute": 217000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1075.0,
+            "Indirect": 965.0,
             "Other": 0.0,
-            "Total": 1635.0,
+            "Total": 1525.0,
             "Activity": 720.0,
-            "Efficiency": 0.44036697247706424
+            "Efficiency": 0.4721311475409836
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -58682,15 +58746,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 129000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 129000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 150500.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 150500.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -58698,17 +58762,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21500.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21500.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 215.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 215.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.046511627906976744
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -58716,15 +58780,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 139750.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 139750.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 161250.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 161250.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -58732,17 +58796,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 21500.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 21500.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 215.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 215.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.09302325581395349
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -61801,7 +61865,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -61824,7 +61890,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -62134,33 +62202,33 @@
           },
           "Costs": {
             "Direct": 347250.0,
-            "Indirect": 1657500.0,
+            "Indirect": 1589000.0,
             "Other": 0.0,
-            "Total": 2004750.0
+            "Total": 1936250.0
           },
           "Billings": {
             "Direct": 395750.0,
-            "Indirect": 1969500.0,
+            "Indirect": 1890000.0,
             "Other": 0.0,
-            "Total": 2365250.0
+            "Total": 2285750.0
           },
           "Margins": {
             "Direct": 0.12255211623499684,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.15925925925925927,
             "Other": 0.0,
-            "Total": 0.15241517809956664,
+            "Total": 0.15290386087717378,
             "DirectAbsolute": 48500.0,
-            "IndirectAbsolute": 312000.0,
+            "IndirectAbsolute": 301000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 360500.0
+            "TotalAbsolute": 349500.0
           },
           "Efforts": {
             "Direct": 485.0,
-            "Indirect": 1950.0,
+            "Indirect": 1840.0,
             "Other": 0.0,
-            "Total": 2435.0,
+            "Total": 2325.0,
             "Activity": 720.0,
-            "Efficiency": 0.29568788501026694
+            "Efficiency": 0.3096774193548387
           },
           "Network": {
             "CyclomaticComplexity": 8,
@@ -62310,15 +62378,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 234000.0,
+              "Indirect": 198000.0,
               "Other": 0.0,
-              "Total": 234000.0
+              "Total": 198000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 273000.0,
+              "Indirect": 231000.0,
               "Other": 0.0,
-              "Total": 273000.0
+              "Total": 231000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -62326,17 +62394,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 39000.0,
+              "IndirectAbsolute": 33000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 39000.0
+              "TotalAbsolute": 33000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 390.0,
+              "Indirect": 330.0,
               "Other": 0.0,
-              "Total": 390.0,
+              "Total": 330.0,
               "Activity": 10.0,
-              "Efficiency": 0.02564102564102564
+              "Efficiency": 0.030303030303030304
             }
           },
           {
@@ -62344,15 +62412,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 253500.0,
+              "Indirect": 221000.0,
               "Other": 0.0,
-              "Total": 253500.0
+              "Total": 221000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 292500.0,
+              "Indirect": 255000.0,
               "Other": 0.0,
-              "Total": 292500.0
+              "Total": 255000.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -62360,17 +62428,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 39000.0,
+              "IndirectAbsolute": 34000.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 39000.0
+              "TotalAbsolute": 34000.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 390.0,
+              "Indirect": 340.0,
               "Other": 0.0,
-              "Total": 390.0,
+              "Total": 340.0,
               "Activity": 20.0,
-              "Efficiency": 0.05128205128205128
+              "Efficiency": 0.058823529411764705
             }
           },
           {
@@ -65424,7 +65492,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 600.0,
               "UnitBilling": 700.0,
               "FixedCost": 0.0,
@@ -65447,7 +65517,9 @@
               "IsInactive": false,
               "ActivityAllocationType": 1,
               "InterActivityAllocationType": 2,
-              "InterActivityPhases": [],
+              "InterActivityPhases": [
+                1
+              ],
               "UnitCost": 650.0,
               "UnitBilling": 750.0,
               "FixedCost": 0.0,
@@ -65757,33 +65829,33 @@
           },
           "Costs": {
             "Direct": 377500.0,
-            "Indirect": 1020000.0,
+            "Indirect": 920250.0,
             "Other": 0.0,
-            "Total": 1397500.0
+            "Total": 1297750.0
           },
           "Billings": {
             "Direct": 433500.0,
-            "Indirect": 1212000.0,
+            "Indirect": 1096250.0,
             "Other": 0.0,
-            "Total": 1645500.0
+            "Total": 1529750.0
           },
           "Margins": {
             "Direct": 0.12918108419838523,
-            "Indirect": 0.15841584158415842,
+            "Indirect": 0.1605473204104903,
             "Other": 0.0,
-            "Total": 0.15071406867213613,
+            "Total": 0.15165876777251186,
             "DirectAbsolute": 56000.0,
-            "IndirectAbsolute": 192000.0,
+            "IndirectAbsolute": 176000.0,
             "OtherAbsolute": 0.0,
-            "TotalAbsolute": 248000.0
+            "TotalAbsolute": 232000.0
           },
           "Efforts": {
             "Direct": 560.0,
-            "Indirect": 1200.0,
+            "Indirect": 1040.0,
             "Other": 0.0,
-            "Total": 1760.0,
+            "Total": 1600.0,
             "Activity": 720.0,
-            "Efficiency": 0.4090909090909091
+            "Efficiency": 0.45
           },
           "Network": {
             "CyclomaticComplexity": 24,
@@ -66035,15 +66107,15 @@
             "ResourceName": "QA1",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 144000.0,
+              "Indirect": 93000.0,
               "Other": 0.0,
-              "Total": 144000.0
+              "Total": 93000.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 168000.0,
+              "Indirect": 108500.0,
               "Other": 0.0,
-              "Total": 168000.0
+              "Total": 108500.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -66051,17 +66123,17 @@
               "Other": 0.0,
               "Total": 0.14285714285714285,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 24000.0,
+              "IndirectAbsolute": 15500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 24000.0
+              "TotalAbsolute": 15500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 240.0,
+              "Indirect": 155.0,
               "Other": 0.0,
-              "Total": 240.0,
+              "Total": 155.0,
               "Activity": 10.0,
-              "Efficiency": 0.041666666666666664
+              "Efficiency": 0.06451612903225806
             }
           },
           {
@@ -66069,15 +66141,15 @@
             "ResourceName": "CM",
             "Costs": {
               "Direct": 0.0,
-              "Indirect": 156000.0,
+              "Indirect": 107250.0,
               "Other": 0.0,
-              "Total": 156000.0
+              "Total": 107250.0
             },
             "Billings": {
               "Direct": 0.0,
-              "Indirect": 180000.0,
+              "Indirect": 123750.0,
               "Other": 0.0,
-              "Total": 180000.0
+              "Total": 123750.0
             },
             "Margins": {
               "Direct": 0.0,
@@ -66085,17 +66157,17 @@
               "Other": 0.0,
               "Total": 0.13333333333333333,
               "DirectAbsolute": 0.0,
-              "IndirectAbsolute": 24000.0,
+              "IndirectAbsolute": 16500.0,
               "OtherAbsolute": 0.0,
-              "TotalAbsolute": 24000.0
+              "TotalAbsolute": 16500.0
             },
             "Efforts": {
               "Direct": 0.0,
-              "Indirect": 240.0,
+              "Indirect": 165.0,
               "Other": 0.0,
-              "Total": 240.0,
+              "Total": 165.0,
               "Activity": 20.0,
-              "Efficiency": 0.08333333333333333
+              "Efficiency": 0.12121212121212122
             }
           },
           {
@@ -66676,19 +66748,19 @@
   ],
   "Tags": [
     {
-      "NodeId": "edb165ad-ad63-480a-a259-50c0366688de",
-      "Label": "3 devs"
-    },
-    {
       "NodeId": "f86168cd-2234-4d61-ba01-81c5d64b9a23",
       "Label": "decompress 10 days"
     },
     {
-      "NodeId": "76542fa5-45e4-43a0-bbc1-ac241b988353",
-      "Label": "decompress 15 days"
+      "NodeId": "edb165ad-ad63-480a-a259-50c0366688de",
+      "Label": "3 devs"
     },
     {
       "NodeId": "f4c8e736-0585-4b78-bc69-146994938a69",
+      "Label": "decompress 15 days"
+    },
+    {
+      "NodeId": "76542fa5-45e4-43a0-bbc1-ac241b988353",
       "Label": "decompress 15 days"
     },
     {
@@ -66700,12 +66772,12 @@
       "Label": "decompress 10 days"
     },
     {
-      "NodeId": "7ee3b582-e18d-4cd2-b33d-88e7c30a1c5a",
-      "Label": "2 devs"
-    },
-    {
       "NodeId": "a380e12a-5d1b-447a-9b98-d8039f1cb883",
       "Label": "decompress 10 days"
+    },
+    {
+      "NodeId": "7ee3b582-e18d-4cd2-b33d-88e7c30a1c5a",
+      "Label": "2 devs"
     },
     {
       "NodeId": "796913ea-91c9-4e81-8b84-d538a6ec321b",
@@ -66736,12 +66808,12 @@
       "Label": "4 devs"
     },
     {
-      "NodeId": "ce5c2a08-0460-4070-b9b9-8dad0ec0ca24",
-      "Label": "decompress 25 days"
-    },
-    {
       "NodeId": "f77b3174-4d90-44f8-932d-ae6126c719c5",
       "Label": "1 dev"
+    },
+    {
+      "NodeId": "ce5c2a08-0460-4070-b9b9-8dad0ec0ca24",
+      "Label": "decompress 25 days"
     }
   ],
   "DisplaySettings": {

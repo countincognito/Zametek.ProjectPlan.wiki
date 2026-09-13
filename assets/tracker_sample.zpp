@@ -11,14 +11,14 @@
       "Name": "Base",
       "CreatedOn": "2026-05-22T17:49:11.1371155+01:00",
       "IsTracked": true,
-      "ModifiedOn": "2026-09-05T16:14:45.5666246+01:00"
+      "ModifiedOn": "2026-09-13T20:29:57.8986041+01:00"
     }
   ],
   "Files": [
     {
       "NodeId": "f72ff7d2-c036-4e38-b532-5f83f73f5208",
       "Scenario": {
-        "ProjectStart": "2026-03-15T23:00:00+00:00",
+        "ProjectStart": "2026-03-02T00:00:00+00:00",
         "Today": "2026-07-23T23:00:00+01:00",
         "DependentActivities": [
           {
@@ -3906,7 +3906,7 @@
           "Network": {
             "CyclomaticComplexity": 8,
             "Duration": 99,
-            "DurationManMonths": 6.345205479452055
+            "DurationManMonths": 6.443835616438356
           }
         },
         "ResourceMetrics": [
