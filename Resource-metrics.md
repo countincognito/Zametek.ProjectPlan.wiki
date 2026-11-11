@@ -24,7 +24,7 @@ The cost and billing columns follow the same display settings as the rest of the
 
 Right-click the table and choose `Copy Table` to copy the whole breakdown to the clipboard, ready to paste into a spreadsheet or report.
 
-<!-- TODO: add screenshot of the Resource Metrics tab, e.g. assets/sample_resource_metrics.png -->
+[![Sample Resource Metrics tab](assets/sample_resource_metrics.png)](assets/sample_resource_metrics.png)
 
 For more details see:
 

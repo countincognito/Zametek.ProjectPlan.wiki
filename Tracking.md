@@ -34,7 +34,7 @@ Beneath each timesheet is a `Day Total` row, showing what the resource has booke
 
 A day with nothing booked at all is left uncoloured.
 
-<!-- TODO: replace with an up-to-date screenshot of the Effort Tracking timesheet showing expanded resource sections and colour-coded day totals, e.g. assets/sample_tracking_effort.png -->
+[![Sample Effort Tracking tab](assets/sample_tracking_effort.png)](assets/sample_tracking_effort.png)
 
 ## Progress Tracking
 
@@ -44,7 +44,7 @@ The `Progress Tracking` tab measures the level of progress achieved over time. E
 
 To save you hunting for the latest figure, the **most recent recorded progress** for each activity is shown as a small boxed percentage next to its name, coloured amber while the activity is still short of 100% and green once it is complete. The same boxed figure appears in the **Completed** column of the [[Activities|Activities]] tab.
 
-<!-- TODO: replace with an up-to-date screenshot of the Progress Tracking grid showing the colour-coded completion badges, e.g. assets/sample_tracking_progress.png -->
+[![Sample Progress Tracking tab](assets/sample_tracking_progress.png)](assets/sample_tracking_progress.png)
 
 ## Finding the Latest Entry
 

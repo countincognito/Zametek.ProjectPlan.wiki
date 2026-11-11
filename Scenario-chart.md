@@ -43,7 +43,7 @@ A few more options are available from the right-click menu:
 * **Save As** saves the chart as an image file, ready to drop into a report or presentation.
 * **Reset** returns the chart to its default view.
 
-<!-- TODO: add screenshot of the Scenario chart, e.g. assets/sample_scenario_chart.png -->
+[![Sample scenario chart](assets/sample_scenario_chart.png)](assets/sample_scenario_chart.png)
 
 For more details see:
 

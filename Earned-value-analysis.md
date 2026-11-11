@@ -20,7 +20,7 @@ Leave the filter empty to return to the whole-project view.
 
 **Note**: projections and milestones can only be drawn when a single set of lines is on display - that is, when the filter is empty, only one resource is selected, or `Combine Resources` is switched on.
 
-<!-- TODO: add screenshot of the earned-value chart filtered by resource, e.g. assets/sample_ev_resource_filter.png -->
+[![Sample earned-value chart with the Resource Filter beneath it](assets/sample_ev_tab.png)](assets/sample_ev_tab.png)
 
 ## Chart Options
 

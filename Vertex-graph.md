@@ -31,9 +31,9 @@ The right-click menu also lets you take the graph out of projectplan.net:
 * **Copy Image** - copies the current graph to the clipboard, ready to paste straight into a document or email.
 * **Save As** - exports the graph as an image, ready to include in a report or share with others.
 
-As with the [[Arrow Graph|Arrow-graph]], both options offer a choice of two renderings: **Vector**, which redraws the graph with clean, crisp shapes that stay sharp at any size, and **High Fidelity**, which captures the graph exactly as it appears on screen.
+As with the [[Arrow Graph|Arrow-graph]], both options offer a choice of two renderings: **Vector**, which redraws the graph with clean, crisp shapes that stay sharp at any size, and **High Fidelity**, which captures the graph exactly as it appears on screen. Both are greyed out while the graph is empty, and a very large graph saved as a `JPEG` or `PNG` is scaled down to fit (use `SVG` or `PDF` to avoid this).
 
-<!-- TODO: add screenshot of the Vertex graph, e.g. assets/sample_vertex_graph.png -->
+[![Sample vertex graph](assets/sample_vertex_graph.png)](assets/sample_vertex_graph.png)
 
 For more details see:
 

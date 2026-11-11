@@ -37,7 +37,7 @@ Two markers can be overlaid from the right-click menu:
 
 `Copy Image` copies the chart to the clipboard so you can paste it straight into a document or email, `Save As` exports it as an image file for use in reports, and `Reset` returns the view to its default.
 
-<!-- TODO: add screenshot of the Resource chart, e.g. assets/sample_resource_chart.png -->
+[![Sample resource chart](assets/sample_resource_chart.png)](assets/sample_resource_chart.png)
 
 For more details see:
 

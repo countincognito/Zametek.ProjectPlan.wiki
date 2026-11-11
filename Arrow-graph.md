@@ -45,7 +45,13 @@ Both `Copy Image` and `Save As` offer a choice of two renderings:
 * **Vector** - redraws the graph with clean, crisp shapes that stay sharp at any size. This is the best choice for reports and print.
 * **High Fidelity** - captures the graph exactly as it appears on screen, matching what you are looking at.
 
-<!-- TODO: add screenshot of the interactive arrow graph with its right-click menu open (showing Fit to View, Reset Layout, Show Names, Edge Routing), e.g. assets/sample_arrow_graph_interactive.png -->
+`Copy Image` and `Save As` are greyed out while the graph is empty, since there is nothing to copy or save.
+
+A very large graph may be too big to fit in a single `JPEG` or `PNG` image. When that happens it is drawn at a smaller scale so that it fits, which can leave its text hard to read. `SVG` and `PDF` have no such limit, so they are the better choice for large plans.
+
+The same plan always produces the same automatic layout, and the labels are drawn in a font that is built into projectplan.net, so a graph looks the same on every computer.
+
+[![Sample interactive arrow graph](assets/sample_arrow_graph_interactive.png)](assets/sample_arrow_graph_interactive.png)
 
 ## Graph Settings
 

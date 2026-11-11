@@ -51,7 +51,7 @@ Non-working days are shaded on the [[Gantt chart|Gantt-chart]], so you can see a
 
 Your working calendar is stored alongside everything else when you save the file, so the holidays you define travel with the project.
 
-<!-- TODO: add screenshot of the Non-Working Day Settings panel and calendar editor, e.g. assets/sample_non_working_days.png -->
+[![Sample Non-Working Day Settings tab](assets/sample_non_working_days.png)](assets/sample_non_working_days.png)
 
 For more details see:
 

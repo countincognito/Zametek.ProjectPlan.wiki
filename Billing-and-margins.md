@@ -24,7 +24,7 @@ Just like costs, billing and margin are broken down into `Direct`, `Indirect` an
 
 This lets you see, for example, whether your directly-allocated work is profitable on its own, separately from the overheads.
 
-<!-- TODO: add screenshot of the metrics panel showing billing and margin alongside cost, e.g. assets/sample_billing_margin.png -->
+[![Sample Metrics panel](assets/sample_metrics.png)](assets/sample_metrics.png)
 
 ## Excluding Activities from Billing
 

@@ -18,6 +18,12 @@
 
 [[Scenario chart|Scenario-chart]]
 
+## Simulation
+
+[[Three-point estimates|Three-point-estimates]]
+
+[[Schedule simulation|Schedule-simulation]]
+
 ## Usage and Settings
 
 [[Inputs|Inputs]]
@@ -25,6 +31,8 @@
 [[Outputs|Outputs]]
 
 [[Command line|Command-line]]
+
+[[Running zpp as a server|Command-line-server]]
 
 [[Layout|Layout]]
 

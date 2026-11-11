@@ -8,13 +8,14 @@ You can manage activities from the `Activities` tab. Right-click the list to bri
 * **Edit** - open the selected activities for editing in a dialog, which is handy for changing several at once.
 * **Duplicate** - make a copy of the selected activity.
 * **Renumber** - tidy up the activity IDs so they run in a clean sequence.
+* **Reset Estimates** - make the optimistic and pessimistic estimates of the selected activities follow the most likely estimate again (see [[Three-point estimates|Three-point-estimates]]).
 * **Delete** - remove the selected activities (highlight them first).
 
 You can also **drag and drop** activities to change the order in which they are displayed, letting you arrange the list to match the way you think about the project. This display order is independent of the activities' IDs and dependencies; it only affects how the list is presented.
 
 The right-click menu also offers **Copy Table**, which copies the whole grid to the clipboard ready to paste into a spreadsheet or report.
 
-<!-- TODO: add screenshot of the Activities grid with the right-click menu open, e.g. assets/sample_activities.png -->
+[![Sample Activities grid](assets/sample_activities.png)](assets/sample_activities.png)
 
 ## Fields
 
@@ -23,8 +24,12 @@ Each activity has a number of fields that are either editable or readonly. Edita
 These include:
 
 * **ID** - the unique integer identifier for the activity
-* **Duration** - (editable) a user-defined value representing the number of days required to complete the activity
 * **Activity Name** - (editable) the user-defined name for the activity
+* **Most Likely** - (editable) a user-defined value representing the number of days you expect the activity to take (this field was previously called **Duration**)
+* **Optimistic** - (editable) the number of days the activity would take if everything goes well; it follows **Most Likely** until you edit it
+* **Pessimistic** - (editable) the number of days the activity would take if things go badly; it follows **Most Likely** until you edit it
+* **Expected** - the duration that is actually scheduled, worked out from the three estimates above (see [[Three-point estimates|Three-point-estimates]])
+* **Std Dev** - the standard deviation of the duration, a measure of how uncertain the estimate is
 * **Dependencies** - (editable) a user-defined (comma-separated) list of activity IDs for upstream activities that must be completed before the activity can begin
 * **Planning Dependencies** - (editable) a user-defined (comma-separated) list of activity IDs treated as soft, scheduling-only ordering constraints (see below)
 * **Resource Dependencies** - a comma-separated list of activity IDs for upstream activities that must be completed before the activity can begin, created by virtue of the fact that the activity is allocated to one (or more) resources that are shared with the upstream activities, therefore the upstream activities must be completed before the necessary resources are available

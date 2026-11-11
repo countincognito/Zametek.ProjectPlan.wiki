@@ -14,6 +14,8 @@ Projectplan.net can also export raw and calculated data to an Excel file. The fo
 
 The exported workbook spreads the project across separate worksheets, including the activities, resources, work streams, [[activity severities|Arrow-graph]], and [[non-working days|Non-working-days]], along with the tracking entries and the values behind each chart. The activity and resource worksheets carry both [[cost and billing|Billing-and-margins]] figures, so the full financial picture travels with the export.
 
+Each activity is exported with its [[three-point estimates|Three-point-estimates]] alongside its expected duration. If the scenario has [[simulation|Schedule-simulation]] settings or results, these are exported too, on worksheets of their own.
+
 Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
 
 You can export an Excel file via the menu bar (`File -> Export...`).
@@ -104,6 +106,21 @@ For more details see:
 
 * [[Dates|Dates]]
 * [[Earned-value analysis|Earned-value-analysis]]
+
+## Simulation Chart
+
+The `Simulation Chart` tab shows the outcome of a [[schedule simulation|Schedule-simulation]]: the spread of finish times the project could have, given the optimistic and pessimistic estimates of its activities. Unlike the charts above it is not drawn by compiling; it appears once you press `Run Simulation` in the `Simulation` panel.
+
+A simulation chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The same menu offers `Export CSV Files...` and `Export Workbook...`, which save the figures behind the chart.
+
+Here is an example of a simulation chart:
+
+[![Sample simulation chart](assets/sample_simulation_chart.png)](assets/sample_simulation_chart.png)
+
+For more details see:
+
+* [[Three-point estimates|Three-point-estimates]]
+* [[Schedule simulation|Schedule-simulation]]
 
 ## Scenario Chart
 

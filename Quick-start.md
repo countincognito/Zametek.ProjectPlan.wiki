@@ -18,17 +18,17 @@ Search for `projectplan.net` in the Microsoft Store, or follow the link from [ww
 
 #### Binaries
 
-To use the plain binaries, download the zip files called `projectplandotnet-vX.X.X.win-x64.zip` and `zpp-vX.X.X.win-x64.zip` (where `X.X.X` is the version number).
+To use the plain binaries, download the zip files called `projectplandotnet-vX.X.X-win-x64.zip` and `zpp-vX.X.X-win-x64.zip` (where `X.X.X` is the version number).
 
-Extract the `projectplandotnet-vX.X.X.win-x64.zip` file to a new folder and locate the file called `projectplandotnet.exe`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+Extract the `projectplandotnet-vX.X.X-win-x64.zip` file to a new folder and locate the file called `projectplandotnet.exe`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
 
-Extract the `zpp-vX.X.X.win-x64.zip` file to a new folder and locate the file called `zpp.exe`. This is the command-line tool and it can be run from the command-line only.
+Extract the `zpp-vX.X.X-win-x64.zip` file to a new folder and locate the file called `zpp.exe`. This is the command-line tool and it can be run from the command-line only.
 
 #### Installer
 
 To use the installer, download the file called `projectplandotnet.X.X.X.installer.x64.msi` (where `X.X.X` is the version number).
 
-Run the installer as normal and it will give the option to install both the desktop application and the command-line tool.
+Run the installer as normal and it will give the option to install both the desktop application and the command-line tool. The installer is provided for 64-bit (x64) Windows only; for other kinds of processor (`win-x86`, `win-arm64`), use the plain binaries.
 
 **Note**: the installer is unsigned so you will need to grant it separate permission to perform the installation when you run it.
 
@@ -46,20 +46,20 @@ sudo apt-get install libsm6
 sudo apt-get install libgtk-3-dev
 ```
 
-Download the zip files called `projectplandotnet-vX.X.X.linux-x64.zip` and `zpp-vX.X.X.linux-x64.zip` (where `X.X.X` is the version number).
+Download the archives called `projectplandotnet-vX.X.X-linux-x64.tar.gz` and `zpp-vX.X.X-linux-x64.tar.gz` (where `X.X.X` is the version number).
 
-Extract the `projectplandotnet-vX.X.X.linux-x64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+Extract the `projectplandotnet-vX.X.X-linux-x64.tar.gz` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
 
-Extract the `zpp-vX.X.X.linux-x64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
+Extract the `zpp-vX.X.X-linux-x64.tar.gz` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
 
 ### Mac OS
 
 The Mac OS edition can only be installed as plain binaries.
 
-Download the zip files called `projectplandotnet-vX.X.X.osx-arm64.zip` and `zpp-vX.X.X.osx-arm64.zip` for arm64 chip architecture (where `X.X.X` is the version number).
+Download the archives called `projectplandotnet-vX.X.X-osx-arm64.tar.gz` and `zpp-vX.X.X-osx-arm64.tar.gz` for arm64 chip architecture (where `X.X.X` is the version number).
 
-Extract the `projectplandotnet-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
+Extract the `projectplandotnet-vX.X.X-osx-arm64.tar.gz` file to a new folder and locate the file called `projectplandotnet`. This is the desktop application binary and it can be run stand-alone by double-clicking on it or running it from the command-line.
 
-Extract the `zpp-vX.X.X.osx-arm64.zip` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
+Extract the `zpp-vX.X.X-osx-arm64.tar.gz` file to a new folder and locate the file called `zpp`. This is the command-line tool and it can be run from the command-line only.
 
 **Note**: due to restriction that Mac OS places on running unsigned binaries, you may see a warning the first time you try to run either binary because they are unsigned. If this happens, you can still run them if you grant permission for each binary (and some of their sub components) to run anyway from the Mac OS `Settings` menu.

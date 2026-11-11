@@ -21,7 +21,7 @@ The right-click menu also offers **Copy Table**, which copies the whole grid to 
 
 When no resources are specified, then projectplan.net will automatically assume that infinite resources are available and dynamically add the necessary "phantom" resources during compilation behind the scenes. This can be a starting point for estimating roughly how many resources will be required in a well designed project. Any phantom resources will be costed according to the `Default Unit Cost` setting at the bottom of the `Resource Settings` tab. A `Default Unit Billing` is provided alongside it, so new resources start with a sensible billing rate too.
 
-<!-- TODO: add screenshot of the Resource Settings grid showing the columns (including Activity Allocation and Inter-activity Allocation), e.g. assets/sample_resource_settings.png -->
+[![Sample Resource Settings grid](assets/sample_resource_settings.png)](assets/sample_resource_settings.png)
 
 ## Disabling Resources
 

@@ -13,13 +13,17 @@ When you create a fresh file, it starts with a single scenario called `Base`. Th
 
 When you open a file that was created with an older version of projectplan.net, its plan is brought in as the `Base` scenario, so nothing is lost.
 
-<!-- TODO: add screenshot of the Scenarios panel, e.g. assets/sample_scenarios.png -->
+[![Sample Scenarios panel](assets/sample_scenarios.png)](assets/sample_scenarios.png)
 
 ## The Loaded Scenario
 
 Only one scenario is ever "loaded" at a time. The loaded scenario is the one whose activities, resources, charts and settings are shown in all the other tabs of the application. It is shown in **bold** in the `Scenarios` panel so you can always tell which one you are working on.
 
 To load a scenario, either **double-click** it, or right-click it and choose `Select`. Any edits you make in the other tabs are applied to whichever scenario is currently loaded.
+
+Each scenario also keeps its own [[simulation|Schedule-simulation]] settings and its most recent simulation result. Loading a different scenario stops any simulation that is running and shows that scenario's own.
+
+If a scenario cannot be loaded for some reason, you are returned to the one you were on, with nothing lost.
 
 ## Creating Scenarios
 

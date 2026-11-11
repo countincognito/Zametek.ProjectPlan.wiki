@@ -40,7 +40,7 @@ Curating and cleaning up such details by hand can be laborious, error-prone, and
 
 Projectplan.net automatically prunes redundant dependencies behind the scenes during project compilation using [Transitive Reduction](https://en.wikipedia.org/wiki/Transitive_reduction). However, it does _not_ remove them from the activities' **Dependencies** field. This ensures accurate metrics and ensures that no potentially relevant dependencies are ever lost, even if they appear redundant at the time.
 
-It is possible to prune redundant dependencies from the activities listed in a project (i.e. actively removing them from each activity's **Dependencies** field) via the menu bar (`Compile -> Transitive Reduction`). This action should be performed with caution as it may remove dependencies that could become relevant later on during planning.
+It is possible to prune redundant dependencies from the activities listed in a project (i.e. actively removing them from each activity's **Dependencies** field) via the menu bar (`Compile -> Transitive Reduction`). This action should be performed with caution as it may remove dependencies that could become relevant later on during planning. It only works on a plan that compiles cleanly: if the plan has compilation errors you are told so and nothing is changed.
 
 For more details see:
 

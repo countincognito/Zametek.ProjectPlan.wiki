@@ -14,6 +14,8 @@ If you want a specific activity to keep a colour of your choosing instead, switc
 
 The Gantt chart is interactive. **Hold `Shift` and drag the right-hand edge of an activity's bar** to lengthen or shorten its duration, and a small tooltip follows your cursor showing the new duration as you drag. Because every edit triggers a recompile, the rest of the plan re-arranges itself around the change straight away - a quick, visual way to experiment with "what if this took a bit longer?" without going back to the [[Activities|Activities]] grid.
 
+If the activity has [[three-point estimates|Three-point-estimates]] of its own, the optimistic, most likely and pessimistic estimates all move together by the same number of days, so the bar ends exactly where you let go and the spread between the estimates is kept. The bar stops shrinking once the optimistic estimate reaches zero; to go shorter than that, edit the estimates in the `Activities` grid.
+
 ## Grouping and Annotating
 
 By default the bars are laid out by their start and end times. You can organise them instead with `Group by`, choosing to group by `Resource` or by `WorkStream` (or `None` for no grouping).
