@@ -20,7 +20,7 @@ Each holiday has:
 
 * a **Name**, so you can recognise it (e.g. `Christmas Day`, `Summer Shutdown`),
 * a **Start Date**, the first day the holiday falls on,
-* a **Recurrence Pattern**, describing how (or whether) it repeats, shown in plain English,
+* **Non-Working Days**, a plain-English description of when the holiday falls and how (or whether) it repeats (for example, `every week on Friday, Saturday and Sunday`),
 * and optional **Notes**.
 
 Right-click anywhere in the panel to manage the list:
@@ -43,7 +43,7 @@ Choosing `Edit` opens the `Edit Custom Calendar` editor, where you describe when
   * For **Weekly** patterns you also pick which days of the week it falls on.
   * For **Monthly** and **Yearly** patterns you can pin the holiday to a specific date (for example, the 25th) or to a relative position (for example, the last Monday of the month, or the first Monday of May).
 
-As you build the pattern, the editor shows a plain-English description of the rule you have created, so you can confirm it reads the way you intended - for example, *"every year on the 25th of December"* - before saving.
+As you build the pattern, the editor shows a plain-English description of the rule you have created, so you can confirm it reads the way you intended - for example, *"every year on the 25th day in December"* - before saving.
 
 ## Seeing Non-Working Days
 

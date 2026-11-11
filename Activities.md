@@ -117,7 +117,7 @@ Inline with the **Target Resources** field, each activity also has a **Resource 
 
 Many project planning tools will only offer the equivalent of the `AND` operator when handling allocation to resources; the `AND (Enabled)` and `OR` operators allow projectplan.net greater degrees of freedom during compilation.
 
-<!-- TODO: add screenshot of the Resource Operator drop-down showing AND, AND (Enabled) and OR, e.g. assets/sample_resource_operator.png -->
+[![Sample Resource Operator drop-down](assets/sample_resource_operator.png)](assets/sample_resource_operator.png)
 
 For more details see:
 

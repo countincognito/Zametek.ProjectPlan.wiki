@@ -1,6 +1,6 @@
 projectplan.net is built from a set of dockable panels and tabs - the `Activities` grid, the charts, the `Scenarios` panel, the metrics, and so on. You are not stuck with the default arrangement: panels can be moved, docked to a different edge, stacked as tabs, resized, or floated into their own window, so you can set the application up the way that suits how you work.
 
-<!-- TODO: add screenshot of a customised panel layout (e.g. a chart docked alongside the Activities grid), e.g. assets/sample_layout.png -->
+[![Sample layout with the Gantt chart docked beside the Activities grid](assets/sample_layout.png)](assets/sample_layout.png)
 
 ## Saving Your Layout
 
@@ -20,7 +20,7 @@ The data grids throughout the application - for activities, resources, holidays 
 
 The overall look of the application can be changed via `Settings -> Themes`. Alongside the standard `Default`, `Light` and `Dark` themes there are several colour schemes to choose from - `Aquatic`, `Desert`, `Dusk` and `NightSky` - so you can pick whichever is easiest on your eyes. The charts and graphs follow the selected theme too.
 
-<!-- TODO: add screenshot of the application in a non-default theme (e.g. Dark or NightSky), e.g. assets/sample_theme.png -->
+[![Sample application in the Dark theme](assets/sample_theme.png)](assets/sample_theme.png)
 
 For more details see:
 

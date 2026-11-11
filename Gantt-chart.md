@@ -8,7 +8,7 @@ Each bar is coloured according to its activity's severity - the same slack-based
 
 If you want a specific activity to keep a colour of your choosing instead, switch on its **Override Color** field in the [[Activities|Activities]] grid and pick a colour in its **Color** field. That activity's bar then always uses your chosen colour, which is handy for making a particular piece of work easy to spot regardless of its slack.
 
-<!-- TODO: add screenshot of a Gantt chart with an activity using a colour override, e.g. assets/sample_gantt_color_override.png -->
+[![Sample Gantt chart with two activities using a colour override](assets/sample_gantt_color_override.png)](assets/sample_gantt_color_override.png)
 
 ## Adjusting Durations Directly
 
