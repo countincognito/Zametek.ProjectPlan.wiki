@@ -18,7 +18,7 @@ zpp --input MyExample.zpp --output MyExample-compiled.zpp
 
 * `--input` (`-i`) - the project file to load.
 * `--import` (`-m`) - load from a Microsoft Project or Excel file instead (must end in `.mpp`, `.xml` or `.xlsx`). Use this *or* `--input`, not both.
-* `--output` (`-o`) - where to write the compiled project file.
+* `--output` (`-o`) - where to write the compiled project file. This can be the same file as `--input`, to update a plan in place.
 * `--export` (`-x`) - write the results to an Excel workbook instead (must end in `.xlsx`), matching the desktop `File -> Export...` output (see [[Outputs|Outputs]]).
 
 Importing an Excel workbook is all or nothing, just as it is in the desktop application (see [[Inputs|Inputs]]). If any cell holds something that cannot be read, nothing is imported and each problem is listed with its worksheet and cell, so you can fix them all in one pass.
@@ -34,6 +34,16 @@ zpp --input MyExample.zpp --scenario "Worst Case" --export report.xlsx
 
 * `--list-scenarios` (`-l`) - list the scenarios in the project and exit, so you can see what is there. Each is shown with its id, whether it is tracked on the [[Scenario chart|Scenario-chart]], and a `*` against the current one. A scenario inside a folder is shown with its folder, as `Folder/Scenario`.
 * `--scenario` (`-s`) - the scenario to load, by name or by id. A unique prefix of the id (at least four characters) is enough.
+
+### Compiling the Tracked Scenarios
+
+A project file stores the metrics of each scenario as they were when that scenario was last compiled. If a scenario has changed since - because another program edited the file, say - its stored metrics are out of date. `--compile-tracked` compiles every [[tracked scenario|Project-scenarios]], not just the one being loaded, and refreshes its metrics:
+
+```bash
+zpp --input MyExample.zpp --compile-tracked --output MyExample.zpp
+```
+
+The metrics of each tracked scenario are printed in a `Tracked Scenarios` table, with a column for each scenario; a scenario that does not compile has no values. Add `--output` to save the refreshed metrics. Writing the scenario chart (see below) always compiles the tracked scenarios first, so the chart never shows stale points.
 
 ## Writing Out Charts and Graphs
 
@@ -59,6 +69,22 @@ A very large graph may be too big to fit in a single `Jpeg` or `Png` image. When
 
 The charts and graphs are drawn using the display settings saved in the project, so they look the way they did in the desktop application.
 
+Alongside the scenario chart, `--scenario-chart-directory` writes the same two CSV files as the chart's `Export CSV Files...` option: `<name>-scenario-points.csv` and `<name>-scenario-fits.csv` (see [[Scenario chart|Scenario-chart]]). When the chart has axes set, `zpp` also prints a `Scenario Chart` table with the measure on each axis and the formula of each trend line.
+
+## Writing Out the Schedule as Data
+
+`--data-directory` writes the compiled schedule as three CSV files, ready for a spreadsheet or another program:
+
+```bash
+zpp --input MyExample.zpp --data-directory ./out
+```
+
+* `<name>-schedule.csv` - a row for each activity, with its duration, earliest and latest start and finish, total and free slack, dependencies (including those the resources add), the resources that do it, and its Minimum EST and Maximum LFT.
+* `<name>-resources.csv` - a row for each resource on each day, showing whether the resource is on the project, working on an activity, and spending effort that day, and what it costs.
+* `<name>-earned-value.csv` - the points of the planned earned value, followed by the effort and progress recorded in [[tracking|Tracking]].
+
+Times are counted in days from the project start. The files use a fixed number format, whatever the regional settings of the computer, so another program can always read them the same way.
+
 ## Simulating the Schedule
 
 `zpp` can run a [[schedule simulation|Schedule-simulation]] once the plan has compiled:
@@ -75,6 +101,8 @@ There are no options for the number of iterations, the distribution or the targe
 
 With `--output`, the result is saved into the project file. A project that already holds a saved result prints its statistics, and can write its chart and files, without `--run-simulation`.
 
+The statistics include any [[failed iterations|Schedule-simulation]] and the reasons for them, just as the desktop `Simulation Metrics` panel shows them.
+
 Large plans with many iterations can take minutes. Add `--verbose` to see progress as the run proceeds.
 
 ## Other Options
@@ -90,6 +118,10 @@ Large plans with many iterations can take minutes. Add `--verbose` to see progre
 A value can follow its option after a space or an `=`, so `--output plan.zpp`, `--output=plan.zpp`, `-o plan.zpp` and `-o=plan.zpp` all mean the same thing. A value that begins with a dash needs the `=` form, e.g. `--scenario=-draft`.
 
 `zpp` is strict about what it is given. Rather than quietly ignoring a mistake, it stops and tells you if an option is missing its value, is given twice, or is not one it recognises. This means a typing error in a script is caught straight away instead of producing the wrong output.
+
+## Plans Written by Other Programs
+
+Because a projectplan.net file is plain JSON, another program can write a plan and hand it to `zpp --input` to be compiled. The rules of the format, and a JSON Schema that a program can check its files against, are published with the source code (see [[Inputs|Inputs]]).
 
 ## Exit Codes
 

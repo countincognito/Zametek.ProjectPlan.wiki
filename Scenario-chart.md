@@ -16,9 +16,12 @@ Right-click the chart to choose what each axis measures. The `X Axis Metric` men
 * its overall **duration**,
 * **cost**, **billing** and **margin** totals,
 * **effort** and **efficiency** figures,
+* the **headcount** needed - `Peak Headcount`, `Average Headcount` and `Peak to Average Headcount` (see [[Headcount|Headcount]]),
 * and measures of the network's **complexity**.
 
 Pick whichever pair best captures the trade-off you are exploring. Setting an axis to `None` leaves it empty.
+
+A tracked scenario that has compilation errors has no metrics, so it is plotted with all of its values at 0. If a point sits unexpectedly at zero, load that scenario and fix its errors.
 
 A **second vertical axis** is also available: the `Y2 Axis Metric` menu plots an additional measure on the right-hand side of the chart, with its own scale. This lets you compare two measures against the same horizontal axis at once - for example, plotting both cost and risk against duration - without one drowning out the other when their scales differ.
 
@@ -28,11 +31,13 @@ To help reveal a relationship between your chosen measures, you can overlay a **
 
 `Y1 Absolute Curve Fitting` and `Y2 Absolute Curve Fitting` draw the fitted curve as absolute values, so it never dips below zero. This is useful when the measure itself only makes sense as a magnitude and you care how big the effect is rather than which side of zero it falls on.
 
+A trend line needs enough *different* values along the horizontal axis, not just enough scenarios: a straight line needs at least two, and each extra term of a curve needs one more (a cubic needs four, for example). Scenarios that share the same horizontal value count only once. If there are too few, or the chosen shape cannot pass through the points at all (an exponential curve through a value of zero, say), the chart shows the points on their own, with no trend line and no formula, rather than a curve that means nothing.
+
 ## Rates of Change
 
 Once a curve fitting is in place, `Show Y1 Derivative` and `Show Y2 Derivative` swap the fitted curve for its **first derivative** - in other words, its rate of change. Instead of "how much does cost rise as duration rises?", the derivative answers "how *quickly* is it rising at each point?", which is the natural way to spot where a trade-off starts to bite: the point where a little more duration begins buying you a lot more cost.
 
-The axis is relabelled to show what is being plotted, in the form `d(cost) / d(duration)`. Because the scenario points belong to the fitted curve rather than to its derivative, they are not drawn alongside it. These options only become available once the corresponding axis has a curve fitting selected, and if there are too few scenarios to fit a curve the chart falls back to the ordinary view.
+The axis is relabelled to show what is being plotted, in the form `d(cost) / d(duration)`. Because the scenario points belong to the fitted curve rather than to its derivative, they are not drawn alongside it. These options only become available once the corresponding axis has a curve fitting selected, and if no curve can be fitted (see above) the chart falls back to the ordinary view.
 
 ## Labelling and Saving
 
@@ -41,6 +46,7 @@ A few more options are available from the right-click menu:
 * **Show Y1 Names** and **Show Y2 Names** label each point on that axis with the name of the scenario it represents, so you can tell the plans apart without guessing.
 * **Copy Image** copies the chart to the clipboard, ready to paste straight into a document or email.
 * **Save As** saves the chart as an image file, ready to drop into a report or presentation.
+* **Export CSV Files...** saves the data behind the chart as two CSV files, named after the file name you choose: `-points`, with the values of every point on each vertical axis, and `-fits`, with each trend line's shape, its r² (how closely it follows the points) and its coefficients. The coefficients are saved with all their digits, so you can work with the exact curve in a spreadsheet - to find where a trade-off turns, for example.
 * **Reset** returns the chart to its default view.
 
 [![Sample scenario chart](assets/sample_scenario_chart.png)](assets/sample_scenario_chart.png)

@@ -81,6 +81,8 @@ Because the server speaks HTTP, any program can send it a plan and get back the 
 * [Client-server quick start](https://github.com/countincognito/Zametek.ProjectPlan/blob/master/docs/CLIENT-SERVER-QUICK-START.md)
 * [The zpp serve API](https://github.com/countincognito/Zametek.ProjectPlan/blob/master/docs/API.md)
 
+The server also publishes the JSON Schema of a projectplan.net file at `/v1/schemas/project`, so a program can check a plan before sending it (see [[Inputs|Inputs]]). Like the health checks, this needs no API key.
+
 For more details see:
 
 * [[Command line|Command-line]]

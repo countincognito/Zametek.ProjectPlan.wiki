@@ -72,6 +72,7 @@ The `Simulation Metrics` panel holds three tabs of figures. Each has a `Copy Tab
 
 * **Seed**, **Distribution** and (for `Modified beta-PERT`) **Shape** - the settings that produced this result, which remain even if you change the settings afterwards.
 * **Iterations (valid)** - the number of iterations that produced a finish.
+* **Failed iterations** - shown only when some iterations could not produce a valid schedule, as a count and a share of all the iterations (for example `82 (41.0%)`). It is followed by a row for each reason that occurred (see [Failed Iterations](#failed-iterations) below).
 * **Planned finish** - the finish of the compiled plan, for comparison.
 * **Mean** and **Standard deviation** - the average finish, and how widely the finishes are spread around it.
 * **Earliest** and **Latest** - the best and worst finishes seen.
@@ -82,7 +83,21 @@ Finishes are shown as a day number, with the date alongside when dates are shown
 
 **Critical paths** lists the paths that most often decided the finish, with the share of iterations each accounted for. To save space a path is shown as its activity IDs in order; hover over it to see the activity names. If several paths tie in an iteration, that iteration is shared equally between them, so the shares always add up to 100%.
 
-**Criticalities** lists every activity with its **Criticality index**: the percentage of iterations in which that activity was on a critical path. An activity that is critical in the plan may turn out to be critical only some of the time, while one with slack in the plan may turn out to be critical surprisingly often. These are the activities worth watching.
+**Criticalities** lists every activity with its **Criticality index**: the percentage of iterations in which that activity was on a critical path. An activity that is critical in the plan may turn out to be critical only some of the time, while one with slack in the plan may turn out to be critical surprisingly often. These are the activities worth watching. The **Missed maximum LFT** column counts the iterations in which the activity could not finish by its [[Maximum LFT|Activities]].
+
+## Failed Iterations
+
+Occasionally the durations picked for an iteration make a valid schedule impossible. That iteration is counted as **failed** and is left out of every statistic, so the figures describe only the iterations that worked. The `Statistics` tab says how many failed, and why:
+
+* **Failed: resource scheduling** - the resources could not be arranged to carry out every activity.
+* **Failed: time limit** - the schedule ran past the longest time projectplan.net can plan for (day 100,000).
+* **Missed maximum LFT: _activity_** - the activity could not finish by its `Maximum LFT` with the durations of that iteration. There is a row for each activity this happened to, most frequent first.
+
+Missed `Maximum LFT`s deserve particular attention. Those iterations would have finished *late*, and leaving them out makes the remaining statistics look better than reality: a high share of failures means the plan's finish is less certain than the percentiles suggest, and the deadline behind that `Maximum LFT` is at real risk. Consider loosening the constraint, or adding slack before it, and simulating again.
+
+[![Sample Simulation Metrics with failed iterations](assets/sample_simulation_failures.png)](assets/sample_simulation_failures.png)
+
+In this example, the final `End` milestone has a `Maximum LFT` of day 12, and in more than a quarter of the iterations the work before it ran too long to meet it. Because those iterations are left out, the `Latest` finish and every percentile from `P80` upwards stop at exactly day 12 - the statistics cannot show the late finishes that the failures represent.
 
 ## Saving and Exporting
 
@@ -93,7 +108,7 @@ Two further options on the chart's right-click menu export the figures:
 * `Export CSV Files...` - saves the statistics, histogram, critical paths and criticalities as separate CSV files, named after the file name you choose.
 * `Export Workbook...` - saves the same information as a single Excel workbook, with a worksheet for each.
 
-Both also include the finish of every individual iteration when the simulation was run in the current session. Individual iterations are not stored in the project file, so run the simulation again if you need them for a result you have reopened.
+Both include the counts of failed iterations and their reasons, and the missed `Maximum LFT`s of each activity. Both also include the finish of every individual iteration - or the reason it failed - when the simulation was run in the current session. Individual iterations are not stored in the project file, so run the simulation again if you need them for a result you have reopened.
 
 The settings and results also travel with `File -> Export...` and `File -> Import...` (see [[Outputs|Outputs]] and [[Inputs|Inputs]]).
 

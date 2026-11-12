@@ -6,7 +6,7 @@ Each resource is drawn as its own coloured band (using the colour set for it in 
 
 The right-click `Allocation` menu changes what the height of the chart represents, letting you look at resource usage through different lenses:
 
-* **Resource** - how much resource is engaged over time, regardless of money. (This is what earlier versions of projectplan.net called the `Activity` mode.)
+* **Resource** - how much resource is engaged over time, regardless of money. (This is what earlier versions of projectplan.net called the `Activity` mode.) With the `Combined` schedule (see below), the height of the chart on each day is the [[headcount|Headcount]] - the number of resources on the project - so its highest point is the plan's peak headcount.
 * **Cost** - the [[cost|Costs]] those resources represent over time.
 * **Billing** - the [[billing|Billing-and-margins]] those resources generate over time.
 * **Effort** - the [[effort|Effort-and-efficiency]] being expended over time.

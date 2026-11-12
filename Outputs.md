@@ -16,7 +16,9 @@ The exported workbook spreads the project across separate worksheets, including 
 
 Each activity is exported with its [[three-point estimates|Three-point-estimates]] alongside its expected duration. If the scenario has [[simulation|Schedule-simulation]] settings or results, these are exported too, on worksheets of their own.
 
-Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]).
+Additional calculated data exported in the file includes values for rendering the Gantt chart (see [[Gantt chart|Gantt-chart]]), the resource chart values, resource dependencies for activities, and earned-value analysis data (see [[Earned-value analysis|Earned-value-analysis]]). The three resource chart worksheets end with a `Total` column for each day: the number of resources on the project, the number spending effort, and the day's cost. The first of these is the day's [[headcount|Headcount]].
+
+To get the schedule itself as plain CSV data, for a spreadsheet or another program, use the [[command-line tool|Command-line]]'s `--data-directory` option.
 
 You can export an Excel file via the menu bar (`File -> Export...`).
 
@@ -126,7 +128,7 @@ For more details see:
 
 The `Scenario Chart` tab plots your saved [[project scenarios|Project-scenarios]] against one another, so you can compare different versions of a plan on a single chart - for example weighing finish time against cost. Unlike the other charts it is not generated from a single compile; it is built up from the scenarios you have tracked.
 
-A scenario chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`.
+A scenario chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. `Export CSV Files...` saves the data behind it - the points, and the formula of each trend line - as two CSV files.
 
 For more details see:
 

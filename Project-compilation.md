@@ -58,7 +58,7 @@ When an activity is allocated to a given resource, projectplan.net adds it to th
 
 ## Cyclomatic Complexity
 
-Projectplan.net automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. This process is quick and simple, but it does _not_ take into account resource dependencies.
+Projectplan.net automatically calculates a cyclomatic complexity value for the project network that is produced during compilation. The calculation includes the resource dependencies as well as the dependencies you enter, because sharing a resource ties activities together just as firmly as a logical dependency does. As a result, the same set of activities can give a different complexity depending on how many resources you have and how they are allocated.
 
 For more details see:
 

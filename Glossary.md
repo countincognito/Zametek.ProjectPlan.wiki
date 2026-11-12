@@ -32,6 +32,7 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 * **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Gantt Chart** - a type of bar chart that illustrates a project schedule as well as dependency relationships between activities (see [[Gantt Chart|Gantt-chart]])
 * **Geometric Risk** - see [[Geometric risk|Geometric-risk]]
+* **Headcount** - the number of resources committed to the project on a given day; the metrics give its peak, its average, and the ratio of the peak to the average (see [[Headcount|Headcount]])
 * **Ignore Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
 * **Inter-activity Allocation** - defines how the cost of a resource's time (spent between allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect` - see [[Costs|Costs]])

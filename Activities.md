@@ -82,9 +82,11 @@ Projectplan.net allows the user to increase a project's available slack in two w
 * **Minimum FS (Minimum Free Slack)** - by editing this field, the user forces projectplan.net to ensure that an activity has a minimum amount of free slack once the project is compiled
 * **Minimum EST (Minimum Earliest Start Time)** - by editing this field, the user prevents projectplan.net from scheduling an activity _before_ a given point in time (this has the effect of increasing slack for any upstream dependencies)
 
-Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents projectplan.net from scheduling an activity _after_ a given point in time. Much like [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software), this can sometimes result in the project compilation producing negative values. These should be fixed as soon as possible when they appear.
+Similarly, the value in the **Maximum LFT (Maximum Latest Finish Time)** field prevents projectplan.net from scheduling an activity _after_ a given point in time. It is a firm limit that pins the activity, not a target that can be overshot: unlike [Microsoft Project](https://products.office.com/en-GB/project/compare-microsoft-project-management-software), projectplan.net never schedules past it and reports negative slack. Instead, if the activities that come before it cannot finish in time for it to meet its Maximum LFT, the plan fails to compile with error `C0010` (`Invalid activity constraints`), and the `Output` tab lists the ID of the activity concerned with each constraint it cannot meet. Loosen the constraint, or change the work that leads up to it, to fix the plan.
 
-In order to fix an activity to a given period, simply set the **Minimum EST** and the **Maximum LFT** to the start the end times of that period.
+In a [[schedule simulation|Schedule-simulation]], an iteration whose durations would make an activity miss its Maximum LFT counts as a failed iteration, and the simulation reports how often each activity missed it.
+
+In order to fix an activity to a given period, simply set the **Minimum EST** and the **Maximum LFT** to the start and end times of that period. The period must be at least as long as the activity itself; if it is shorter, the plan fails to compile with error `P0030`.
 
 **Note**: the fields **Minimum FS** and **Maximum LFT** cannot be set at the same time.
 

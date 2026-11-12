@@ -25,7 +25,7 @@ Efficiency expresses, as a single figure, how much of the committed resource tim
 
 A high efficiency means resources spend most of their committed time doing real work, with little idle time. A low efficiency means a lot of resource time is being reserved but wasted - often a sign that resources are committed earlier or longer than they need to be, or that work could be rescheduled to pack their time more tightly.
 
-Comparing efficiency across different [[scenarios|Project-scenarios]] is a good way to judge whether a change to the plan makes better use of your people, not just whether it finishes sooner.
+Comparing efficiency across different [[scenarios|Project-scenarios]] is a good way to judge whether a change to the plan makes better use of your people, not just whether it finishes sooner. Its natural companion is the [[headcount|Headcount]], which shows how many people the plan needs at its peak compared with on average.
 
 [![Sample Metrics panel](assets/sample_metrics.png)](assets/sample_metrics.png)
 
