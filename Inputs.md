@@ -35,8 +35,8 @@ An example file can be found here:
 
 If you want to create or update plans with your own tools or scripts, the format of a **.zpp** file is documented with the source code:
 
-* [The project file](https://github.com/countincognito/Zametek.ProjectPlan/blob/develop/docs/PROJECT-FILE.md) explains the rules a plan must follow: how scenarios and folders are arranged, which values you need to supply, and which ones projectplan.net works out again for itself when it compiles the plan.
-* [zpp.schema.json](https://github.com/countincognito/Zametek.ProjectPlan/blob/develop/docs/zpp.schema.json) is a JSON Schema of the format, which a program can use to check a file before opening it in projectplan.net. It is strict about names, so a misspelt field is caught rather than silently ignored.
+* [The project file](https://github.com/countincognito/Zametek.ProjectPlan/blob/master/docs/PROJECT-FILE.md) explains the rules a plan must follow: how scenarios and folders are arranged, which values you need to supply, and which ones projectplan.net works out again for itself when it compiles the plan.
+* [zpp.schema.json](https://github.com/countincognito/Zametek.ProjectPlan/blob/master/docs/zpp.schema.json) is a JSON Schema of the format, which a program can use to check a file before opening it in projectplan.net. It is strict about names, so a misspelt field is caught rather than silently ignored.
 
 One rule worth knowing up front: an activity's scheduled duration is always worked out from its [[estimates|Three-point-estimates]], so give each activity its most likely duration (`MostLikelyDuration`) rather than setting `Duration` directly. A plan written this way can be compiled with the [[command-line tool|Command-line]] as well as opened in the application.
 
