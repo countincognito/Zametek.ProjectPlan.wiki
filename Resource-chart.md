@@ -33,6 +33,17 @@ Two markers can be overlaid from the right-click menu:
 * **Show Today** draws a line at today's date, so you can see where the project stands right now.
 * **Show Milestones** marks the project's [[milestones|Activities]] along the timeline.
 
+## Hidden Resources and Activities
+
+The resources, work streams and activities whose **Hide** field is on are left off this chart, by the same rules as the [[Gantt chart|Gantt-chart#hiding-parts-of-the-plan]]:
+
+* a hidden resource has no band and no entry in the legend;
+* for a resource whose inter-activity allocation is `None` or `Direct`, the days of a hidden activity are taken out of its band in every `Allocation` mode, while the days between its activities stay;
+* for a resource whose inter-activity allocation is `Indirect`, the days of a hidden activity are taken out only in the `Activity` mode, because the resource is still committed on those days;
+* the milestone marker of a hidden activity is left out.
+
+Because the chart then leaves some resource time out, its height can be lower than the [[headcount|Headcount]] and the other metrics, which always count the whole plan. A copied or saved image of the chart does not say that parts are hidden. Tick **Show Hidden** in the right-click menu to see everything again.
+
 ## Saving and Copying the Chart
 
 `Copy Image` copies the chart to the clipboard so you can paste it straight into a document or email, `Save As` exports it as an image file for use in reports, and `Reset` returns the view to its default.

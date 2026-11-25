@@ -45,6 +45,22 @@ Several overlays can be switched on to add context to the timeline:
 
 The `Show Connections` selector beneath the chart lets you trace dependencies. Pick one or more activities from the list and the chart draws the links between them and the activities they depend on, so you can follow a chain of work through the plan without the chart becoming a tangle of lines. Leave the selection empty to keep the view clean.
 
+## Hiding Parts of the Plan
+
+You can keep an activity, a resource or a work stream off this chart and the [[resource chart|Resource-chart]] without changing the plan. Switch on its **Hide** field in the [[Activities|Activities]], [[Resources|Resources]] or [[Work Streams|Work-streams]] grid, or use the **Edit** dialog to change several at once. Hiding changes nothing but these two charts - the schedule, the metrics, the other charts and the exports all stay as they are - so the plan does not recompile when you switch it on or off. The setting is saved with the project.
+
+An activity is hidden when:
+
+* its own **Hide** is on;
+* every work stream it belongs to is hidden - an activity that is also in a work stream that is shown stays, in that work stream's group;
+* every resource the schedule put it on is hidden - an activity that is also on a resource that is shown stays, in that resource's group.
+
+An activity with no work stream is never hidden by a work stream, and an activity done by an unnamed resource (the `Resource 1` of a plan with no resources) is never hidden by a resource.
+
+A hidden activity has no bar, milestone, tracking mark or connection on the chart, and the group of a hidden resource or work stream is left out. A group with nothing left to show is left out too. The timeline still covers the whole project, and the project finish stays where it is.
+
+To see everything again without changing any **Hide** field, tick **Show Hidden** in the chart's right-click menu. Each chart has its own **Show Hidden**, and it is saved with the scenario.
+
 ## Saving and Copying the Chart
 
 `Copy Image` copies the chart straight to the clipboard so you can paste it into a document or email, `Save As` exports it as an image file for reports, and `Reset` returns it to its default appearance.
