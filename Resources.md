@@ -36,7 +36,7 @@ These include:
 * **ID** - the unique integer identifier for the resource
 * **Explicit Target** - (editable) defines whether or not a resource will be allocated an activity if (and only if) the activity explicitly includes the resource in its list of target resources
 * **Disabled** - (editable) defines whether or not a specific resource should be ignored during project compilation
-* **Hide** - (editable) leaves the resource out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]], together with any activity that the schedule put only on hidden resources. Unlike **Disabled**, it changes nothing else, so the plan does not recompile when you change it
+* **Hidden** - (editable) leaves the resource out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]], together with any activity that the schedule put only on hidden resources. Unlike **Disabled**, it changes nothing else, so the plan does not recompile when you change it
 * **Activity Allocation** - (editable) defines how the cost, billing and effort of the time a resource spends _actually working on activities_ is attributed when calculating a budget (acceptable values are: `Direct`, `Indirect` and `Other`)
 * **Inter-activity Allocation** - (editable) defines how the cost of a resource's time (spent _between_ allocated activities) is attributed when calculating a budget (acceptable values are: `None`, `Direct` and `Indirect`)
 * **Inter-activity Phases** (editable) defines the list of work stream phases across which the cost of an indirect resource should be calculated (see [[Work Streams|Work-streams]])

@@ -35,7 +35,7 @@ Two markers can be overlaid from the right-click menu:
 
 ## Hidden Resources and Activities
 
-The resources, work streams and activities whose **Hide** field is on are left off this chart, by the same rules as the [[Gantt chart|Gantt-chart#hiding-parts-of-the-plan]]:
+The resources, work streams and activities whose **Hidden** field is on are left off this chart, by the same rules as the [[Gantt chart|Gantt-chart#hiding-parts-of-the-plan]]:
 
 * a hidden resource has no band and no entry in the legend;
 * for a resource whose inter-activity allocation is `None` or `Direct`, the days of a hidden activity are taken out of its band in every `Allocation` mode, while the days between its activities stay;

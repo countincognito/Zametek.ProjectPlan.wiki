@@ -53,7 +53,7 @@ These include:
 * **Ignore Billing** - (editable) a mark signifying that the billing of a specific activity should not be included in the project's billing (and therefore margin)
 * **Ignore Effort** - (editable) a mark signifying that the effort of a specific activity should not be included in the non-indirect effort of a project
 * **Ignore Risk** - (editable) a mark signifying that the activity should be left out of the project's risk metrics
-* **Hide** - (editable) a mark signifying that the activity should be left out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]]. It changes nothing else, so the plan does not recompile when you change it (see [[Hiding Parts of the Plan|Gantt-chart#hiding-parts-of-the-plan]])
+* **Hidden** - (editable) a mark signifying that the activity should be left out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]]. It changes nothing else, so the plan does not recompile when you change it (see [[Hiding Parts of the Plan|Gantt-chart#hiding-parts-of-the-plan]])
 * **Override Color** - (editable) when switched on, the activity's bar in the [[Gantt chart|Gantt-chart]] uses the activity's own **Color** instead of the standard severity-based colouring
 * **Color** - (editable) the custom colour used for the activity when **Override Color** is switched on
 * **Resource Operator** - (editable) defines how target resources are allocated a given activity during project compilation: when `AND` then all target resources are allocated the activity; when `AND (Enabled)` then all target resources that are currently _enabled_ are allocated the activity (any disabled ones are skipped); when `OR` then only one of the target resources is allocated the activity

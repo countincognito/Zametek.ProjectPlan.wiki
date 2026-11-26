@@ -16,7 +16,7 @@ Each work stream has a number of fields:
 
 * **ID** - the unique integer identifier for the work stream
 * **Phase** - (editable) defines whether or not the work stream is a phase, which controls how indirect resource costs are calculated (see below)
-* **Hide** - (editable) leaves the work stream out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]], together with any activity that is only in hidden work streams. It changes nothing else, so the plan does not recompile when you change it
+* **Hidden** - (editable) leaves the work stream out of the [[Gantt chart|Gantt-chart]] and the [[resource chart|Resource-chart]], together with any activity that is only in hidden work streams. It changes nothing else, so the plan does not recompile when you change it
 * **Color** - (editable) the color used to represent the work stream when grouping and annotating the Gantt chart
 * **Work Stream Name** - (editable) the user-defined name for the work stream
 
