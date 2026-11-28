@@ -41,7 +41,8 @@ The resources, work streams and activities whose **Hidden** field is on are left
 * for a resource whose inter-activity allocation is `None` or `Direct`, the days of a hidden activity are taken out of its band in every `Allocation` mode, while the days between its activities stay;
 * for a resource whose inter-activity allocation is `Indirect`, the days of a hidden activity are taken out only in the `Activity` mode, because the resource is still committed on those days;
 * a resource whose activities are all hidden has no band and no entry in the legend either, wherever the days of its hidden activities are taken out, so the chart never shows the gaps between activities that it does not show (as the [[Gantt chart|Gantt-chart]] leaves out that resource's group);
-* the milestone marker of a hidden activity is left out.
+* the milestone marker of a hidden activity is left out;
+* when the chart has no band, it has no legend, but it keeps its frame and the time axis of the whole project.
 
 Because the chart then leaves some resource time out, its height can be lower than the [[headcount|Headcount]] and the other metrics, which always count the whole plan. A copied or saved image of the chart does not say that parts are hidden. Tick **Show Hidden** in the right-click menu to see everything again.
 
