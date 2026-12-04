@@ -59,7 +59,7 @@ An activity with no work stream is never hidden by a work stream, and an activit
 
 A hidden activity has no bar, milestone, tracking mark or connection on the chart, and the group of a hidden resource or work stream is left out. A group with nothing left to show is left out too. The timeline still covers the whole project, and the project finish stays where it is.
 
-To see everything again without changing any **Hidden** field, tick **Show Hidden** in the chart's right-click menu. Each chart has its own **Show Hidden**, and it is saved with the scenario.
+To see everything again without changing any **Hidden** field, tick **Show Hidden** in the chart's right-click menu. Each chart has its own **Show Hidden**, and it is saved with the scenario. While **Show Hidden** is off and the chart leaves something out, a line above the chart reads "Filtered: hidden parts are not shown", so you, and anyone you send a copied or saved image to, can tell that the chart is not the whole plan.
 
 ## Saving and Copying the Chart
 

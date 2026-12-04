@@ -44,7 +44,7 @@ The resources, work streams and activities whose **Hidden** field is on are left
 * the milestone marker of a hidden activity is left out;
 * when the chart has no band, it has no legend, but it keeps its frame and the time axis of the whole project.
 
-Because the chart then leaves some resource time out, its height can be lower than the [[headcount|Headcount]] and the other metrics, which always count the whole plan. A copied or saved image of the chart does not say that parts are hidden. Tick **Show Hidden** in the right-click menu to see everything again.
+Because the chart then leaves some resource time out, its height can be lower than the [[headcount|Headcount]] and the other metrics, which always count the whole plan. While **Show Hidden** is off and the chart leaves something out, a line above the chart reads "Filtered: hidden parts are not shown", in copied and saved images too, so you can tell that it is not the whole plan. Tick **Show Hidden** in the right-click menu to see everything again.
 
 ## Saving and Copying the Chart
 
