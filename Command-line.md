@@ -139,7 +139,7 @@ If one chart or graph cannot be written - because another program has the file o
 
 ## Stopping a Run
 
-Press `Ctrl+C` to stop a run. `zpp` finishes the step it is on, so any file it has already written is complete, and then stops. Press `Ctrl+C` a second time to stop it immediately.
+Press `Ctrl+C` to stop a run. `zpp` finishes the step it is on, so any file it has already written is complete, and then stops. The file it was working on when you pressed `Ctrl+C` is not written, so an older file of that name stays as it was. Press `Ctrl+C` a second time to stop it immediately.
 
 ## Running as a Server
 
