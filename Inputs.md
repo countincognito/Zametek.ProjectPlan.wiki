@@ -58,6 +58,8 @@ An `Import problems` message then lists what was found, giving the worksheet and
 
 A blank cell is not a problem: it simply takes the default for its column.
 
+Formulas are read as the results saved with them in the file, so if a formula in one of the columns the import uses has no saved result (some programs other than Excel write files like this), the import is cancelled too - open the workbook in Excel and save it, or replace the formulas with their values, and then import it again.
+
 An example file can be found [here](assets/sample_import.xlsx).
 
 ## Microsoft Project Files (MPP and XML)
