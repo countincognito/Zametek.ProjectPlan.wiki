@@ -12,6 +12,10 @@ If your panels end up somewhere awkward - or you simply want to start again from
 
 **Note**: when a new version of projectplan.net adds panels - as v0.11.0 does with `Simulation`, `Simulation Chart` and `Simulation Metrics` - a layout saved by an earlier version has no place for them. The application starts with the default arrangement the first time, so that the new panels appear; rearrange and save again to get your own layout back.
 
+## The Main Window
+
+The main window remembers where you left it: it opens at the place and size it had when you closed it, and maximized if it was maximized. If that place is no longer on a screen - for example after you unplug a second monitor - it opens at the usual place instead, so that you can always reach it.
+
 ## Grid Arrangements
 
 The data grids throughout the application - for activities, resources, holidays and so on - also remember how you have arranged them. Reordering columns, resizing them, or sorting by a column is kept so that each grid keeps the shape you gave it rather than reverting every time. Each grid also remembers where you had scrolled to, so switching between tabs doesn't lose your place in a long list.
