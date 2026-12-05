@@ -30,8 +30,11 @@ A few things to be aware of:
 * If the server is busy, `zpp` waits and tries again for up to two minutes.
 * If the server cannot run the job at all - it cannot be reached, it refuses the request, or it stays busy - `zpp` explains why and exits with code `5`.
 * The server will not accept `--compile-timeout 0`, as it always limits how long a compilation may take.
+* `zpp` works out how long to wait for an answer from the server's own limits. To set the wait yourself, use `--server-timeout` with a number of milliseconds (`0` waits for ever). A run that gives up this way also exits with code `5`.
 * During a long [[simulation|Schedule-simulation]], `--verbose` shows how many iterations the server has completed.
 * Numbers and dates in the results are formatted the way the *server's* computer formats them, and times come from its clock unless you give `--now`.
+
+A server with no API key only takes requests from programs on its own computer, and it turns away anything sent by a web page in a browser, so that a page you happen to visit cannot hand it work. If you put a proxy in front of such a server, tell the server the name the proxy uses with `--allow-host`.
 
 ## Sharing a Server with Other Computers
 
@@ -47,7 +50,7 @@ zpp serve --listen https://0.0.0.0:9771 --certificate server.pfx --api-key-file 
 
 The server protects you from the common mistakes: it refuses to start if other computers could reach it without a key, and it refuses to send keys and plans unencrypted over plain `http` beyond its own computer.
 
-On the other side, `zpp` reads the key from `ZPP_API_KEY`, or from a file given with `--api-key-file`. The key is never typed on the command line itself, where other users of the computer could see it.
+On the other side, `zpp` reads the key from `ZPP_API_KEY`, or from a file given with `--api-key-file`. The key is never typed on the command line itself, where other users of the computer could see it. `zpp` also refuses to send the key over plain `http` to another computer, where anything on the way could read it; `--allow-key-over-http` overrides this if you are certain the route is safe.
 
 ## Using a Socket Instead of a Port
 
@@ -69,6 +72,7 @@ To stay responsive when several runs arrive at once, the server applies some lim
 * `--max-upload` - the largest request it accepts, in megabytes (`50`).
 * `--max-chart-size` - the largest chart it will draw, as `<width>:<height>` (`5000:5000`).
 * `--max-simulation-iterations` - the most iterations a simulation may have (`100000`).
+* `--max-connections` - how many connections it keeps open at once (`100`, or more when it is set up for many jobs).
 * `--job-timeout` - the longest a single run may take, in seconds (`120`).
 * `--max-compile-timeout` - the longest compile timeout a run may ask for, in milliseconds (`60000`).
 

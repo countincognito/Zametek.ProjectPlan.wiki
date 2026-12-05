@@ -16,6 +16,7 @@ Projectplan.net follows strict rules whenever it compiles a project:
 * If _no_ resources are included as inputs to a project, then projectplan.net will do two things:
   * It will ignore any **Target Resources** that an activity may have listed
   * It will assume an infinite availability of resources and automatically generate a new (phantom) resource on-the-fly whenever all existing resources are unavailable and an activity is waiting to be scheduled
+  * It will work out the times, the slack and the critical activities from the dependencies alone, so no **Resource Dependencies** are added between the activities
 
 For more details see:
 

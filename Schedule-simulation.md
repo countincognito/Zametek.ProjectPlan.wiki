@@ -21,7 +21,7 @@ The `Simulation` panel shows the name of the scenario that will be simulated, fo
 * **Shape** - only shown for the `Modified beta-PERT` distribution. It must be a number above 0.
 * **Seed** - the number that starts the random sequence. The same plan, settings and seed always give exactly the same result, so you can reproduce a run later.
 * **New seed each run** - when ticked, every run picks a fresh seed and shows the one it used in the **Seed** box, which becomes read-only. Untick it to type a seed of your own.
-* **Target finish** - the finish you are hoping for. It is a day number, or a date when dates are shown (see [[Dates|Dates]]). The simulation reports your chance of meeting it.
+* **Target finish** - the finish you are hoping for. It is a day number, or a date when dates are shown (see [[Dates|Dates]]). A target date is read the same way as every other finish date, so it follows the `Use Classic Dates` setting: with it on, the date is the last day of work; with it off, it is the day after. The simulation reports your chance of meeting it.
 
 [![Sample Simulation panel](assets/sample_simulation_panel.png)](assets/sample_simulation_panel.png)
 
@@ -93,7 +93,7 @@ Occasionally the durations picked for an iteration make a valid schedule impossi
 * **Failed: time limit** - the schedule ran past the longest time projectplan.net can plan for (day 100,000).
 * **Missed maximum LFT: _activity_** - the activity could not finish by its `Maximum LFT` with the durations of that iteration. There is a row for each activity this happened to, most frequent first.
 
-Missed `Maximum LFT`s deserve particular attention. Those iterations would have finished *late*, and leaving them out makes the remaining statistics look better than reality: a high share of failures means the plan's finish is less certain than the percentiles suggest, and the deadline behind that `Maximum LFT` is at real risk. Consider loosening the constraint, or adding slack before it, and simulating again.
+Missed `Maximum LFT`s deserve particular attention. Those iterations would have finished *late*, and leaving them out makes the remaining statistics look better than reality: a high share of failures means the plan's finish is less certain than the percentiles suggest, and the deadline behind that `Maximum LFT` is at real risk. To make sure this is not overlooked, a **Warning** row appears among the statistics whenever it happens: `The statistics are too early: they leave out the iterations that missed a maximum LFT`. Consider loosening the constraint, or adding slack before it, and simulating again.
 
 [![Sample Simulation Metrics with failed iterations](assets/sample_simulation_failures.png)](assets/sample_simulation_failures.png)
 

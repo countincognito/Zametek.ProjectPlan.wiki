@@ -16,6 +16,8 @@ If your panels end up somewhere awkward - or you simply want to start again from
 
 The main window remembers where you left it: it opens at the place and size it had when you closed it, and maximized if it was maximized. If that place is no longer on a screen - for example after you unplug a second monitor - it opens at the usual place instead, so that you can always reach it.
 
+If the application cannot read its saved settings when it starts - after a disk problem, say - it starts with the default settings instead and tells you so, keeping the unreadable file under a new name instead of deleting it.
+
 ## Grid Arrangements
 
 The data grids throughout the application - for activities, resources, holidays and so on - also remember how you have arranged them. Reordering columns, resizing them, or sorting by a column is kept so that each grid keeps the shape you gave it rather than reverting every time. Each grid also remembers where you had scrolled to, so switching between tabs doesn't lose your place in a long list.

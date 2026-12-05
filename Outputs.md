@@ -28,7 +28,7 @@ An example file can be found [here](assets/sample_export.xlsx).
 
 When a project is successfully compiled, the Gantt chart for the plan will appear on the `Gantt Chart` tab. The bars can be grouped by resource or work stream, annotated, and overlaid with extra context (slack, non-working days, today, milestones, the project finish, and recorded tracking) - all from the chart's right-click menu. The Gantt chart is also interactive: holding `Shift` and dragging the right-hand edge of an activity's bar changes its duration. See [[Gantt chart|Gantt-chart]] for the full set of options.
 
-A Gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+A Gantt chart can be saved by right-clicking on the chart and selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, `BMP`, `WebP`, `SVG`, or `PDF`.
 
 **Note**: when exporting the chart the width is determined by the size of the image displayed on screen. However, the height will be altered to accommodate any text or annotations.
 
@@ -74,7 +74,7 @@ For more details see:
 
 When a project is successfully compiled, a resource chart will be automatically generated in the `Resource Chart` tab. This chart is constructed according to how the various activities are allocated to the project resources, and the `Resource Settings`.
 
-A resource chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+A resource chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, `BMP`, `WebP`, `SVG`, or `PDF`.
 
 **Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 
@@ -92,7 +92,7 @@ For more details see:
 
 When a project is successfully compiled, an earned-value chart will be automatically generated in the `Earned-Value Chart` tab. This chart is constructed according to the project activity network. Projections for progress and effort can be added from the chart's right-click menu using `Show Projections`, and the chart can be filtered to individual resources using the `Resource Filter` beneath it (see [[Earned-value analysis|Earned-value-analysis]]).
 
-An earned-value chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, or `PDF`.
+An earned-value chart can be copied to the clipboard by right-clicking on the chart and selecting `Copy Image`, or exported by selecting `Save As...`. The chart can be saved as a `JPEG`, `PNG`, `BMP`, `WebP`, `SVG`, or `PDF`.
 
 **Note**: when exporting the chart the width and height are determined by the size of the image displayed on screen.
 

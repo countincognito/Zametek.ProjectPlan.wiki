@@ -24,6 +24,10 @@ Recently opened files are listed under `File -> Open Recent`, so you can pick up
 
 `File -> Close` closes the current project and returns you to a clean slate, and `File -> Exit` closes the application. In both cases you will be warned first if the project has unsaved changes.
 
+A file that projectplan.net cannot work with is refused when you open it, with a message saying what is wrong. This mostly concerns files written by other programs - for example one with a holiday whose repeat rule cannot be read, or with more than 1,000 holidays in a scenario.
+
+If the application ends unexpectedly while you have unsaved changes, it offers you a [[recovery copy|Recovery-copies]] the next time it starts.
+
 An example file can be found here:
 
 * [sample.zpp](assets/sample.zpp)
@@ -67,5 +71,7 @@ An example file can be found [here](assets/sample_import.xlsx).
 Projectplan.net can also import activity and resource data from a Microsoft Project file. These use the extension **.mpp** and **.xml**.
 
 You can import a Microsoft Project file via the menu bar (`File -> Import...`).
+
+Durations are brought in as whole working days, whatever unit Microsoft Project holds them in: 40 hours becomes 5 days, for example, and a part of a day is rounded up to a whole day, so that a short task never turns into a milestone.
 
 **Note**: any configuration settings that cannot be garnered from a Microsoft Project file (e.g. graph settings) will reset to default values.

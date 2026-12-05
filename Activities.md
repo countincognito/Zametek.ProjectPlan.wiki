@@ -91,6 +91,12 @@ In order to fix an activity to a given period, simply set the **Minimum EST** an
 
 **Note**: the fields **Minimum FS** and **Maximum LFT** cannot be set at the same time.
 
+When dates are shown, **Minimum EST** and **Maximum LFT** are entered as dates, and a few rules apply:
+
+* A date that falls on a [[non-working day|Non-working-days]] counts as the next working day, so an activity can never start before its **Minimum EST** date.
+* A date before the project start cannot be met, so the schedule uses the project start in its place and the cell is flagged with a warning. This is usually a slip, such as the wrong year.
+* How a **Maximum LFT** date is read depends on the `Use Classic Dates` setting (see [[Dates|Dates]]).
+
 For more details see:
 
 * [[Project compilation|Project-compilation]]

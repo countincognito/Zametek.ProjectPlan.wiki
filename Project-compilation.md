@@ -18,6 +18,25 @@ Compilation errors will typically occur for the following reasons:
 * Having all resources marked as explicit targets, while also having activities with no target resources listed
 * Having activites with target resources, but those resources are marked as disabled
 
+Each error in the `Output` tab starts with a code, followed by the activities it concerns:
+
+* `P0010` - an activity lists a dependency that does not exist. Add the missing activity, or remove it from the dependencies.
+* `P0020` - the dependencies form a circle. Remove one of the dependencies in the loop.
+* `P0030` - an activity's constraints contradict each other: it has both **Minimum FS** and **Maximum LFT**, or its **Minimum EST** plus its duration runs past its **Maximum LFT**.
+* `P0040` - every resource is an explicit target, but an activity has no target resources. Give the activity a target, or add a resource that is not an explicit target.
+* `P0060` - an activity can only use its explicit target resources, and some of them are not available (for example because they are disabled).
+* `P0080` - something is outside the limits of a plan (see below), or the calendar leaves no days to work on (see [[Non-Working Days|Non-working-days]]).
+* `C0010` - the calculated schedule breaks a constraint, typically a **Maximum LFT** that cannot be met. The activities listed may be the ones leading up to the constrained activity, rather than that activity itself. Move the constraint, or shorten the work before it.
+* `C0020` - the activities could not all be placed on the resources. Check the target resources of the activities, and the resources themselves.
+
+The codes `P0050` and `P0070` point to a fault in projectplan.net itself rather than in your plan; please report them if you see them.
+
+### Limits of a Plan
+
+A single scenario can hold up to 2,000 activities, 1,000 enabled resources, 100 work streams and 1,000 holidays, and no duration or time may exceed 100,000 days. A plan beyond these limits is reported as `P0080`.
+
+[![Sample Output tab](assets/sample_output.png)](assets/sample_output.png)
+
 For more details see:
 
 * [[Activities|Activities]]
@@ -29,6 +48,8 @@ For more details see:
 When projectplan.net has the choice of multiple activities that it could allocate to a given resource, it uses a simple **Critical Path Priority List** algorithm to decide which option to select.
 
 There is an excellent tutorial explaining how this works in this [Youtube playlist](https://www.youtube.com/watch?v=qdqqgj0T850&list=PLROOIV7hGpZgt17x1SnRYnxcdz-ztvJ2h).
+
+When an activity could go to any one of several resources (see the `OR` **Resource Operator** in [[Activities|Activities]]), it gives way to an activity that is ready at the same moment and can only use one of them: the flexible activity moves to another free resource, so that neither has to wait. From v0.11.0 this means some plans finish a little earlier than they did in previous versions.
 
 ## Transitive Reduction
 

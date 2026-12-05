@@ -39,17 +39,17 @@ There two exceptions to this:
 
 The easiest place to see the effect of work stream phases is in the resource chart (see [[Resource chart|Resource-chart]]).
 
-Here is an example of a resource chart that uses work stream phases for the indirect resources QA2 and CM:
+Here is an example of a resource chart that uses work stream phases for the indirect resources QA1 and CM:
 
 [![Sample resource chart](assets/sample_resource.png)](assets/sample_resource.png)
 
-Notice how the indirect resources QA2 and CM are scheduled for a specific fraction of the project roughly corresponding to the construction period. The total indirect cost for this example was calculated at 845,250 units.
+Notice how the indirect resources QA1 and CM are scheduled for a specific fraction of the project roughly corresponding to the construction period. The total indirect cost for this example was calculated at 621,250 units.
 
-Here is an example of the same resource chart that does **not** use work stream phases for the indirect resources QA2 and CM:
+Here is an example of the same resource chart that does **not** use work stream phases for the indirect resources QA1 and CM:
 
 [![Sample resource chart without phases](assets/sample_resource_no_phases.png)](assets/sample_resource_no_phases.png)
 
-Notice how the indirect resources QA2 and CM are now scheduled for the entire length of the project. This time the total indirect cost for this example was calculated at 913,750 units.
+Notice how the indirect resources QA1 and CM are now scheduled for the entire length of the project. This time the total indirect cost for this example was calculated at 689,750 units. The [[average headcount|Headcount]] rises too, from 7.1 to 7.6, because the two resources are on the project for longer.
 
 For more details see:
 

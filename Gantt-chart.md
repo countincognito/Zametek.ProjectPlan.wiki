@@ -39,7 +39,11 @@ Several overlays can be switched on to add context to the timeline:
 * **Show Today** - draws a line at today's date to show where the project stands right now.
 * **Show Milestones** - marks the project's milestones along the timeline (drawn as arrow heads).
 * **Show Project Finish** - adds the project's finish point to the top right of the chart, shown as a number or a date depending on the `Show Dates` setting.
-* **Show Tracking** - overlays any progress recorded in the [[Progress Tracking|Tracking]] tab.
+* **Show Tracking** - overlays any progress recorded in the [[Progress Tracking|Tracking]] tab on each bar. The overlay ends where the completed working days end, so on a bar that spans a weekend or holiday it never stops in the middle of the days off.
+
+Here is an example with `Show Tracking` and `Show Non-Working Days` switched on. The pale part of each bar is the progress recorded so far:
+
+[![Sample Gantt chart with tracked progress and non-working days](assets/sample_gantt_tracking.png)](assets/sample_gantt_tracking.png)
 
 ## Showing Connections
 
@@ -60,6 +64,10 @@ An activity with no work stream is never hidden by a work stream, and an activit
 A hidden activity has no bar, milestone, tracking mark or connection on the chart, and the group of a hidden resource or work stream is left out. A group with nothing left to show is left out too. The timeline still covers the whole project, and the project finish stays where it is.
 
 To see everything again without changing any **Hidden** field, tick **Show Hidden** in the chart's right-click menu. Each chart has its own **Show Hidden**, and it is saved with the scenario. While **Show Hidden** is off and the chart leaves something out, a line above the chart reads "Filtered: hidden parts are not shown", so you, and anyone you send a copied or saved image to, can tell that the chart is not the whole plan.
+
+In this example three management resources have been hidden, leaving the delivery team:
+
+[![Sample Gantt chart with hidden resources and the Show Hidden option](assets/sample_gantt_hidden_menu.png)](assets/sample_gantt_hidden_menu.png)
 
 ## Saving and Copying the Chart
 

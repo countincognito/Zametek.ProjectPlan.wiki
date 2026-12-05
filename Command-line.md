@@ -1,6 +1,6 @@
 As well as the desktop application, projectplan.net ships as a command-line tool called **zpp**. It compiles a project file and writes out the results without opening a window, which makes it useful for producing reports on a schedule, regenerating charts as part of a build, or checking a plan on a machine with no desktop.
 
-See [[Quick start|Quick-start]] for how to install it. `zpp --help` lists every option.
+See [[Quick start|Quick-start]] for how to install it. `zpp --help` lists every option, and `zpp --version` prints the version you have.
 
 ## Compiling a Project
 
@@ -20,6 +20,10 @@ zpp --input MyExample.zpp --output MyExample-compiled.zpp
 * `--import` (`-m`) - load from a Microsoft Project or Excel file instead (must end in `.mpp`, `.xml` or `.xlsx`). Use this *or* `--input`, not both.
 * `--output` (`-o`) - where to write the compiled project file. This can be the same file as `--input`, to update a plan in place.
 * `--export` (`-x`) - write the results to an Excel workbook instead (must end in `.xlsx`), matching the desktop `File -> Export...` output (see [[Outputs|Outputs]]).
+
+The metrics include a `Project Start` row: the day the work actually begins, which is the first working day on or after the start date of the plan (see [[Dates|Dates]]).
+
+Before it loads a plan, `zpp` checks it. A file with a problem it cannot get past - a missing start date, two activities with the same ID, a date far outside any sensible range - is refused, with one line for each problem saying where in the file it is. Lesser slips do not stop the run but are reported as warnings: a **Minimum EST** or **Maximum LFT** date before the project start, for example, or a target resource that does not exist.
 
 Importing an Excel workbook is all or nothing, just as it is in the desktop application (see [[Inputs|Inputs]]). If any cell holds something that cannot be read, nothing is imported and each problem is listed with its worksheet and cell, so you can fix them all in one pass.
 
@@ -43,7 +47,7 @@ A project file stores the metrics of each scenario as they were when that scenar
 zpp --input MyExample.zpp --compile-tracked --output MyExample.zpp
 ```
 
-The metrics of each tracked scenario are printed in a `Tracked Scenarios` table, with a column for each scenario; a scenario that does not compile has no values. Add `--output` to save the refreshed metrics. Writing the scenario chart (see below) always compiles the tracked scenarios first, so the chart never shows stale points.
+The metrics of each tracked scenario are printed in a `Tracked Scenarios` table, with a column for each scenario; a scenario that does not compile has no values, and `zpp` says why it did not compile. That does not change the exit code, which only reflects the scenario being loaded. Add `--output` to save the refreshed metrics. Writing the scenario chart (see below) always compiles the tracked scenarios first, so the chart never shows stale points.
 
 ## Writing Out Charts and Graphs
 
@@ -101,7 +105,7 @@ There are no options for the number of iterations, the distribution or the targe
 
 With `--output`, the result is saved into the project file. A project that already holds a saved result prints its statistics, and can write its chart and files, without `--run-simulation`.
 
-The statistics include any [[failed iterations|Schedule-simulation]] and the reasons for them, just as the desktop `Simulation Metrics` panel shows them.
+The statistics include any [[failed iterations|Schedule-simulation]] and the reasons for them, just as the desktop `Simulation Metrics` panel shows them. If iterations missed a `Maximum LFT`, `zpp` also prints a warning that the statistics are too early.
 
 Large plans with many iterations can take minutes. Add `--verbose` to see progress as the run proceeds.
 
@@ -119,6 +123,10 @@ A value can follow its option after a space or an `=`, so `--output plan.zpp`, `
 
 `zpp` is strict about what it is given. Rather than quietly ignoring a mistake, it stops and tells you if an option is missing its value, is given twice, or is not one it recognises. This means a typing error in a script is caught straight away instead of producing the wrong output.
 
+## Text and Accented Characters
+
+Saved plans and exported files are always written as UTF-8. What `zpp` prints on screen, though, uses whatever encoding the console is set to, so on Windows names with accented or non-Latin characters can come out garbled. To fix that, switch the console to UTF-8 before running `zpp`: enter `chcp 65001` in the command prompt, or `[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new()` in PowerShell.
+
 ## Plans Written by Other Programs
 
 Because a projectplan.net file is plain JSON, another program can write a plan and hand it to `zpp --input` to be compiled. The rules of the format, and a JSON Schema that a program can check its files against, are published with the source code (see [[Inputs|Inputs]]).
@@ -128,9 +136,9 @@ Because a projectplan.net file is plain JSON, another program can write a plan a
 `zpp` reports how a run ended through its exit code, so a script or build can react to it:
 
 * `0` - success.
-* `1` - something went wrong while running: a file could not be found or read, or an output could not be written.
+* `1` - something went wrong while running: a file could not be found or read, the plan was refused by the check before it is loaded, or an output could not be written.
 * `2` - the options were not valid.
-* `3` - the plan compiled with errors.
+* `3` - the plan compiled with errors, or is beyond the limits of a plan (see [[Project compilation|Project-compilation]] for the error codes and the limits).
 * `4` - the compilation ran out of time (see `--compile-timeout`), which lets a script tell a genuinely stuck project apart from a broken one.
 * `5` - the run was sent to a server, and the server did not run it (see [[Running zpp as a server|Command-line-server]]).
 * `130` - the run was stopped with `Ctrl+C`.

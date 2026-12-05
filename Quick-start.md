@@ -8,6 +8,8 @@ Two programs are provided: the desktop application, and a command-line tool call
 
 You can download the latest release from [www.getprojectplan.net](https://www.getprojectplan.net).
 
+**Note**: the first time you run a new version of `zpp` it unpacks itself (about 250 MB) into a folder of its own, so the first run takes a little longer than the ones after it. See [[Command line|Command-line]] for what `zpp` can do, and `zpp --version` to check which version you have.
+
 ### Windows
 
 The Windows edition can be installed from the [Microsoft Store](https://www.getprojectplan.net), as plain binaries, or via an installer. Installing from the Microsoft Store is the simplest option, as it handles installation and updates for you.
@@ -31,6 +33,8 @@ To use the installer, download the file called `projectplandotnet.X.X.X.installe
 Run the installer as normal and it will give the option to install both the desktop application and the command-line tool. The installer is provided for 64-bit (x64) Windows only; for other kinds of processor (`win-x86`, `win-arm64`), use the plain binaries.
 
 **Note**: the installer is unsigned so you will need to grant it separate permission to perform the installation when you run it.
+
+Running a newer installer replaces the copy that is already installed, including a pre-release (alpha, beta or release candidate) of the same version, so there is no need to uninstall first.
 
 ### Linux
 

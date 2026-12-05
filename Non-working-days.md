@@ -10,6 +10,8 @@ The mode is chosen from `Settings -> Non-Working Days`, where you pick one of th
 * **Weekends** - Saturdays and Sundays are treated as non-working, everything else is a working day. A good fit for most ordinary projects.
 * **Custom Calendar** - you decide exactly which days are non-working by building your own calendar of holidays (see below). Use this when you need to account for public holidays, company shutdowns, or any other recurring days off.
 
+In `Weekends` mode the holidays list is not used at all. In `Custom Calendar` mode *only* the holidays in the list are days off, so Saturdays and Sundays are worked unless a holiday says otherwise. A new project's list therefore starts with a holiday for the weekends, alongside Christmas Day and New Year's Day; delete or change it if your working week is different.
+
 You can set a default for new projects under `Settings -> Default Settings -> Non-Working Days`, so that every file you create starts with the working pattern you usually want.
 
 ## Building a Custom Calendar
@@ -44,6 +46,16 @@ Choosing `Edit` opens the `Edit Custom Calendar` editor, where you describe when
   * For **Monthly** and **Yearly** patterns you can pin the holiday to a specific date (for example, the 25th) or to a relative position (for example, the last Monday of the month, or the first Monday of May).
 
 As you build the pattern, the editor shows a plain-English description of the rule you have created, so you can confirm it reads the way you intended - for example, *"every year on the 25th day in December"* - before saving.
+
+## Limits of the Calendar
+
+A few rules keep the calendar workable:
+
+* A plan is scheduled in whole days, so a holiday can repeat daily, weekly, monthly or yearly, but not more often than that.
+* A scenario can have up to 1,000 holidays.
+* There must be something left to work on. If the calendar has no working day in the year after the project start - for example because of a daily holiday that never ends - or if the schedule runs into more than a year of days off in a row, the plan fails to compile with error `P0080`.
+
+If the [[project start|Dates]] falls on a non-working day, the work begins on the next working day.
 
 ## Seeing Non-Working Days
 

@@ -32,6 +32,7 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 * **FS (Free Slack)** - the amount of time that a specific activity can be delayed without affecting the scheduled deadlines of other downstream activities
 * **Gantt Chart** - a type of bar chart that illustrates a project schedule as well as dependency relationships between activities (see [[Gantt Chart|Gantt-chart]])
 * **Geometric Risk** - see [[Geometric risk|Geometric-risk]]
+* **Hidden** - a mark on an activity, resource or work stream that leaves it out of the Gantt chart and the resource chart without changing the plan (see [[Gantt chart|Gantt-chart]])
 * **Headcount** - the number of resources committed to the project on a given day; the metrics give its peak, its average, and the ratio of the peak to the average (see [[Headcount|Headcount]])
 * **Ignore Cost** - a mark signifying that the cost of a specific activity should not be included in the direct cost of a project
 * **Indirect Cost** - a price or cost that _cannot_ be completely attributed to the work or activities performed as part of a project (see [[Costs|Costs]])
@@ -57,12 +58,14 @@ Some of the key terms you will need to understand in order to use projectplan.ne
 * **Project Scenario** - a saved version of a plan that can be compared against other scenarios (see [[Project scenarios|Project-scenarios]])
 * **Seed** - the number that starts the random sequence of a simulation; the same plan, settings and seed always give the same result (see [[Schedule simulation|Schedule-simulation]])
 * **Slack** - the amount of time that an activity can be delayed without affecting the scheduled deadlines of other downstream activities, or the project's final delivery deadline
+* **Recovery Copy** - a copy of a plan with unsaved changes that projectplan.net keeps while you work, and offers back to you after an unexpected end (see [[Recovery copies|Recovery-copies]])
 * **Resource** - an asset or individual to whom activities and cost can be allocated (see [[Resources|Resources]])
 * **Resource Dependency** - a dependency between two activities created by virtue of the fact that both activities are allocated to one (or more) shared resources, therefore the upstream activity must be completed before the necessary resources are available to begin work on the downstream activity (see [[Project compilation|Project-compilation]])
 * **Resource Operator** - defines how activities are allocated to target resources during project compilation: when `AND` then the activity is allocated to all the target resources; when `AND (Enabled)` then the activity is allocated to all the target resources that are currently enabled (skipping any that are disabled); when `OR` then the activity is allocated to only one of the target resources (see [[Activities|Activities]])
 * **Standard Deviation** - a measure of spread: for an activity, how uncertain its estimate is; for a simulation, how widely the finish times vary (see [[Three-point estimates|Three-point-estimates]])
 * **Successor** - an activity that depends on a given activity, i.e. the downstream side of a dependency (see [[Activities|Activities]])
 * **Target Resources** - defines the list of resources to which a given activity can be allocated (see [[Activities|Activities]])
+* **Target Finish** - the finish you are hoping for; a simulation reports the chance of meeting it (see [[Schedule simulation|Schedule-simulation]])
 * **Three-Point Estimate** - the optimistic, most likely and pessimistic durations given to an activity (see [[Three-point estimates|Three-point-estimates]])
 * **TS (Total Slack)** - the amount of time that a specific activity can be delayed without affecting the project's final delivery deadline (TS = FS + IS)
 * **Transitive Reduction** - the action of removing redundant dependencies from a network diagram (see [[Project compilation|Project-compilation]])
